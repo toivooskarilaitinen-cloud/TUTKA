@@ -1,18 +1,18 @@
 {
   "date": "2026-11-28",
-  "generated_at": "2026-11-28T07:56:29.125503+00:00",
-  "updated": "07:56 UTC",
-  "rejected": 155,
+  "generated_at": "2026-11-28T20:12:09.182152+00:00",
+  "updated": "20:12 UTC",
+  "rejected": 148,
   "findings": [
     {
-      "category": "TEKNOLOGIA",
+      "category": "URHEILU",
       "type": "RECORD WATCH",
-      "score": 81,
-      "title": "China chip stocks surge as semiconductor index posts record 17.6% gain",
-      "question": "Onko tämä yksittäinen havainto vai merkki teknologisen suunnan muutoksesta?",
-      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 2 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
-      "source": "Rich Picks Daily",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVUdIbUFBQTJ3Z3czZHdoWXNmT0lxVFNfWlB3TWZQZzdEcUtUdklXX1dQZ0wwem1pMVFEMEplRVMtYW1QeHJfdUd1OXJmejYxUkJ4QWxoeGM3OWVYMWVPeEMtWkhpeTZWN0NCMEZLbnBSSHNkR1lBeUljWkhtSkVKc2RKa3dMYkg1RDZOX1FpYkNWN2czT2c?oc=5",
+      "score": 87,
+      "title": "Hockey: Indian women crown historic year with record fourth Asian Champions Trophy title",
+      "question": "Onko kyse aidosta poikkeamasta vai nopeasti korjaantuvasta sattumasta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 3 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "IANS LIVE",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaHd6cy1FQ2tWandwR01PdFlHY0gzWXR6RUhaMmVVNUxMcEVxc0pEYkluVWdWRS1VakVVcDEyVlplaVBnRVhTWnNHVWxpa1Exbk5SWWY3Vk5sRnJfX0piTWpWajQ4TFg4azR4a0ZYY3lQVWh5N0hqeUdwdHZ0VHFiSlY1ZFctQzFvZHJ2THVKaER0WnRYY3dyZ3hzZVl2cW5ZMUh0aVNBb2k4eXV1VTJ4cExTN3ZURGd5X2Jyb2VBZ2Y?oc=5",
       "age": "TUORE",
       "id": "01"
     },
@@ -27,18 +27,6 @@
       "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPZ1N5RGMxT1BDcHROdmtIS1JxN0c2bU5DR2RoNGJ3Y2V2dGYxRWJwYWVMa2FHREpNeFh3MGZ0SG01akxKSDE0OGdUSXV3Y2VJeXl0NmlXTnR6UFQ4d2VWVVRNOEp1NXhocmhmRVVCMzVaNC1hRUZUSG5SZmdkaVRMX2hpTDQyWmJXWDhuci1kSHJENkdNQlpLb3pMZ0VXSzZlS0tmSzZLYzF2bzZBQ3VIM3V4TkZSbUR1RzRKYkpBTlk5eGRsa3pOcXFxTG14ZjI2aEJLM18wdHRYWVE5djVGbW9VNUQxbllLdEdBVFhBdUsxLXpEdjR3YVdndlFxRDNuNHFEWjBZQ2l4N1Zu?oc=5",
       "age": "TUORE",
       "id": "02"
-    },
-    {
-      "category": "TALOUS",
-      "type": "RECORD WATCH",
-      "score": 75,
-      "title": "US goods trade deficit deteriorates further as AI helps to lift imports to record high",
-      "question": "Mitä tämä kertoo ennen kuin tavalliset talousmittarit ehtivät reagoida?",
-      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 2 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOUhkOFctdmNWVmE4V25NYVFPXy1fbmpLZnJubGRnZDZQVkk1alZaNE1hMjNJMkVxMFY5aFZVclJnTmM5WkhEVjM0OUFlMEVXc2pLX3VGMzBZOVFuZ0JqWHFTWWROTmY5dkFzMDdSTFR4THE2WEt6dmd6ZVVob1kwOFdyUHpvaVZndmExTTEtbG80VVN4?oc=5",
-      "age": "TUORE",
-      "id": "03"
     }
   ],
   "errors": [],
