@@ -1,0 +1,40 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T07:35:55.295510+00:00",
+  "updated": "07:35 UTC",
+  "rejected": 257,
+  "findings": [
+    {
+      "category": "TALOUS",
+      "type": "RECORD WATCH",
+      "score": 84,
+      "title": "Iran rial hits record low near 3 million per dollar as inflation, sanctions bite",
+      "question": "Mitä tämä kertoo ennen kuin tavalliset talousmittarit ehtivät reagoida?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 4 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlV3UUQ5MlRjNWZ3b0VrRGVEa05LYXA4NEtwUjMyMTZlZlVLdWZtZWpkdUViLWNvem9QZU5kN2JuNnhwWHhCNmVuRU1xcllPV2FqZGlhbVRwVHItZ1BsMkNZR25FMXFnVXFrR1hVS0hVLUw4c3lleFp1NlM4RU5lTHRoUldFVE4zbllNbmtadFhuOEJ0ZmwxR09ob3pmY0VOWWF0MTYzdTNFUDB0Ml9HSXhDUllEd0g2c0hr?oc=5",
+      "age": "TUORE",
+      "id": "01"
+    },
+    {
+      "category": "URHEILU",
+      "type": "RECORD WATCH",
+      "score": 77,
+      "title": "Desmond Howard issues message to Jeremiah Smith after Ohio State WR breaks his single-season TD record",
+      "question": "Onko kyse aidosta poikkeamasta vai nopeasti korjaantuvasta sattumasta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 4 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "On3",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSzE5NXpuQTJJa1VYUFJSdTd6LUc2QUliOWhfS2RXVVVzNFdiV0dvY3JmbWlNUlEtbnZLSEM5cEpCandfOWhzaXItRkpxbHg1LVgwX19IWkFWM29hc3k0OWszdGpfZWF0V0Q0SjVicXJoRmpTSm16amdqaXZCQ2ktaEVZUF9tMkt2QmRWeXRlcWYtWGo2WHFVU1VlZDJpbGEzeTU1Z25UbmF6TmVtWW1NQ1pOS250NnlkX0ZIMUExWmdZcFU2OU1n?oc=5",
+      "age": "TUORE",
+      "id": "02"
+    }
+  ],
+  "errors": [],
+  "providers": {
+    "KULTTUURI": "GDELT",
+    "TEKNOLOGIA": "Google News",
+    "TALOUS": "Google News",
+    "URHEILU": "Google News"
+  },
+  "method_version": "v0.3"
+}
