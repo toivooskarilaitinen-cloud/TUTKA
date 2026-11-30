@@ -1,44 +1,20 @@
 {
-  "date": "2026-11-29",
-  "generated_at": "2026-11-29T20:37:43.721221+00:00",
-  "updated": "20:37 UTC",
-  "rejected": 196,
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T08:33:51.054540+00:00",
+  "updated": "08:33 UTC",
+  "rejected": 197,
   "findings": [
-    {
-      "category": "URHEILU",
-      "type": "RECORD WATCH",
-      "score": 91,
-      "title": "Hockey: Indian women crown historic year with record fourth Asian Champions Trophy title",
-      "question": "Onko kyse aidosta poikkeamasta vai nopeasti korjaantuvasta sattumasta?",
-      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 4 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
-      "source": "The Hans India",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOclN5T2tVUHFwX2JtbzU3XzQ1T3Qtc1FXT1o2N0xRc2RwTGJnZTlWRktSOExGcS1qc3pfeEJuRzhXcWN2NzBMUndaSXRFUkVORjJ4WWtvWlhCTlROT0NMa3JQbmdrcmpxaUJPZFBsaUZPcFIxWXA3dXFROFQ1aXdKNjhqcUotd1R5bUtxYUx5VEs4U3R4Si1kTUJDb2x3NlJ2aGtieVJlcEpPZ0lWRlJucXFMRUYzSGdNdWgzb0l2WXZXSGFmSThJZWJOaWFuOEZo0gHQAUFVX3lxTE5yU3lPa1VQcXBfYm1vNTdfNDVPdC1zUVdPWjY3TFFzZHBMYmdlOVZGS1I4TEZxLWpzel94Qm5HOFdxY3Y3MExSd1pJdEVSRU5GMnhZa29aWEJOVE5PQ0xrclBuZ2tyanFpQk9kUGxpRk9wUjFZcDd1cVE4VDVpd0o2OGpxSi13VHltS3FhTHlUSzhTdHhKLWRNQkNvbHc2UnZoa2J5UmVwSk9nSVZGUm5xcUxFRjNIZ011aDNvSXZZdldIYWZJOEllYk5pYW44Rmg?oc=5",
-      "age": "TUORE",
-      "id": "01"
-    },
-    {
-      "category": "KULTTUURI",
-      "type": "RECORD WATCH",
-      "score": 90,
-      "title": "Ranbir Kapoor's 'Ramayana' storms past 'Dhurandhar 2', eyes all-time box-office record",
-      "question": "Miksi tämä ilmiö poikkeaa kulttuurin tavallisesta kierrosta?",
-      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 2 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
-      "source": "Mathrubhumi English",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQU0VDYXRES2F5OFpNZnNJQmVnWEgyZElQcnJ5QmRiUUN6dHJFbXFHUE5hbEpFNGpvZEhubkIyTXY1Z0hDSVR2Y051aUtWZk1VVXhDdXNPSHgwd0h6eWZMZDB0d0hlZVBNV2lpSmdfUmhId1pWNlUzM0FmdlUwN0xyQXJCRFgzVmpvdDhOQWxEODVHUTFhX2toM3NFM3pvM3psblBUenpKV1pyS3k5Y0FWU1NUX1B6RWp0WDQ0Uzh6WTdQZ2k5NTYwcU9Xc1BRc0xQYTdWOS130gHbAUFVX3lxTFBtZnhNR0s2RlFlN2pkQ0NaWkdqb3BKakl0NXU3NFZxWWRudHN6dzFkVlVEYlZGVW5kX2xBVW81THRWS1NEYWd2TkhGZ2lXa2hiZ2tpN2dNbzlac1d2ejF1Z19lUXNoZWV0TEVqZkJEQlVuaUNxY0dDRVFOVnFPSE5xc1FYRFUtbTJjMll3RS1CR2JaNVpTeTAwYWxoZ3NndWo2U1FwWDk5Uk10Rl9sNmdIMnZvX2JTUzhLVHJ6UVRXc0hrelFJdWVaMWwyZkRlazhOeFJlLXFkS1draw?oc=5",
-      "age": "TUORE",
-      "id": "02"
-    },
     {
       "category": "TALOUS",
       "type": "RECORD WATCH",
       "score": 81,
-      "title": "AI Transforms U.S. Black Friday ... Online Sales Surge 11% to Record High Despite High Inflation",
+      "title": "Media distortions about inflation surge to a new record high",
       "question": "Mitä tämä kertoo ennen kuin tavalliset talousmittarit ehtivät reagoida?",
       "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 2 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
-      "source": "파이낸셜뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0zdXhOZW02VExxWUw4YjZIMUJkMFN4a25TR1ZuWVc4QkdRYjlWMlhmajBJMGVNMTFjNDJYMVl3eHF4TEJPcHRKaElKWjJPcGticmZnd3I0UEw?oc=5",
+      "source": "Independent Australia",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUUd5Rkx0ZjkwMDc0TTlxLXJsTG1Ka24tTXpveE4yb2FpMzNsVkZGeWRtdVppUlBOY3p6ZTZDUXMzemNENEd1RjR3TXpxUng3QlF1c2F1eVE0eWpoY3NTd2NwSWpVdDNQRUMwNW1tcG40S0lzd0pWREJjeTJGWkNNbVNGdms3VDdDdjdRRm1FYzJiTEZqakxORnp1bnNmZ0t4UXh1NVhDWGpZb3N2VzdUaU5IU3BBNUpPYWR0Y3NzQXd2T3c?oc=5",
       "age": "TUORE",
-      "id": "03"
+      "id": "01"
     }
   ],
   "errors": [],
