@@ -1,20 +1,32 @@
 {
-  "date": "2026-11-30",
-  "generated_at": "2026-11-30T08:33:51.054540+00:00",
-  "updated": "08:33 UTC",
-  "rejected": 197,
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T02:21:09.133325+00:00",
+  "updated": "02:21 UTC",
+  "rejected": 177,
   "findings": [
     {
-      "category": "TALOUS",
+      "category": "TEKNOLOGIA",
       "type": "RECORD WATCH",
-      "score": 81,
-      "title": "Media distortions about inflation surge to a new record high",
-      "question": "Mitä tämä kertoo ennen kuin tavalliset talousmittarit ehtivät reagoida?",
-      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 2 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
-      "source": "Independent Australia",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUUd5Rkx0ZjkwMDc0TTlxLXJsTG1Ka24tTXpveE4yb2FpMzNsVkZGeWRtdVppUlBOY3p6ZTZDUXMzemNENEd1RjR3TXpxUng3QlF1c2F1eVE0eWpoY3NTd2NwSWpVdDNQRUMwNW1tcG40S0lzd0pWREJjeTJGWkNNbVNGdms3VDdDdjdRRm1FYzJiTEZqakxORnp1bnNmZ0t4UXh1NVhDWGpZb3N2VzdUaU5IU3BBNUpPYWR0Y3NzQXd2T3c?oc=5",
+      "score": 77,
+      "title": "South Korea's November exports up 100.2% YoY to a record high, semiconductor exports at $62.98 billion, up 264.9%",
+      "question": "Onko tämä yksittäinen havainto vai merkki teknologisen suunnan muutoksesta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 5 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "Shanghai Metals Market",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPOENjRklSbnk0dDRLcHdxSzBRVzdEVm81T0ljUU5vNHRQUkl6Q2txOWJsSXE0aFZnOXVNbGxPT3RxUmw4cC1uRjZqYngweEwyVlN6RHZKdzJhYlVURUNZcFJnY3U2ZXk2Z1RMT0JJbzVJY0Y4N01YZ29RdHdhOFg5TDAxbWlXSnJwTzdISFM1QWpFLWM3cE9aS3AzcjFPSEw1UE5ieER3UXh4RmJCdFBfS2ZVU3Z1b1dNUG0zUTEzNmJia1JFblVTaXlqMXVFUld0bndLRnRxOXpPaUtsWGljRkIzeDNDX0gzMTNMd2FVMmpsRXhtUldzMFF4bWFuZ29MN0tidzJHOGwzcE0?oc=5",
       "age": "TUORE",
       "id": "01"
+    },
+    {
+      "category": "URHEILU",
+      "type": "RECORD WATCH",
+      "score": 77,
+      "title": "World Athletics honours Dos Santos, Russell for record-breaking seasons",
+      "question": "Onko kyse aidosta poikkeamasta vai nopeasti korjaantuvasta sattumasta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 4 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "The Pioneer",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYU9vakVQZXBTelUzdmJBTVcyT20ydVh2eW5FZ2htTWdhajFmZkNPSEZCbjZiMkI0ODdwRkEyeVptbmFsUm8wcmVKbnVCNWdSbGtyQ1NpenFqNTZZY1hkTFA0dmdlSUhIYlpJaVpObkR0UFBkdzZjanVxeDdmUmNWRnJDTk5OQjh6cHZVb2RHdjJRRWxMVnkwa3hOQkVpVnY2RWFaeNIBsgFBVV95cUxNbnZ4dXItZ3UydnRfQUdjbldJSld0Mnd4ZEZvMFhmRy1ZMUExWkUzYWZMc2JVeVpBRDlTT3FFZHBmOTZHOTFPeU52ajI1Z0REajlTRW15ME5kd2FqdHFJc2hYcmdjMFBVLW9uMzg0ZkNXX1FtdlJCcWtMQ19xUDR0VTNPQkpabXZSQmwxTnhqSHRVMGFISWtVd05oU3NWR2Y5ak5MMUxBaFJZd0pOSWItTWxR?oc=5",
+      "age": "TUORE",
+      "id": "02"
     }
   ],
   "errors": [],
