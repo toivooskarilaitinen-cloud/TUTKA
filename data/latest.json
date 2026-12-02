@@ -1,30 +1,30 @@
 {
-  "date": "2026-12-01",
-  "generated_at": "2026-12-01T02:21:09.133325+00:00",
-  "updated": "02:21 UTC",
-  "rejected": 177,
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T02:47:44.280128+00:00",
+  "updated": "02:47 UTC",
+  "rejected": 148,
   "findings": [
     {
-      "category": "TEKNOLOGIA",
+      "category": "TALOUS",
       "type": "RECORD WATCH",
-      "score": 77,
-      "title": "South Korea's November exports up 100.2% YoY to a record high, semiconductor exports at $62.98 billion, up 264.9%",
-      "question": "Onko tämä yksittäinen havainto vai merkki teknologisen suunnan muutoksesta?",
-      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 5 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
-      "source": "Shanghai Metals Market",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPOENjRklSbnk0dDRLcHdxSzBRVzdEVm81T0ljUU5vNHRQUkl6Q2txOWJsSXE0aFZnOXVNbGxPT3RxUmw4cC1uRjZqYngweEwyVlN6RHZKdzJhYlVURUNZcFJnY3U2ZXk2Z1RMT0JJbzVJY0Y4N01YZ29RdHdhOFg5TDAxbWlXSnJwTzdISFM1QWpFLWM3cE9aS3AzcjFPSEw1UE5ieER3UXh4RmJCdFBfS2ZVU3Z1b1dNUG0zUTEzNmJia1JFblVTaXlqMXVFUld0bndLRnRxOXpPaUtsWGljRkIzeDNDX0gzMTNMd2FVMmpsRXhtUldzMFF4bWFuZ29MN0tidzJHOGwzcE0?oc=5",
+      "score": 90,
+      "title": "Cyber Monday Sales Reach Record High After Black Friday Surge",
+      "question": "Mitä tämä kertoo ennen kuin tavalliset talousmittarit ehtivät reagoida?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 33 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "rock103columbus.iheart.com",
+      "url": "https://rock103columbus.iheart.com/content/2026-12-01-cyber-monday-sales-reach-record-high-after-black-friday-surge/",
       "age": "TUORE",
       "id": "01"
     },
     {
-      "category": "URHEILU",
+      "category": "TEKNOLOGIA",
       "type": "RECORD WATCH",
       "score": 77,
-      "title": "World Athletics honours Dos Santos, Russell for record-breaking seasons",
-      "question": "Onko kyse aidosta poikkeamasta vai nopeasti korjaantuvasta sattumasta?",
-      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 4 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
-      "source": "The Pioneer",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYU9vakVQZXBTelUzdmJBTVcyT20ydVh2eW5FZ2htTWdhajFmZkNPSEZCbjZiMkI0ODdwRkEyeVptbmFsUm8wcmVKbnVCNWdSbGtyQ1NpenFqNTZZY1hkTFA0dmdlSUhIYlpJaVpObkR0UFBkdzZjanVxeDdmUmNWRnJDTk5OQjh6cHZVb2RHdjJRRWxMVnkwa3hOQkVpVnY2RWFaeNIBsgFBVV95cUxNbnZ4dXItZ3UydnRfQUdjbldJSld0Mnd4ZEZvMFhmRy1ZMUExWkUzYWZMc2JVeVpBRDlTT3FFZHBmOTZHOTFPeU52ajI1Z0REajlTRW15ME5kd2FqdHFJc2hYcmdjMFBVLW9uMzg0ZkNXX1FtdlJCcWtMQ19xUDR0VTNPQkpabXZSQmwxTnhqSHRVMGFISWtVd05oU3NWR2Y5ak5MMUxBaFJZd0pOSWItTWxR?oc=5",
+      "title": "Anthropic begins trading in the biggest IPO on record despite fears surrounding AI",
+      "question": "Onko tämä yksittäinen havainto vai merkki teknologisen suunnan muutoksesta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 5 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "WSAW",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMHVaSlFsSjJmS1RSQmt1alZ6Nkw5bDc2QmViVUtXck5IaDd6QkxnY2t5WGxRaEdXdVJRR0tfV0xjcUE2cElBOWdFSE5PeXhxLV9FV1RtaTgyMlFuWUs5LWE0aG9HMXJSQkg1ZHhjZVI2elFWMFVtTVVCMU5NWS1uZTNtQklEVTNWSkJtTjR6YWdkYXZOckE3VldWdWZTWEZ4dTdoTHNsbG13MHY4UU5yLQ?oc=5",
       "age": "TUORE",
       "id": "02"
     }
@@ -33,7 +33,7 @@
   "providers": {
     "KULTTUURI": "Google News",
     "TEKNOLOGIA": "Google News",
-    "TALOUS": "Google News",
+    "TALOUS": "GDELT",
     "URHEILU": "Google News"
   },
   "method_version": "v0.3"
