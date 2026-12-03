@@ -1,37 +1,25 @@
 {
-  "date": "2026-12-02",
-  "generated_at": "2026-12-02T02:47:44.280128+00:00",
-  "updated": "02:47 UTC",
-  "rejected": 148,
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T07:36:03.520721+00:00",
+  "updated": "07:36 UTC",
+  "rejected": 252,
   "findings": [
     {
-      "category": "TALOUS",
-      "type": "RECORD WATCH",
-      "score": 90,
-      "title": "Cyber Monday Sales Reach Record High After Black Friday Surge",
-      "question": "Mitä tämä kertoo ennen kuin tavalliset talousmittarit ehtivät reagoida?",
-      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 33 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
-      "source": "rock103columbus.iheart.com",
-      "url": "https://rock103columbus.iheart.com/content/2026-12-01-cyber-monday-sales-reach-record-high-after-black-friday-surge/",
-      "age": "TUORE",
-      "id": "01"
-    },
-    {
-      "category": "TEKNOLOGIA",
+      "category": "KULTTUURI",
       "type": "RECORD WATCH",
       "score": 77,
-      "title": "Anthropic begins trading in the biggest IPO on record despite fears surrounding AI",
-      "question": "Onko tämä yksittäinen havainto vai merkki teknologisen suunnan muutoksesta?",
-      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 5 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
-      "source": "WSAW",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMHVaSlFsSjJmS1RSQmt1alZ6Nkw5bDc2QmViVUtXck5IaDd6QkxnY2t5WGxRaEdXdVJRR0tfV0xjcUE2cElBOWdFSE5PeXhxLV9FV1RtaTgyMlFuWUs5LWE0aG9HMXJSQkg1ZHhjZVI2elFWMFVtTVVCMU5NWS1uZTNtQklEVTNWSkJtTjR6YWdkYXZOckE3VldWdWZTWEZ4dTdoTHNsbG13MHY4UU5yLQ?oc=5",
+      "title": "Gavin Adcock Bar Moving Into Ernest Tubb Record Shop Location",
+      "question": "Miksi tämä ilmiö poikkeaa kulttuurin tavallisesta kierrosta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 6 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "tasteofcountry.com",
+      "url": "https://tasteofcountry.com/gavin-adcock-bar-address-ernest-tubb-record-shop/",
       "age": "TUORE",
-      "id": "02"
+      "id": "01"
     }
   ],
   "errors": [],
   "providers": {
-    "KULTTUURI": "Google News",
+    "KULTTUURI": "GDELT",
     "TEKNOLOGIA": "Google News",
     "TALOUS": "GDELT",
     "URHEILU": "Google News"

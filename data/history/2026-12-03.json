@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T07:36:03.520721+00:00",
+  "updated": "07:36 UTC",
+  "rejected": 252,
+  "findings": [
+    {
+      "category": "KULTTUURI",
+      "type": "RECORD WATCH",
+      "score": 77,
+      "title": "Gavin Adcock Bar Moving Into Ernest Tubb Record Shop Location",
+      "question": "Miksi tämä ilmiö poikkeaa kulttuurin tavallisesta kierrosta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 6 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "tasteofcountry.com",
+      "url": "https://tasteofcountry.com/gavin-adcock-bar-address-ernest-tubb-record-shop/",
+      "age": "TUORE",
+      "id": "01"
+    }
+  ],
+  "errors": [],
+  "providers": {
+    "KULTTUURI": "GDELT",
+    "TEKNOLOGIA": "Google News",
+    "TALOUS": "GDELT",
+    "URHEILU": "Google News"
+  },
+  "method_version": "v0.3"
+}
