@@ -1,9 +1,21 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T07:59:29.831158+00:00",
-  "updated": "07:59 UTC",
-  "rejected": 204,
+  "generated_at": "2026-12-04T20:56:19.392841+00:00",
+  "updated": "20:56 UTC",
+  "rejected": 183,
   "findings": [
+    {
+      "category": "KULTTUURI",
+      "type": "RECORD WATCH",
+      "score": 99,
+      "title": "Critics Choice Awards 2027 Nominations: ‘The Odyssey’ Breaks All-Time Record With 19 Nods; ‘East of Eden’ and ‘The Diplomat’ Lead TV",
+      "question": "Miksi tämä ilmiö poikkeaa kulttuurin tavallisesta kierrosta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 4 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "Variety",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ18tcmZPRlc1cURkcXZhRlF4dFRZV0tLN1NIc2VZdjhlYnpaMFZ1T1YwLVN4N2lWQVFuS1RobnN6X2E1enZsSlVoVE9vbFBXSEZZa0tEeTJ1aGprSEZPUHprY2hkOE5VVHNMTG11Rk16Q04tX25WR0ZuNHA2NVdRdXRVcWZYc191SFdpOElOdExvYldxWDJZc3FWeC1pZw?oc=5",
+      "age": "TUORE",
+      "id": "01"
+    },
     {
       "category": "TEKNOLOGIA",
       "type": "RECORD WATCH",
@@ -14,14 +26,26 @@
       "source": "The Star",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTjZPVEh0R05INkZZaXgydmU5ZUR4TkkyYVYtRGZadld5V1BpS0N1SGhEQ1BpQmVRQThBY1UtZHJNQ0p3cmtjTG9OVXRjWmVmR0ZpRXprZ0MxUmtSdjlxOVFucTZER3NXWTdBWkhsY3VPWTNqZEIzQm9pSUg5Y25qckFteXF6ZHZGRDNKTFloTmJVNUtrNFozeC1EbEZYSEtrNENPaVprZlEydWFHNVJULUhJSndDZUVTempoTDJnRXRxM25ZM1o3a0wwLWRrVWl2?oc=5",
       "age": "TUORE",
-      "id": "01"
+      "id": "02"
+    },
+    {
+      "category": "KULTTUURI",
+      "type": "RECORD WATCH",
+      "score": 77,
+      "title": "32nd Critics Choice Awards Nominations: ‘The Odyssey’ Breaks Film Record with 19",
+      "question": "Miksi tämä ilmiö poikkeaa kulttuurin tavallisesta kierrosta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 4 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "Awards Watch",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNU0ZtbG1WRThDUktDMGFRNG1sRGEwcEk5bjY4TldNSzcyT0dkTEt3QmRqS3lrQjZRRmZ3S0FyZ1c1UzVTb2R0TzVEZ2poWWdsV01PMVd3VjFILWRMTlRDMVJTVzZDZF94dlUzQ2ZPbnhXc0pVRkxFZGVZTTNYY2pMX3J5MWVRbHNOd2o5a3F3MVNMeC1QaFhnV1E0ZVExei1Jb1l5WA?oc=5",
+      "age": "TUORE",
+      "id": "03"
     }
   ],
   "errors": [],
   "providers": {
     "KULTTUURI": "Google News",
     "TEKNOLOGIA": "Google News",
-    "TALOUS": "GDELT",
+    "TALOUS": "Google News",
     "URHEILU": "Google News"
   },
   "method_version": "v0.3"
