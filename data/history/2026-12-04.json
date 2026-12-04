@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T07:59:29.831158+00:00",
+  "updated": "07:59 UTC",
+  "rejected": 204,
+  "findings": [
+    {
+      "category": "TEKNOLOGIA",
+      "type": "RECORD WATCH",
+      "score": 81,
+      "title": "Global semiconductor equipment billings surge 45% to record US$48.84bil in 3Q",
+      "question": "Onko tämä yksittäinen havainto vai merkki teknologisen suunnan muutoksesta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 2 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "The Star",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTjZPVEh0R05INkZZaXgydmU5ZUR4TkkyYVYtRGZadld5V1BpS0N1SGhEQ1BpQmVRQThBY1UtZHJNQ0p3cmtjTG9OVXRjWmVmR0ZpRXprZ0MxUmtSdjlxOVFucTZER3NXWTdBWkhsY3VPWTNqZEIzQm9pSUg5Y25qckFteXF6ZHZGRDNKTFloTmJVNUtrNFozeC1EbEZYSEtrNENPaVprZlEydWFHNVJULUhJSndDZUVTempoTDJnRXRxM25ZM1o3a0wwLWRrVWl2?oc=5",
+      "age": "TUORE",
+      "id": "01"
+    }
+  ],
+  "errors": [],
+  "providers": {
+    "KULTTUURI": "Google News",
+    "TEKNOLOGIA": "Google News",
+    "TALOUS": "GDELT",
+    "URHEILU": "Google News"
+  },
+  "method_version": "v0.3"
+}
