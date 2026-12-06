@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-05",
-  "generated_at": "2026-12-05T20:36:33.034952+00:00",
-  "updated": "20:36 UTC",
-  "rejected": 222,
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T07:42:20.138857+00:00",
+  "updated": "07:42 UTC",
+  "rejected": 194,
   "findings": [
     {
       "category": "TEKNOLOGIA",
       "type": "ANOMALY",
-      "score": 81,
+      "score": 86,
       "title": "MI6 Chief Urges AI Crisis Hotlines for ‘Unprecedented Danger’",
       "question": "Onko tämä yksittäinen havainto vai merkki teknologisen suunnan muutoksesta?",
-      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 2 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 3 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
       "source": "Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbzVtaGNuVVE1Y1Z2NUJKTjc4Z3RoQ1B4Y2FtM2xWdm5qZHA4TlhIWE14R0ttNzNyMWRjYlItNktHZTFNTTl2T1J5YVBjT0Y2R3l1MHFva3Jpejdaclh6MzhVTm94ZU1mVnJwa0RjSnNKSkEteDdDa1B4N0dKSXBFdk0xVXhoNks0R1ZyWDlKNVNJcncyendkTTlSb2ctQ3JPcUVOV3JzRlVuTXVCWHdj?oc=5",
       "age": "TUORE",
@@ -20,20 +20,32 @@
       "category": "KULTTUURI",
       "type": "RECORD WATCH",
       "score": 77,
-      "title": "The Odyssey breaks Critics Choice nominations record",
+      "title": "'The Odyssey' breaks Critics Choice Awards record with 19 nominations",
       "question": "Miksi tämä ilmiö poikkeaa kulttuurin tavallisesta kierrosta?",
-      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 6 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
-      "source": "Eye For Film",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcllHVDNxV1ZiaTZpYUMtaWpnTC1FUjJzVXowb1dXZ2ltMDFRd2hDaEZJdWFzYlc2eFZtc3VyQV9xNlUtWnVrRFhJa3ZrWnpmNkRxU0pnUUZKQlB5NTVvRTljaTA1dkxhcVZFejBuX0ZlRkxPeHhnSDdleU1pUk13NUNvMDd6WTRId0xqSlpyeklRS1NKRERJTFdKNEdCdTJSTnY1ODZ5YTZ1MXdrdTNaSTdrVHhfMHEtazc2bTZ1WWNNQXRzNVE?oc=5",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 5 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "The Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLW4tVVNaeWU3Mnl2T0hsMXJBZGdVNlBKSTMtSU5CTy1WeWo3WDFCRXhERWRRaDdheUhIOEU0aHViZjhJMmFNS3FWa3o5WnEzNXRfT3RGNS1CNXhnR3NUNnpwd3FHN0Z2M0twc2c4V0xjNTYyVVlrZTJWSkdWY3hjdjFBVFlWNHBVdFZ4N1IxWXBYbzlxdlBsYXF5Q2JGUQ?oc=5",
       "age": "TUORE",
       "id": "02"
+    },
+    {
+      "category": "URHEILU",
+      "type": "SIGNAL",
+      "score": 76,
+      "title": "Buffalo ends Miami Ohio’s historic 40-game streak",
+      "question": "Onko kyse aidosta poikkeamasta vai nopeasti korjaantuvasta sattumasta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 2 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb0dBcnFvaWZGNEtBWjZsazNSSFRKVzhpX2hwWVVZQnR4MGZqSjNxQi1DSFgydlVvYjNBanRpcVYyanNOVFMyUEp1d1Z6ZVp5aDhIaDlmR0JmaTRuRm9LNFFWYmxEZXM4NHd6cTdJQ2tRRjA0M2M5T0JBY2F1NUdIWllKUFJ6SU1ST3lSYWJvcldkdkFVaUxSaS1Nd2RfazFObVBGU0ROQVY?oc=5",
+      "age": "TUORE",
+      "id": "03"
     }
   ],
   "errors": [],
   "providers": {
     "KULTTUURI": "Google News",
     "TEKNOLOGIA": "Google News",
-    "TALOUS": "Google News",
+    "TALOUS": "GDELT",
     "URHEILU": "Google News"
   },
   "method_version": "v0.3"
