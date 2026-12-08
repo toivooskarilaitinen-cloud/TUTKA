@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-07",
-  "generated_at": "2026-12-07T08:24:00.746479+00:00",
-  "updated": "08:24 UTC",
-  "rejected": 216,
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T02:10:35.399158+00:00",
+  "updated": "02:10 UTC",
+  "rejected": 219,
   "findings": [
     {
       "category": "KULTTUURI",
@@ -17,28 +17,16 @@
       "id": "01"
     },
     {
-      "category": "TALOUS",
-      "type": "RECORD WATCH",
-      "score": 81,
-      "title": "India's margin loans surge to record ₹1.59 trn as retail confidence soars",
-      "question": "Mitä tämä kertoo ennen kuin tavalliset talousmittarit ehtivät reagoida?",
-      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 2 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
-      "source": "Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZlNsN29LcHpfYUMxUHlXamF5aVBIanhHeXlmLXhFMklyUFRmLTRSMjBrODZrMGFRT2JZVGp2WFNLR2tYeEFIOFNGUXFqLU5GZThkQy1iZHN6YjMwdmVmRjQxTlJhWmtTRzhaUTdsdWtuVUFid2l6eEdtbzB6QXFBb3docjBKRHVVdTQ4cTNadVpXZVpOWEYwOHI5eFJCSzVDWU1GRmtycHlScWlVQ0N1UGp3Q090LXh1a01hclh2SG1UYXNtM3VLSnpLeUcxRWtscUdVT2N0c1pYaE3SAdsBQVVfeXFMUGZTbDdvS3B6X2FDMVB5V2pheWlQSGp4R3l5Zi14RTJJclBUZi00UjIwazg2azBhUU9iWVRqdlhTS0drWHhBSDhTRlFxai1ORmU4ZEMtYmRzemIzMHZlZkY0MU5SYVprU0c4WlE3bHVrblVBYndpenhHbW8wekFxQW93aHIwSkR1VXU0OHEzWnVaV2VaTlhGMDhyOXhSQks1Q1lNRkZrcnB5UnFpVUNDdVBqd0NPdC14dWtNYXJYdkhtVGFzbTN1S0p6S3lHMUVrbHFHVU9jdHNaWGhN?oc=5",
-      "age": "TUORE",
-      "id": "02"
-    },
-    {
       "category": "KULTTUURI",
       "type": "RECORD WATCH",
       "score": 77,
-      "title": "Ramayana: Chinese Diplomat Praises Ranbir Kapoor Film, Wishes It A 'Record-Breaking' Run In China",
+      "title": "Michael Jackson's 'Thriller' jacket sells for record $13.3 million at auction",
       "question": "Miksi tämä ilmiö poikkeaa kulttuurin tavallisesta kierrosta?",
-      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 4 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
-      "source": "News18",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxORklNQ2JaN0Y4Ri0zQ3VtakpIWDVFcjZnWWNpanRVQkZqZV82R19ibEhDQkdxbVpxSzg2NmdnSGJBd3hLSXpLRWtVU1VGdnZDbkwySDdSRDBHelZseHFHaUE0V2lYa1IxUFJ5WmlBcmJLT2Y2MTh1UkJ6TXJxZjRRMnA0b1dCWnRSWUV0eXFYVFZ4VWc5RTZ1LTM1Qm5PQ3RKQ1dBSnB3TnBOcXYwMEhtRFlPZkZXdWxNb3ZSUW9RT0JaelVZQlhheEdGR0tqUkUtWFFSdGRSUGhkUFpuRU5Uak0xZVdUWDZ1Q252T213TGREYllXMm5XQXp2cUt3Z9IBgwJBVV95cUxNMVpScGtmMFFBblpQVFFHdHRJQW9ZM2pzbm4wYmQxR19VSS03YW5aMUlFTmhrMF9xMTg3bmxRMGZvU1JwSUVqc1RfRXNaNnRWOEZYM0hHYkpfMTM3Q2hZaEV3bW9RNnRhTHR3QVhmZ3NjZnI0Mm1meVBjUFU0X2xsYzV4UXVFOUFRMVV6NjU2bU1FSkVnWU83Um5rT0lIaGVhRG51c3VtUFczaHZOaV9lcFY4cS10RXRWVTBEOVlJLUJoVXk3dW81Yy15cUZCTzAtVUxyT2xHREJyWU15RTZVTDdmNk5IZGRqbVNDelk5MGtLQWhncWpSNU5EakNfVTVINmdz?oc=5",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 7 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "KGW",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdGpjMUpLSk1iQmdJX3VUbHBHYktOTF9EUmZtNnNTejFOSkY2bG9abXRPUllTS2dXdUc2MEZ6OFhTMVV6S1VtMDJ6aWluejRCMHd5aUhOMTBfWVVuV1lpREVDOHJMOWJtVlE4MXFQdlhaVjZLNlZiUGxSRXYxdFZUbi1wOWF4cFI2d2ozX214MUxEYmVjS29RN1NaNndyLXFRODBWVWF4XzFGOVpNOHZ1UjJ4b0hvSUt0VGZXMTRyVHdXSnRrZlJkcC1ZdkUwTUVET04wYk9BcDljSjZrTHgxZ1FqV1lwZw?oc=5",
       "age": "TUORE",
-      "id": "03"
+      "id": "02"
     }
   ],
   "errors": [],
