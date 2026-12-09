@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T11:34:36.089199+00:00",
+  "updated": "11:34 UTC",
+  "rejected": 246,
+  "findings": [
+    {
+      "category": "TALOUS",
+      "type": "RECORD WATCH",
+      "score": 90,
+      "title": "US trade deficit widens in October as imports surge to record high",
+      "question": "Mitä tämä kertoo ennen kuin tavalliset talousmittarit ehtivät reagoida?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 4 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "Yahoo Finance Singapore",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTnhZMkFXejZqWEhuUkEtVEJudWFPNk91YzE1RmJ5VEdYMk5SYklZSlNfZWFDc20xZ0c2S2hfQmZfQ2R6ck1Eb0ItUXZyNGlJRG9XYTNXVEtNU0NHbWFDd2NUY2MxcnI2OFlvYkpRVTZuX2xfZnU4WXEzd1BLdGhCQ1FmdS1jaDQ?oc=5",
+      "age": "TUORE",
+      "id": "01"
+    },
+    {
+      "category": "TALOUS",
+      "type": "RECORD WATCH",
+      "score": 81,
+      "title": "China closes in on record trade surplus as exports surge and imports beat forecasts",
+      "question": "Mitä tämä kertoo ennen kuin tavalliset talousmittarit ehtivät reagoida?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 2 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "IOL",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUk84cHAyLVRCWm9SSTdCaElUN2VacHUzLTlhNFR1alNySGg4SHp4ZUhWbVRlOTZqdVUzRm1jMGxTc3VMUzBwOE9SWkVEX1U5aEZDemZtMW82NG5nTHdodjhGUEdEcWcwWG1jb2E2MVU3VkVESkNvd0JOdm11dmJvN0xqTnYzTkFuWkdvY09yRVlQcUwwWmthUldGc1ozWWRNWk5aUjFEcDF0c01hVXE2MG9sd0tpVjZ1SzFPbEN2MA?oc=5",
+      "age": "TUORE",
+      "id": "02"
+    },
+    {
+      "category": "KULTTUURI",
+      "type": "RECORD WATCH",
+      "score": 77,
+      "title": "Michael Jackson’s ‘Thriller’ jacket sells for record $13.3 million",
+      "question": "Miksi tämä ilmiö poikkeaa kulttuurin tavallisesta kierrosta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 9 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "Hürriyet Daily News",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMlRsUHFlZUM2aE5nOXJscFdCQTVrVDV6MmZDOVk0OWVHLTlPQlVNc2xUb2t1aWIyYm9Bd3FSUXdmd08zaC1pWjNsd1FHYUFNZk92dkNWS1JDRU9FMGtXTWFEVjBiNXhvQS1CLWYyRTBwYXlxcUlWRjg1bHhrYkdZbU0wYXJhalJIT3JRUzdqVXYxcElMVEV1TEJsakZDdFdkVHBRbUln?oc=5",
+      "age": "TUORE",
+      "id": "03"
+    },
+    {
+      "category": "TEKNOLOGIA",
+      "type": "ODDITY",
+      "score": 75,
+      "title": "Rare earth permanent magnet: India’s 1st unit to open in Hyderabad",
+      "question": "Onko tämä yksittäinen havainto vai merkki teknologisen suunnan muutoksesta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 3 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "DT Next",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcFZWajh1QUE0czlQOVhrMllpalRMcS02WTRPRjh0R3c2M3NYa1pjalBtZEdPc1VQLUpXNDNOZGFwNU9iUjAtUnY5aWdlUndLWk9fODlDc0ZxQjdoZmdwai1aUWVGYWNUNHliRWFfX3lCS0FnYkV6Y3NYMExfek5NSEpocG1UamRWdmRHNzNZRFc0RGZsUzBNVzJEa091UE9pR2fSAa8BQVVfeXFMTm9RYnNUcVlsT2xubExoYVQwWnFCenBfdmxlVzVjNkxOZ2xvdjAwMWFiZVhRRXljLUJjMHZoTWdrV1ZHNFZSajhvaXlrTm9fd2ZMXzhYZHhPcjZNR0RFN3hNM3BSRk1QMDl0dHBhY1JQWkstVGIyMG9MTWpLVXhoNkhUTDlTalk5OFJpZEtrek54ODBvYTlhd1loRG9JS1B5SzgzWmhqOWhPNnQ3RTZFOA?oc=5",
+      "age": "TUORE",
+      "id": "04"
+    }
+  ],
+  "errors": [],
+  "providers": {
+    "KULTTUURI": "Google News",
+    "TEKNOLOGIA": "Google News",
+    "TALOUS": "Google News",
+    "URHEILU": "Google News"
+  },
+  "method_version": "v0.3"
+}
