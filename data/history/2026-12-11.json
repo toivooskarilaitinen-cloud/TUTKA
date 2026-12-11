@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T15:16:17.584652+00:00",
+  "updated": "15:16 UTC",
+  "rejected": 157,
+  "findings": [
+    {
+      "category": "TEKNOLOGIA",
+      "type": "RECORD WATCH",
+      "score": 81,
+      "title": "December Exports Hit Record High as Semiconductor Shipments Surge",
+      "question": "Onko tämä yksittäinen havainto vai merkki teknologisen suunnan muutoksesta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 2 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "조선일보",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUTRBNkc5bXhwWDFBbjlBckFxeVF6VjFFZFVTRTd4aWRLbGFUOFJ2WEpzWXNjdjluX1FRQk0tZmZkbWJHeUhIbm5Ed0ZNWi16Ti1KZngyc1ozODEweFptSzBYbWdOaDJYRXNmVnhQOWhBMWNjaUpRajc4UUZFVWkwcEZUcVdacERLTW8zb1V3?oc=5",
+      "age": "TUORE",
+      "id": "01"
+    },
+    {
+      "category": "TEKNOLOGIA",
+      "type": "RECORD WATCH",
+      "score": 81,
+      "title": "South Korea’s Exports Hit Record $37.7 Billion in Early December as Chip Shipments Surge",
+      "question": "Onko tämä yksittäinen havainto vai merkki teknologisen suunnan muutoksesta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 2 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "Businesskorea",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FODlIdFlZVDdnSkEycDIxcGNySE80b3RTT2FSLWVwWkRxTEw4MWtoN1d0MjNwa1d4dEdyeGF3Unl4cndCMmM3Nk5LOGxkMW5FYV9tZGZWNGVPRFZiUVBsWE5OendKZzAtVWFFa2k0YzZBbV9C?oc=5",
+      "age": "TUORE",
+      "id": "02"
+    },
+    {
+      "category": "TALOUS",
+      "type": "SIGNAL",
+      "score": 79,
+      "title": "Australia PM to meet AI CEOs as cyberattack surge threatens economy",
+      "question": "Mitä tämä kertoo ennen kuin tavalliset talousmittarit ehtivät reagoida?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 5 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVUlBME1RNnRCcVJ4LTRRWERYRHNDZDctTU9MN3JyMW00bUdGN2ZQQ1J4TUhZQmZtc2xqRGFfdFpQZmlMNWQxZUhnazhkM0lJY2g4VHdySmdLY2hSX1NkMEo5bmJ5ZmJJUE9QZWJ2VTJhSnEtc1hTNGFBUWhmR29KYTZxcmZEUzJvNWt6WkVrNVdXd0s0MWtzRmxXQWhQSmNkaVNwaWl4MG0tcFZrRDdB?oc=5",
+      "age": "TUORE",
+      "id": "03"
+    },
+    {
+      "category": "KULTTUURI",
+      "type": "SIGNAL",
+      "score": 75,
+      "title": "AP Breakthrough Entertainers: Ca7riel & Paco Amoroso’s fresh take on Latin music goes global",
+      "question": "Miksi tämä ilmiö poikkeaa kulttuurin tavallisesta kierrosta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 5 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "The Seattle Times",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcVpfdmZMRTk1X3pvdFl6UG5TRnVSNkE0ZjFpQ1l2T0hwTE5ZR3BkQVJBLWgxUC1UNzNHMUtqenk0eUlRM0ZEbVRrbHpZVTRSRFlpUFVzSDhIUmZ1ZXlwZE9KdWNPUHUwblhxbG1mZE84NHZaUTU4R0NvMjdySVFjVEllNWhSaUJDMnVSS1M0VmdBWU14RVp6eTZuMGx5OVlUeS1yTzktNkt5dDY5OF9mQU0tOFczWmQxaTNsQWwzQTZ6cHBHT181Q3h2bW0?oc=5",
+      "age": "TUORE",
+      "id": "04"
+    }
+  ],
+  "errors": [
+    "URHEILU: HTTPError: HTTP Error 429: Too Many Requests"
+  ],
+  "providers": {
+    "KULTTUURI": "Google News",
+    "TEKNOLOGIA": "Google News",
+    "TALOUS": "Google News"
+  },
+  "method_version": "v0.3"
+}

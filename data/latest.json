@@ -1,28 +1,65 @@
 {
-  "date": "2026-12-10",
-  "generated_at": "2026-12-10T22:56:08.000870+00:00",
-  "updated": "22:56 UTC",
-  "rejected": 199,
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T15:16:17.584652+00:00",
+  "updated": "15:16 UTC",
+  "rejected": 157,
   "findings": [
     {
-      "category": "TALOUS",
+      "category": "TEKNOLOGIA",
       "type": "RECORD WATCH",
-      "score": 77,
-      "title": "India-US trade breaks monthly record at $14.9 billion ahead of PM Modi's G20 visit",
-      "question": "Mitä tämä kertoo ennen kuin tavalliset talousmittarit ehtivät reagoida?",
-      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 4 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
-      "source": "The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQQVFiNEVnclJrb2FTRHpRMFFKUm4wSkhncHVSV3htUkluUWU2ZE5tRDgyYmVlcGNYMzlkNWphaENucFQtTktVanNQc2xUMHpscWxQLW5vMVZSN0VLVG9pNDFYMV90Yl81ZlRIYy1DcWlQT0lrTUt2X1oxS2NHel9oMXFDdEZackJSQnZIZ2VZSnpHOWtadk40VFBjQjF2RDVqbEhUczA2bm9ZVVd1aE9yRHlpdnJvWVBqQkZrSmtXU2NaTG0tQXk2dmxZY2dDczFkelBKMndjVFVKa0FJWEIyUUhneDNmR3pMcXZCS2QwMkJRUW5kMDk5NzZ30gH_AUFVX3lxTFA2VHhLSkNFTHpvUjZ4TndmU0REUmozS2FXTjV0QkNZYW40Y0lmMWxwN0FNVlByUlZKNGJLcUpxTm9UZDNJaVVvUjloamtvTG01NC16WDJyN2ZsOEczZFNfVVBSVU1SZjJGMFVmbmxIa1o0WW1ic3hEa1JhRE9uWVRqa0Y2TnlMM2xaempXTm9UaFJ6SXVyS0Y3UjI5YkpDOWtFZXdZcTNMZnQ3V3hVVWl3OUw5alhSTm9uVl9zMnBKWjRhU3VJUFVOVU50bmRMU21wYmhtZTRxZEhmZ2tNdmxfU1pwWjloQU13bUxZWlowYWZBb2phVzRvOTJ1UE5jRQ?oc=5",
+      "score": 81,
+      "title": "December Exports Hit Record High as Semiconductor Shipments Surge",
+      "question": "Onko tämä yksittäinen havainto vai merkki teknologisen suunnan muutoksesta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 2 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "조선일보",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUTRBNkc5bXhwWDFBbjlBckFxeVF6VjFFZFVTRTd4aWRLbGFUOFJ2WEpzWXNjdjluX1FRQk0tZmZkbWJHeUhIbm5Ed0ZNWi16Ti1KZngyc1ozODEweFptSzBYbWdOaDJYRXNmVnhQOWhBMWNjaUpRajc4UUZFVWkwcEZUcVdacERLTW8zb1V3?oc=5",
       "age": "TUORE",
       "id": "01"
+    },
+    {
+      "category": "TEKNOLOGIA",
+      "type": "RECORD WATCH",
+      "score": 81,
+      "title": "South Korea’s Exports Hit Record $37.7 Billion in Early December as Chip Shipments Surge",
+      "question": "Onko tämä yksittäinen havainto vai merkki teknologisen suunnan muutoksesta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 2 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "Businesskorea",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FODlIdFlZVDdnSkEycDIxcGNySE80b3RTT2FSLWVwWkRxTEw4MWtoN1d0MjNwa1d4dEdyeGF3Unl4cndCMmM3Nk5LOGxkMW5FYV9tZGZWNGVPRFZiUVBsWE5OendKZzAtVWFFa2k0YzZBbV9C?oc=5",
+      "age": "TUORE",
+      "id": "02"
+    },
+    {
+      "category": "TALOUS",
+      "type": "SIGNAL",
+      "score": 79,
+      "title": "Australia PM to meet AI CEOs as cyberattack surge threatens economy",
+      "question": "Mitä tämä kertoo ennen kuin tavalliset talousmittarit ehtivät reagoida?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 5 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVUlBME1RNnRCcVJ4LTRRWERYRHNDZDctTU9MN3JyMW00bUdGN2ZQQ1J4TUhZQmZtc2xqRGFfdFpQZmlMNWQxZUhnazhkM0lJY2g4VHdySmdLY2hSX1NkMEo5bmJ5ZmJJUE9QZWJ2VTJhSnEtc1hTNGFBUWhmR29KYTZxcmZEUzJvNWt6WkVrNVdXd0s0MWtzRmxXQWhQSmNkaVNwaWl4MG0tcFZrRDdB?oc=5",
+      "age": "TUORE",
+      "id": "03"
+    },
+    {
+      "category": "KULTTUURI",
+      "type": "SIGNAL",
+      "score": 75,
+      "title": "AP Breakthrough Entertainers: Ca7riel & Paco Amoroso’s fresh take on Latin music goes global",
+      "question": "Miksi tämä ilmiö poikkeaa kulttuurin tavallisesta kierrosta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 5 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "The Seattle Times",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcVpfdmZMRTk1X3pvdFl6UG5TRnVSNkE0ZjFpQ1l2T0hwTE5ZR3BkQVJBLWgxUC1UNzNHMUtqenk0eUlRM0ZEbVRrbHpZVTRSRFlpUFVzSDhIUmZ1ZXlwZE9KdWNPUHUwblhxbG1mZE84NHZaUTU4R0NvMjdySVFjVEllNWhSaUJDMnVSS1M0VmdBWU14RVp6eTZuMGx5OVlUeS1yTzktNkt5dDY5OF9mQU0tOFczWmQxaTNsQWwzQTZ6cHBHT181Q3h2bW0?oc=5",
+      "age": "TUORE",
+      "id": "04"
     }
   ],
-  "errors": [],
+  "errors": [
+    "URHEILU: HTTPError: HTTP Error 429: Too Many Requests"
+  ],
   "providers": {
     "KULTTUURI": "Google News",
     "TEKNOLOGIA": "Google News",
-    "TALOUS": "Google News",
-    "URHEILU": "Google News"
+    "TALOUS": "Google News"
   },
   "method_version": "v0.3"
 }
