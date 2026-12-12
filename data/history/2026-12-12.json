@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T09:41:27.446383+00:00",
+  "updated": "09:41 UTC",
+  "rejected": 210,
+  "findings": [
+    {
+      "category": "TEKNOLOGIA",
+      "type": "RECORD WATCH",
+      "score": 81,
+      "title": "New AIIMS record 84% surge in research publications; grants double to Rs 217.56 crore",
+      "question": "Onko tämä yksittäinen havainto vai merkki teknologisen suunnan muutoksesta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 2 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "Education Times",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWW82UURpWHAxa1Y2X3phMTJXYk81SUZIVS1oMk9JQUxjOXFsZk5pM1lEUG5MTlZvQl9IN2hQYmVSUXZ0YjNYdlhrR2pSVHdic3dzRU0yUjlFTUk1RXFoWmtWXzhoQ0ljQ1cwY2lzSGVjT2kzaFd3OFB6WG5HMUpmZHFtRko4a1FaRnhKNVBmLXdldlN6MV9aam5iRnZJbElOZ0pxU1lrbDZYaERvM1QtdTFxY3RkRVZoYi1BNXRqbWJ6T1ZNZmt5NnhMbGJVLUtZdGFadnhxNWRDZW9aV0E?oc=5",
+      "age": "TUORE",
+      "id": "01"
+    },
+    {
+      "category": "KULTTUURI",
+      "type": "SIGNAL",
+      "score": 75,
+      "title": "AP Breakthrough Entertainers: Ca7riel & Paco Amoroso's fresh take on Latin music goes global",
+      "question": "Miksi tämä ilmiö poikkeaa kulttuurin tavallisesta kierrosta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 6 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "Bozeman Daily Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPZ2h4MnVaWTFac3dWbEd6WHpFTk1wV0lIYzBCZjluM1BqY1NBU0FCYTFYX3JQMDhJT3ZOQzZPZEZ1bHQzak4tOEk3MmktTWFWQ0RRX3UwNTBDbVZ0cktSd1F3TVJMTzV5WWlfODNBaWtoUGVUTzcxcDZHZ2VxNkFsSjdSSzJESUx1VEFvcmgzRDFfX0ZGbjMwQ2tsWmgwOVYwY0hLRVo5dk5pT2NTLVVKUkhnVVptUUVfMkRuSk9pT1hBQWlJV01mamNmakN0QWtpTkF1LVF5bTdsbjJTN3JmVVhIN0RZRnRuMXIyVlVhNzdNRVp0bVJwQXhGY2daTmIzelNQaEttTTRkbndhUDV0X1pXVmh6c0ExZUN2Sw?oc=5",
+      "age": "TUORE",
+      "id": "02"
+    }
+  ],
+  "errors": [],
+  "providers": {
+    "KULTTUURI": "Google News",
+    "TEKNOLOGIA": "Google News",
+    "TALOUS": "Google News",
+    "URHEILU": "Google News"
+  },
+  "method_version": "v0.3"
+}
