@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T14:19:40.009896+00:00",
+  "updated": "14:19 UTC",
+  "rejected": 214,
+  "findings": [
+    {
+      "category": "KULTTUURI",
+      "type": "RECORD WATCH",
+      "score": 92,
+      "title": "BTS Reveals Finale Dates for World Tour 'ARIRANG', Setting Unprecedented Record with 7 Shows at Japan National Stadium",
+      "question": "Miksi tämä ilmiö poikkeaa kulttuurin tavallisesta kierrosta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 2 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "SBS Star",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPSkh5aDhVQi12QlozdGRGaWNsVGs0NGJoQVVpbVdrZ2pnM2lzV1l3TW1qNUFRaG5RYlpMMWxvZWlwMzQyQ3FQM0JmVVhvYkhkTjlEWlNWcW1lMV9YeXBUWHdWb1VraFRQTVRRZjB5dEFCRE8xYWg3d2hHWGNNQkNWQ3NmbWZvcG1HZVV2RENObjd0aXUweng1UUV6ekVTVzNfT0QxbFVMT0pjR1VXRnkxeVlaNDNpNVBtcDk1TV8xLU5ISFhVaHFmZ2U5OEdpcEJKZ2xGT3VmdnJSYTVBOFJPVUk2TUwzR09lNnZV?oc=5",
+      "age": "TUORE",
+      "id": "01"
+    },
+    {
+      "category": "KULTTUURI",
+      "type": "RECORD WATCH",
+      "score": 90,
+      "title": "The Odyssey North America Box Office Re-Release: Christopher Nolan's Epic Makes A Strong Comeback, Inches Closer To All-Time R-Rated Record",
+      "question": "Miksi tämä ilmiö poikkeaa kulttuurin tavallisesta kierrosta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 2 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "Koimoi",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNYnBGQUVURzVidkF6YU5jZlhocHF4bklfc2hLbzk3dEIzTGUxR2Fic05IamtRb2J3S1NUNXpYQW9rdmNoRUlIWmxCM1NIVlBnMFBMMzNBWDNCUmZNeTJWMUxLM1FXU1QwR0xsSkY5NmVscnllV1NhQWNHM3VnaXM2dnhVTVFWYW9oWXYwZlh0M0lYU0gxUWpRSmtBUko1MktFS1VDQmQtOWRxUGdzanpXdDVqS3FvMGp2dlh6dGRuYnNNUlhXdmFnZmh3RkNLLUt2ZFhqUHFzRkozN3dsa21RWnF2Wlp6dnFrejI3bjZSaEZ0YTUyUVVqVVFVVnBTN2JE?oc=5",
+      "age": "TUORE",
+      "id": "02"
+    },
+    {
+      "category": "TALOUS",
+      "type": "RECORD WATCH",
+      "score": 86,
+      "title": "India’s merchandise trade deficit hits record high of $49.6B in November as imports surge",
+      "question": "Mitä tämä kertoo ennen kuin tavalliset talousmittarit ehtivät reagoida?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 3 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRUVrUUhBX3FOX3JUWFZSdHFCWEJBSmFpX1A3d1BmeVlhSnBHZnMwZ3hjcXI0RkJWbzFBT2pDeXAxclR3akhtX29vTWJ0OFduNDk0NlV4UzNNQjdST1cwbHM3SlB6SEZqeVN2R3Bhb3M1OGFCaTYtLWdieC1xQTFwR3JsUmt3TjBVckM0VUNQV21hS1NqVVJ3d3lTd19NTnpQUjlTTnNuNG5ZNzBoUVlsR0hTQk81QnVXT0FpdW55VC15dw?oc=5",
+      "age": "TUORE",
+      "id": "03"
+    },
+    {
+      "category": "TALOUS",
+      "type": "RECORD WATCH",
+      "score": 84,
+      "title": "India's goods trade deficit widens to record on oil, gold imports",
+      "question": "Mitä tämä kertoo ennen kuin tavalliset talousmittarit ehtivät reagoida?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 5 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUXJfek5fdlpDTVBrckNFZDNoOFZscThDVW9waVp4b3A4VlpBUER3VnhOV0xpOFlFMkVWNEg2b1U2SjR5WXZRN2Q2LXhsalB1NHFyVTVPcVROZzBPaVZWVEpueXB4YkxfZDk2bkdLcTFMTThBYU1IOU5pYmc5TFViRDVTMWtHNFhNS0d6SzNfTjZIRzhCMm1acGlzOEF1Rk9rX2FWa1hQcUZ2c0ZwOXc?oc=5",
+      "age": "TUORE",
+      "id": "04"
+    }
+  ],
+  "errors": [],
+  "providers": {
+    "KULTTUURI": "Google News",
+    "TEKNOLOGIA": "Google News",
+    "TALOUS": "Google News",
+    "URHEILU": "Google News"
+  },
+  "method_version": "v0.3"
+}
