@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T08:39:33.867497+00:00",
+  "updated": "08:39 UTC",
+  "rejected": 210,
+  "findings": [
+    {
+      "category": "KULTTUURI",
+      "type": "RECORD WATCH",
+      "score": 99,
+      "title": "Goya Awards Nominations: ‘La Bola Negra’ Equals All-Time Record With 20 Nods",
+      "question": "Miksi tämä ilmiö poikkeaa kulttuurin tavallisesta kierrosta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 5 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "Variety",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTFNuMEdXT1IwbFZ3RUt2X1VieThmV1pKaVpsbzZwZGdEeDRYd3IxZzVhemJyWlN3MU1BM0ZOQjd2Q1lhNHhKOUQySzRocUowT013aGtNUXk5dFZ2V3MzVFRDUU16eEdTRUJXc0MwRDk0aDdDTmVQQWFLem9NdERkNlZKTWVxdC12UkZOZS1ma0NZQWRWbjBN?oc=5",
+      "age": "TUORE",
+      "id": "01"
+    },
+    {
+      "category": "TALOUS",
+      "type": "RECORD WATCH",
+      "score": 81,
+      "title": "India's November Trade Deficit Hits Record $49.63 Billion as Oil and Gold Imports Surge",
+      "question": "Mitä tämä kertoo ennen kuin tavalliset talousmittarit ehtivät reagoida?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 2 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "Kalkine India",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOb28yazNpQ1hfNUJUTXUtNVhLVkZLTFd1dDZfbi0yUlJibzRibHExS2oxUGwzNWxyRy12NlpWeFZkZF9LQTFMUFBsOXlWOEpaNjRtT2kxeU1HVGNwRThndklDLWdFeGpPUy11RXFHYkljclp5Mk9POXpjV0NRbFZINWpibG5ZUWFLdEVldUhSbjkzZmstYWZsWlJXeW1wU0Y1Y3FtR1UtVFltV2xvTU5vU2lZMDNTNFdrYW9BdDI1SkNxaU1WRGc?oc=5",
+      "age": "TUORE",
+      "id": "02"
+    },
+    {
+      "category": "KULTTUURI",
+      "type": "RECORD WATCH",
+      "score": 77,
+      "title": "How to use Apple Music Selfie Sing and record videos on iPhone",
+      "question": "Miksi tämä ilmiö poikkeaa kulttuurin tavallisesta kierrosta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 9 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "AppleInsider",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZEtWcHFsNnZWTWd2LWNiZnYtWTRQd09GQ2FnVUlXYm8tRS1yM1JZdm1fS2lxU21VWEUxVlBLb3FVT2hVTDh1a3BSTHN3dWlpYThzVy1sdkNBdUVSTjVEMV9sSm1jZWgwS0lFek5rMy1zdjcwWnRIdnM0ZnhrRTRPU3oxQnFFRWl5YmJpM1BhTVJXd2JqVjlwMlB1MzZFYlFrMkhWVTJFRmdrRkRVYk80OA?oc=5",
+      "age": "TUORE",
+      "id": "03"
+    }
+  ],
+  "errors": [],
+  "providers": {
+    "KULTTUURI": "Google News",
+    "TEKNOLOGIA": "Google News",
+    "TALOUS": "Google News",
+    "URHEILU": "Google News"
+  },
+  "method_version": "v0.3"
+}
