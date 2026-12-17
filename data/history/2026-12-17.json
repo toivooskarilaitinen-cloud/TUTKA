@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T06:00:06.370308+00:00",
+  "updated": "06:00 UTC",
+  "rejected": 247,
+  "findings": [
+    {
+      "category": "TEKNOLOGIA",
+      "type": "RECORD WATCH",
+      "score": 84,
+      "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+      "question": "Onko tämä yksittäinen havainto vai merkki teknologisen suunnan muutoksesta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 4 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HblJuaG9qX29XMlp5UUY3N2RLcldZRmVzZXJiTFNrdmtpeHJnYmtrYU1qTTQtQjVldHJtU0NaZmx3Tk91bjJ0eDc1ajM4VVE2RkF1S2U4RWlBSE0?oc=5",
+      "age": "TUORE",
+      "id": "01"
+    },
+    {
+      "category": "KULTTUURI",
+      "type": "RECORD WATCH",
+      "score": 82,
+      "title": "‘Avengers: Doomsday’ Breaks Advance Ticket Record at Europe's Largest Private Cinema Chain",
+      "question": "Miksi tämä ilmiö poikkeaa kulttuurin tavallisesta kierrosta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 2 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "Yahoo News UK",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTUoyWTFDZ0g1dWNtcUNabVpiRXBWUnFrLTZUU0hiYVVFZnBRX2FUXzh0V3RPNXhqX2gzWm9JVjVaRHAwbUR4TkMxQzhHOWs5R25UV2p3Qk1LR0dmQ0ljY2tqWEVkYVdEU0lua29FeGRJRHhNRzROYXNJTXV3Tjg3anMtTEJzOG8?oc=5",
+      "age": "TUORE",
+      "id": "02"
+    },
+    {
+      "category": "KULTTUURI",
+      "type": "RECORD WATCH",
+      "score": 77,
+      "title": "Apple Music launches Selfie Sing, letting subscribers record and share karaoke videos",
+      "question": "Miksi tämä ilmiö poikkeaa kulttuurin tavallisesta kierrosta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 5 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "Music Business Worldwide",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNN3JRdE45RDBDZ0ZGSWw0NWp0TC0wZ3lXLWlmZjJEN0h5ZE5wWllKTXZLeTQ0UDduSmp2c0hCUmQ1bWJmcTE3dDU3bWl1dmpMYVpXTkJNZ2VoZURON0MwbnhZbWMzaEIxb1dtaEJBRVU1QlcwZlgxVnpQN0xBWV9jb0VwM3MzTnFVT3o0bHZqSEVNWEVLNFVtUVhENUU1a2E2YTVKdTFUY3VfWld0ZG53VnZpUXNmbU03bThrZnBacmNOQQ?oc=5",
+      "age": "TUORE",
+      "id": "03"
+    },
+    {
+      "category": "TEKNOLOGIA",
+      "type": "RECORD WATCH",
+      "score": 77,
+      "title": "Google Agrees to Record 1 Billion Dollar FTC Settlement Over AI in Schools",
+      "question": "Onko tämä yksittäinen havainto vai merkki teknologisen suunnan muutoksesta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 4 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "BeritaJejaring.co.id",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBqeWNEYmJ0MDhPOHJDeFN5d2lPdjdXNEVXUnMzcGhRNzQ1RnJCdlQ4cTdRRkYzbEVUSkVKWktOaktFeUxZZDNlM1dnc3lkbkt3dmh2RzhjNHdRcWRCdUI4RlZ3bnlfUWczdWVVZ3NLNS0?oc=5",
+      "age": "TUORE",
+      "id": "04"
+    }
+  ],
+  "errors": [],
+  "providers": {
+    "KULTTUURI": "Google News",
+    "TEKNOLOGIA": "Google News",
+    "TALOUS": "Google News",
+    "URHEILU": "Google News"
+  },
+  "method_version": "v0.3"
+}
