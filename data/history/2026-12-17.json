@@ -1,18 +1,18 @@
 {
   "date": "2026-12-17",
-  "generated_at": "2026-12-17T13:17:37.278475+00:00",
-  "updated": "13:17 UTC",
-  "rejected": 221,
+  "generated_at": "2026-12-17T22:10:39.906571+00:00",
+  "updated": "22:10 UTC",
+  "rejected": 242,
   "findings": [
     {
       "category": "TEKNOLOGIA",
       "type": "RECORD WATCH",
       "score": 84,
-      "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+      "title": "Europe Fines TikTok Record €1.9 Billion for Addictive Design",
       "question": "Onko tämä yksittäinen havainto vai merkki teknologisen suunnan muutoksesta?",
       "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 4 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HblJuaG9qX29XMlp5UUY3N2RLcldZRmVzZXJiTFNrdmtpeHJnYmtrYU1qTTQtQjVldHJtU0NaZmx3Tk91bjJ0eDc1ajM4VVE2RkF1S2U4RWlBSE0?oc=5",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQXdoa3ZvOHlPSmtVV1JkUUdPNkdFQUlaTlAwVzQ3WkMwV3JkZXdaWVlYTlhySTg5Q1ExYjhEV3lVY1AydFNRamQ2akRPcW9QcjlOTnhycDktd1BZLWduTXBldllXWktXM2VpbjFxT0k5T0tPZG12cE1Fd2lEOUYzLU9pdGJhb1ppN3dlOENkQkdkbTNha2pZZ1lucWZMTkFJRXRQdWZwM1VULXNzeW5V?oc=5",
       "age": "TUORE",
       "id": "01"
     },
@@ -29,14 +29,14 @@
       "id": "02"
     },
     {
-      "category": "KULTTUURI",
+      "category": "TALOUS",
       "type": "RECORD WATCH",
-      "score": 77,
-      "title": "Apple Music Selfie Sing: Record Karaoke Videos Directly on Your iPhone",
-      "question": "Miksi tämä ilmiö poikkeaa kulttuurin tavallisesta kierrosta?",
-      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 5 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
-      "source": "Basic Tutorials",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZXAtMWYtZXZtR3VnOE5WYlVSWmdWV2N3WlJ3MmExZlNneGxSRFU4dnFvVjBLRi1WQXo0Xy0xc3h6Yk85TFphdGVSbmtlOWZCbGhBSVZNZFRCR1FwYldNNEtyNGFSTjhLWkl5RjBQUHlFdS1KbkMwalVTVXNCV1AyUk5QcTBmOWdzZFNBV00wU010dWFvM3gyMkZmSmxsa2txZXFwbldn?oc=5",
+      "score": 81,
+      "title": "India’s Trade Deficit Hits Record $49.63 Billion In Nov As Gold Imports Surge",
+      "question": "Mitä tämä kertoo ennen kuin tavalliset talousmittarit ehtivät reagoida?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 2 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "BW Businessworld",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMUVLUTlhcThLZ0hhMmtVUVdXTjIyMGVqSE5yREtsVmpvR2RlZkVaWWdnSDVncHNNQmpkYW91WW9fTk9ucVdFVEVuYUM5UUVvWkl0MmFyVFBHR0R0czhLYXRsaVFoVzVfZ24tUFIyYzdXcDJHTlkxS3hqcHhUVUVfZG83OUQ5Q1ljVmllYTk1OWMyX1M3NEUxSkp4Qm1teWNPVkQ2THdfLXVhZDIxTmlxMUhYM1ppWXNKMVZMaA?oc=5",
       "age": "TUORE",
       "id": "03"
     },
@@ -44,11 +44,11 @@
       "category": "TEKNOLOGIA",
       "type": "RECORD WATCH",
       "score": 77,
-      "title": "Google Agrees to Record 1 Billion Dollar FTC Settlement Over AI in Schools",
+      "title": "Google to pay record $1bn over ‘pushing’ AI tools on children and schools",
       "question": "Onko tämä yksittäinen havainto vai merkki teknologisen suunnan muutoksesta?",
-      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 4 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
-      "source": "BeritaJejaring.co.id",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBqeWNEYmJ0MDhPOHJDeFN5d2lPdjdXNEVXUnMzcGhRNzQ1RnJCdlQ4cTdRRkYzbEVUSkVKWktOaktFeUxZZDNlM1dnc3lkbkt3dmh2RzhjNHdRcWRCdUI4RlZ3bnlfUWczdWVVZ3NLNS0?oc=5",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 5 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "KBC Digital",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQTczR2JOUXU5V3RwcE9RdXJtSDJQX191TF9WdDF6X3Qwc21jRDJ4dHNBMkVUWVZtcVY5Smgzclo4aFBpMXUtMHhwVU9pWDNHVVp2OTFIdGhQVUVuOFRrdEpmXzJ0QXFZN2Vsc3NuNEp1VXJ1ZWV0aHpmQ0hIcEtQMTVnekRQVGRSRzVlSGRLV3lNMVVhbFo5VQ?oc=5",
       "age": "TUORE",
       "id": "04"
     }
@@ -57,7 +57,7 @@
   "providers": {
     "KULTTUURI": "Google News",
     "TEKNOLOGIA": "Google News",
-    "TALOUS": "GDELT",
+    "TALOUS": "Google News",
     "URHEILU": "Google News"
   },
   "method_version": "v0.3"
