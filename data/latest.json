@@ -1,8 +1,8 @@
 {
   "date": "2026-12-17",
-  "generated_at": "2026-12-17T06:00:06.370308+00:00",
-  "updated": "06:00 UTC",
-  "rejected": 247,
+  "generated_at": "2026-12-17T13:17:37.278475+00:00",
+  "updated": "13:17 UTC",
+  "rejected": 221,
   "findings": [
     {
       "category": "TEKNOLOGIA",
@@ -23,8 +23,8 @@
       "title": "‘Avengers: Doomsday’ Breaks Advance Ticket Record at Europe's Largest Private Cinema Chain",
       "question": "Miksi tämä ilmiö poikkeaa kulttuurin tavallisesta kierrosta?",
       "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 2 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
-      "source": "Yahoo News UK",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTUoyWTFDZ0g1dWNtcUNabVpiRXBWUnFrLTZUU0hiYVVFZnBRX2FUXzh0V3RPNXhqX2gzWm9JVjVaRHAwbUR4TkMxQzhHOWs5R25UV2p3Qk1LR0dmQ0ljY2tqWEVkYVdEU0lua29FeGRJRHhNRzROYXNJTXV3Tjg3anMtTEJzOG8?oc=5",
+      "source": "Men's Journal",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRzhxNE0tWVVqNDlHRTA0T0FtcUJSLTlrQ1p1TW9RTTd0WVlNb3RsM1dWd3ZUWVBGTGc3cjI5WlJHUGdwUDF5bl9DMmhTYmFuZ3VJTnZFYmt1Z3paS1ExX0UyUV9FOU1hRFBXajZESVVSUl8xYzc4VmVEMDhfRW9VOVhldVQwd0hhSUpNM18yZjlSWmgxdGxCTVFJamlZTW5HakNJd0Q3Zndza0tpZU9pVEZETl9veGJZUVNV?oc=5",
       "age": "TUORE",
       "id": "02"
     },
@@ -32,11 +32,11 @@
       "category": "KULTTUURI",
       "type": "RECORD WATCH",
       "score": 77,
-      "title": "Apple Music launches Selfie Sing, letting subscribers record and share karaoke videos",
+      "title": "Apple Music Selfie Sing: Record Karaoke Videos Directly on Your iPhone",
       "question": "Miksi tämä ilmiö poikkeaa kulttuurin tavallisesta kierrosta?",
       "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 5 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
-      "source": "Music Business Worldwide",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNN3JRdE45RDBDZ0ZGSWw0NWp0TC0wZ3lXLWlmZjJEN0h5ZE5wWllKTXZLeTQ0UDduSmp2c0hCUmQ1bWJmcTE3dDU3bWl1dmpMYVpXTkJNZ2VoZURON0MwbnhZbWMzaEIxb1dtaEJBRVU1QlcwZlgxVnpQN0xBWV9jb0VwM3MzTnFVT3o0bHZqSEVNWEVLNFVtUVhENUU1a2E2YTVKdTFUY3VfWld0ZG53VnZpUXNmbU03bThrZnBacmNOQQ?oc=5",
+      "source": "Basic Tutorials",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZXAtMWYtZXZtR3VnOE5WYlVSWmdWV2N3WlJ3MmExZlNneGxSRFU4dnFvVjBLRi1WQXo0Xy0xc3h6Yk85TFphdGVSbmtlOWZCbGhBSVZNZFRCR1FwYldNNEtyNGFSTjhLWkl5RjBQUHlFdS1KbkMwalVTVXNCV1AyUk5QcTBmOWdzZFNBV00wU010dWFvM3gyMkZmSmxsa2txZXFwbldn?oc=5",
       "age": "TUORE",
       "id": "03"
     },
@@ -57,7 +57,7 @@
   "providers": {
     "KULTTUURI": "Google News",
     "TEKNOLOGIA": "Google News",
-    "TALOUS": "Google News",
+    "TALOUS": "GDELT",
     "URHEILU": "Google News"
   },
   "method_version": "v0.3"
