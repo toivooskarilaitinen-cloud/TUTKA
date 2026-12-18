@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T05:30:59.646121+00:00",
+  "updated": "05:30 UTC",
+  "rejected": 247,
+  "findings": [
+    {
+      "category": "TEKNOLOGIA",
+      "type": "RECORD WATCH",
+      "score": 84,
+      "title": "Europe Fines TikTok Record €1.9 Billion for Addictive Design",
+      "question": "Onko tämä yksittäinen havainto vai merkki teknologisen suunnan muutoksesta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 5 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQXdoa3ZvOHlPSmtVV1JkUUdPNkdFQUlaTlAwVzQ3WkMwV3JkZXdaWVlYTlhySTg5Q1ExYjhEV3lVY1AydFNRamQ2akRPcW9QcjlOTnhycDktd1BZLWduTXBldllXWktXM2VpbjFxT0k5T0tPZG12cE1Fd2lEOUYzLU9pdGJhb1ppN3dlOENkQkdkbTNha2pZZ1lucWZMTkFJRXRQdWZwM1VULXNzeW5V?oc=5",
+      "age": "TUORE",
+      "id": "01"
+    },
+    {
+      "category": "TEKNOLOGIA",
+      "type": "RECORD WATCH",
+      "score": 77,
+      "title": "EU hits TikTok with record $3.1 billion fine over ‘addictive’ design",
+      "question": "Onko tämä yksittäinen havainto vai merkki teknologisen suunnan muutoksesta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 5 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "SmartCompany",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdkxpSU1SYzVITUdfU19oU2EzYjNlSXo1QUg1YjNTS0dJcnNoZm1JbHRuZ1dmbmNQZHNrMkNkS1cyME5oYk9XeTJmaW4yTEdRUUY2bk5TX2ZhazV3Q1FHMWF1UERoeUxZeXpVQklQUGtRNFhPWjUydFpqU1I1VkxhaEpWYlNrQWt4QXJSN2hoV1h0cEpNcWdZYUpHdnZEbFlLU2JBcE9iek00cHN4OHNIZE4xX2hiR3c?oc=5",
+      "age": "TUORE",
+      "id": "02"
+    }
+  ],
+  "errors": [],
+  "providers": {
+    "KULTTUURI": "Google News",
+    "TEKNOLOGIA": "Google News",
+    "TALOUS": "Google News",
+    "URHEILU": "Google News"
+  },
+  "method_version": "v0.3"
+}

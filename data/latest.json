@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-17",
-  "generated_at": "2026-12-17T22:10:39.906571+00:00",
-  "updated": "22:10 UTC",
-  "rejected": 242,
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T05:30:59.646121+00:00",
+  "updated": "05:30 UTC",
+  "rejected": 247,
   "findings": [
     {
       "category": "TEKNOLOGIA",
@@ -10,47 +10,23 @@
       "score": 84,
       "title": "Europe Fines TikTok Record €1.9 Billion for Addictive Design",
       "question": "Onko tämä yksittäinen havainto vai merkki teknologisen suunnan muutoksesta?",
-      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 4 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 5 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
       "source": "Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQXdoa3ZvOHlPSmtVV1JkUUdPNkdFQUlaTlAwVzQ3WkMwV3JkZXdaWVlYTlhySTg5Q1ExYjhEV3lVY1AydFNRamQ2akRPcW9QcjlOTnhycDktd1BZLWduTXBldllXWktXM2VpbjFxT0k5T0tPZG12cE1Fd2lEOUYzLU9pdGJhb1ppN3dlOENkQkdkbTNha2pZZ1lucWZMTkFJRXRQdWZwM1VULXNzeW5V?oc=5",
       "age": "TUORE",
       "id": "01"
     },
     {
-      "category": "KULTTUURI",
-      "type": "RECORD WATCH",
-      "score": 82,
-      "title": "‘Avengers: Doomsday’ Breaks Advance Ticket Record at Europe's Largest Private Cinema Chain",
-      "question": "Miksi tämä ilmiö poikkeaa kulttuurin tavallisesta kierrosta?",
-      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 2 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
-      "source": "Men's Journal",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRzhxNE0tWVVqNDlHRTA0T0FtcUJSLTlrQ1p1TW9RTTd0WVlNb3RsM1dWd3ZUWVBGTGc3cjI5WlJHUGdwUDF5bl9DMmhTYmFuZ3VJTnZFYmt1Z3paS1ExX0UyUV9FOU1hRFBXajZESVVSUl8xYzc4VmVEMDhfRW9VOVhldVQwd0hhSUpNM18yZjlSWmgxdGxCTVFJamlZTW5HakNJd0Q3Zndza0tpZU9pVEZETl9veGJZUVNV?oc=5",
-      "age": "TUORE",
-      "id": "02"
-    },
-    {
-      "category": "TALOUS",
-      "type": "RECORD WATCH",
-      "score": 81,
-      "title": "India’s Trade Deficit Hits Record $49.63 Billion In Nov As Gold Imports Surge",
-      "question": "Mitä tämä kertoo ennen kuin tavalliset talousmittarit ehtivät reagoida?",
-      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 2 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
-      "source": "BW Businessworld",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMUVLUTlhcThLZ0hhMmtVUVdXTjIyMGVqSE5yREtsVmpvR2RlZkVaWWdnSDVncHNNQmpkYW91WW9fTk9ucVdFVEVuYUM5UUVvWkl0MmFyVFBHR0R0czhLYXRsaVFoVzVfZ24tUFIyYzdXcDJHTlkxS3hqcHhUVUVfZG83OUQ5Q1ljVmllYTk1OWMyX1M3NEUxSkp4Qm1teWNPVkQ2THdfLXVhZDIxTmlxMUhYM1ppWXNKMVZMaA?oc=5",
-      "age": "TUORE",
-      "id": "03"
-    },
-    {
       "category": "TEKNOLOGIA",
       "type": "RECORD WATCH",
       "score": 77,
-      "title": "Google to pay record $1bn over ‘pushing’ AI tools on children and schools",
+      "title": "EU hits TikTok with record $3.1 billion fine over ‘addictive’ design",
       "question": "Onko tämä yksittäinen havainto vai merkki teknologisen suunnan muutoksesta?",
       "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 5 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
-      "source": "KBC Digital",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQTczR2JOUXU5V3RwcE9RdXJtSDJQX191TF9WdDF6X3Qwc21jRDJ4dHNBMkVUWVZtcVY5Smgzclo4aFBpMXUtMHhwVU9pWDNHVVp2OTFIdGhQVUVuOFRrdEpmXzJ0QXFZN2Vsc3NuNEp1VXJ1ZWV0aHpmQ0hIcEtQMTVnekRQVGRSRzVlSGRLV3lNMVVhbFo5VQ?oc=5",
+      "source": "SmartCompany",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdkxpSU1SYzVITUdfU19oU2EzYjNlSXo1QUg1YjNTS0dJcnNoZm1JbHRuZ1dmbmNQZHNrMkNkS1cyME5oYk9XeTJmaW4yTEdRUUY2bk5TX2ZhazV3Q1FHMWF1UERoeUxZeXpVQklQUGtRNFhPWjUydFpqU1I1VkxhaEpWYlNrQWt4QXJSN2hoV1h0cEpNcWdZYUpHdnZEbFlLU2JBcE9iek00cHN4OHNIZE4xX2hiR3c?oc=5",
       "age": "TUORE",
-      "id": "04"
+      "id": "02"
     }
   ],
   "errors": [],
