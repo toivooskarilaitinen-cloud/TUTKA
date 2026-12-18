@@ -1,9 +1,33 @@
 {
   "date": "2026-12-18",
-  "generated_at": "2026-12-18T05:30:59.646121+00:00",
-  "updated": "05:30 UTC",
-  "rejected": 247,
+  "generated_at": "2026-12-18T12:55:00.958123+00:00",
+  "updated": "12:55 UTC",
+  "rejected": 239,
   "findings": [
+    {
+      "category": "KULTTUURI",
+      "type": "RECORD WATCH",
+      "score": 99,
+      "title": "Will Avengers: Doomsday Set the All-Time Box Office Record? Marvel Epic Tracks for Historic $400M Opening",
+      "question": "Miksi tämä ilmiö poikkeaa kulttuurin tavallisesta kierrosta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 2 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "International Business Times Australia",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcVdZOW5rLUxXeEJuZ3cxT3gwOFQwT2k5eS1CY1hveDNTNUFSYUJ4cUc5ai1YZVl1Z1BqMTJqcG1wYklsWU5pNXlyR3ZaUnc4aFlZSU5WaGZMNHA4aW1pd1BlSHNLZU04OWJGS092YmRtcHJ0NGVyZVhiZTVoSkQ5WF9fRUgyMkJtSXRtaA?oc=5",
+      "age": "TUORE",
+      "id": "01"
+    },
+    {
+      "category": "KULTTUURI",
+      "type": "RECORD WATCH",
+      "score": 91,
+      "title": "Avengers Doomsday Sets Historic Box Office Record for Marvel in India",
+      "question": "Miksi tämä ilmiö poikkeaa kulttuurin tavallisesta kierrosta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 5 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "FlipItMoney",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS09Va3E0dEx6SWFRaTlKZE1ENmw3cUhBbHpOTU5GdFpSSmhobkNWakNKZExlVW5PVmJvMFZ1S2hnYUNGYW4yZl84bGRoRnNNWGdxTFBhUnE4ZTBvWTZnQVJXcGZVdlp2dHFTM3lmQUVzTTg2S3F5cjh5bUR3SlR5ek1oTjFfM0NNbVFlTld2a2JaNWxYcFotdy02dGw?oc=5",
+      "age": "TUORE",
+      "id": "02"
+    },
     {
       "category": "TEKNOLOGIA",
       "type": "RECORD WATCH",
@@ -11,10 +35,10 @@
       "title": "Europe Fines TikTok Record €1.9 Billion for Addictive Design",
       "question": "Onko tämä yksittäinen havainto vai merkki teknologisen suunnan muutoksesta?",
       "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 5 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQXdoa3ZvOHlPSmtVV1JkUUdPNkdFQUlaTlAwVzQ3WkMwV3JkZXdaWVlYTlhySTg5Q1ExYjhEV3lVY1AydFNRamQ2akRPcW9QcjlOTnhycDktd1BZLWduTXBldllXWktXM2VpbjFxT0k5T0tPZG12cE1Fd2lEOUYzLU9pdGJhb1ppN3dlOENkQkdkbTNha2pZZ1lucWZMTkFJRXRQdWZwM1VULXNzeW5V?oc=5",
       "age": "TUORE",
-      "id": "01"
+      "id": "03"
     },
     {
       "category": "TEKNOLOGIA",
@@ -26,7 +50,7 @@
       "source": "SmartCompany",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdkxpSU1SYzVITUdfU19oU2EzYjNlSXo1QUg1YjNTS0dJcnNoZm1JbHRuZ1dmbmNQZHNrMkNkS1cyME5oYk9XeTJmaW4yTEdRUUY2bk5TX2ZhazV3Q1FHMWF1UERoeUxZeXpVQklQUGtRNFhPWjUydFpqU1I1VkxhaEpWYlNrQWt4QXJSN2hoV1h0cEpNcWdZYUpHdnZEbFlLU2JBcE9iek00cHN4OHNIZE4xX2hiR3c?oc=5",
       "age": "TUORE",
-      "id": "02"
+      "id": "04"
     }
   ],
   "errors": [],
