@@ -1,21 +1,9 @@
 {
   "date": "2026-12-19",
-  "generated_at": "2026-12-19T12:21:31.353933+00:00",
-  "updated": "12:21 UTC",
-  "rejected": 231,
+  "generated_at": "2026-12-19T21:25:51.429082+00:00",
+  "updated": "21:25 UTC",
+  "rejected": 230,
   "findings": [
-    {
-      "category": "KULTTUURI",
-      "type": "RECORD WATCH",
-      "score": 85,
-      "title": "Elton John breaks Kate Bush’s record for longest path to UK No 1 with Step Into Christmas",
-      "question": "Miksi tämä ilmiö poikkeaa kulttuurin tavallisesta kierrosta?",
-      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 1 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
-      "source": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNV3piS1Y4cHVHRWR5Tjh5ZXVGa3doamNzUTNtYlJYR2RKRURKZXVVa0hGdDVIdEJTVmVTUkw5Sm9DUmdSSjFBQ2JaVDRhaFJrdjdYcERxcG5fWGRTMXZLMkU2bjFBT2Z4ZW9sYXE5QldYMEltSGs4d2hMNFg1Szh1aWRJSVJQZ0xuM1lsQ2pOX3E1U0UwUGc5MUF1MksyajQyLVpyYkMxWG8wWDdkVG9nTWZJcDd4b1BZMlM5T212NGg0aldiLWhDX2lyd1Rvd2c?oc=5",
-      "age": "TUORE",
-      "id": "01"
-    },
     {
       "category": "URHEILU",
       "type": "ANOMALY",
@@ -26,19 +14,19 @@
       "source": "WTHR",
       "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNRFRGSEhqR2gtRUxlS2RETkhZa29xYkh4Y3dic0RUb3JPT1ZZbHBLRXlSSkdfdUJfUng4QXdiUmIwQnozQW1YRXNIWC1VWjJTd0Y5NGJUZnlLeHVua1Z5eDhBVjZnMmxWVTdybFVDZ2VZTE10Zjc2V1BXUWtmbWowbGVJUHVrc1h0ZHlwRmZ2Um15NTQ1dXJwWFN6WU9fbHdza1JDT1Z6dXJQQ1VXVUpKQ0hiSGVrbmJmVkpNSzlWSy1sakw2Ylo2MUFHNE9zOG9TZEtISHQ3dW5UTFlIUVFEN0xzZGh6R0RYdUFfWHpjcXdnOG85cUFLdlFYX2NuX2p5NUJiSElSNHNvcEMxRVE?oc=5",
       "age": "TUORE",
-      "id": "02"
+      "id": "01"
     },
     {
       "category": "KULTTUURI",
       "type": "RECORD WATCH",
       "score": 77,
-      "title": "Avengers: Doomsday Sets Rs. 150 Crore Opening Day Record",
+      "title": "Avengers: Doomsday Sets a New Japan Box Office Record",
       "question": "Miksi tämä ilmiö poikkeaa kulttuurin tavallisesta kierrosta?",
-      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 5 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
-      "source": "The CSR Journal",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPQ2syQlE3TzJza014dGZiWVVsWWx4OXFScURFdzNzdXRhZ1RDUElpamt1X3pDR1FXUU5ncmpCSjZ0V2ZzelpXeWhFbWVveW1BYTRZMFRtVTctam9yTmhwcldRYVZablVQMG1tNnozUndBelNJZ3RyeVl3MUpla2pOX2pyQ2wyRkZtdmRfVFFkQk9leThadWFZTUhDWU9sYUtGdWNnUWRhc2xsc1dsY3ZkcFhvQ2N5bWp0RmxtOFo4V1lCSUZIVlNVajdYdkhsSVVKSlp2NHVBUHhQdXNMaThxcjM5SnJMOFk?oc=5",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 4 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "KarloBag.eu",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVWRHcDlZVkVabWhUQUJRNUNESmNpaGU2WUdRX0FzQTd2cEdhUWxhNC1PcVJCSVVpeW1NTUNURWxzbGZWOEEwLW9SczFOS3hSZlZiX25MajNSWEVna3RzdXNCZTRUX1dZb083ejhwVl9mQ0xhekZKcmktTU9BTDN1dHgzLXFsUS1xV0ZUUjNqWFE1cWFwYUZFajdabk5KMzZxQzVsMnVXbGNVc21lTFBaODU0SFJoRElRZlE?oc=5",
       "age": "TUORE",
-      "id": "03"
+      "id": "02"
     }
   ],
   "errors": [],
