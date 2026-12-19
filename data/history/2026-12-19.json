@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T05:21:59.453193+00:00",
+  "updated": "05:21 UTC",
+  "rejected": 231,
+  "findings": [
+    {
+      "category": "KULTTUURI",
+      "type": "RECORD WATCH",
+      "score": 91,
+      "title": "Avengers Doomsday Sets Historic Box Office Record for Marvel in India",
+      "question": "Miksi tämä ilmiö poikkeaa kulttuurin tavallisesta kierrosta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 4 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "FlipItMoney",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS09Va3E0dEx6SWFRaTlKZE1ENmw3cUhBbHpOTU5GdFpSSmhobkNWakNKZExlVW5PVmJvMFZ1S2hnYUNGYW4yZl84bGRoRnNNWGdxTFBhUnE4ZTBvWTZnQVJXcGZVdlp2dHFTM3lmQUVzTTg2S3F5cjh5bUR3SlR5ek1oTjFfM0NNbVFlTld2a2JaNWxYcFotdy02dGw?oc=5",
+      "age": "TUORE",
+      "id": "01"
+    },
+    {
+      "category": "KULTTUURI",
+      "type": "RECORD WATCH",
+      "score": 85,
+      "title": "Elton John breaks Kate Bush’s record for longest path to UK No 1 with Step Into Christmas",
+      "question": "Miksi tämä ilmiö poikkeaa kulttuurin tavallisesta kierrosta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 1 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNV3piS1Y4cHVHRWR5Tjh5ZXVGa3doamNzUTNtYlJYR2RKRURKZXVVa0hGdDVIdEJTVmVTUkw5Sm9DUmdSSjFBQ2JaVDRhaFJrdjdYcERxcG5fWGRTMXZLMkU2bjFBT2Z4ZW9sYXE5QldYMEltSGs4d2hMNFg1Szh1aWRJSVJQZ0xuM1lsQ2pOX3E1U0UwUGc5MUF1MksyajQyLVpyYkMxWG8wWDdkVG9nTWZJcDd4b1BZMlM5T212NGg0aldiLWhDX2lyd1Rvd2c?oc=5",
+      "age": "TUORE",
+      "id": "02"
+    },
+    {
+      "category": "URHEILU",
+      "type": "ANOMALY",
+      "score": 83,
+      "title": "Thousands fill Assembly Hall as Indiana celebrates unprecedented football-basketball doubleheader",
+      "question": "Onko kyse aidosta poikkeamasta vai nopeasti korjaantuvasta sattumasta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 5 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "Bozeman Daily Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQM044ck4wV0Q4emctREZ0dnpxZ25jdVk4MXlmY3RFZFU3R190cC1RZTVhNnplU1FvZmYtQTU4TklsT0NOanc5bFVLd3lJeUNjazJmZVZBWmlUUkdLd1ZWZnhKY2pNXzNyZUtNZDF5d1BFMFBlbGM3OTBIUHU1N2x5c3VGeWxULTlNMDkzQTBDclNWRURTTHlUWnM4QjJGWFBva1kwTHNzRW1hVW5JTUV1NjctYVVFRUdCQVpsclJ5eTlDallLVmhKUnY3dGlQeTJQN2Z3UnF1eC02SlF0aXR1d1hjQm94SlRRZjlBZEx1SXFYSG5SR2lRUm92VUhiTVI2RmxBaEtzWFVCMjM3aUJRcnhfWjRKR2FoVU1MNDhWbXNSeTA?oc=5",
+      "age": "TUORE",
+      "id": "03"
+    }
+  ],
+  "errors": [],
+  "providers": {
+    "KULTTUURI": "Google News",
+    "TEKNOLOGIA": "Google News",
+    "TALOUS": "Google News",
+    "URHEILU": "Google News"
+  },
+  "method_version": "v0.3"
+}
