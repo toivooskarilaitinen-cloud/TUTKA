@@ -1,8 +1,8 @@
 {
   "date": "2026-12-20",
-  "generated_at": "2026-12-20T05:11:53.528177+00:00",
-  "updated": "05:11 UTC",
-  "rejected": 228,
+  "generated_at": "2026-12-20T12:28:21.006942+00:00",
+  "updated": "12:28 UTC",
+  "rejected": 233,
   "findings": [
     {
       "category": "KULTTUURI",
@@ -10,7 +10,7 @@
       "score": 99,
       "title": "Avengers: Doomsday Box Office: Record $180M Opening Day as Marvel Heads for an All-Time Opening Weekend",
       "question": "Miksi tämä ilmiö poikkeaa kulttuurin tavallisesta kierrosta?",
-      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 6 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 7 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
       "source": "BBN Times",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbFk4YVBNWVJsaU5UeVlqNjIyWlBaYzJ0d1NILW5VNHlUWTRHVWs2QXRiRXljTC12eVVYYzQ2QlliVjg4cGYxNGtSaG9vNDZVb0RWd2hZY0xhSjViRVhxSC0zZXVYa0h2bHVTNGRIQ2h0cDF3aVZzQ2xYQzhqaW9ETkdfT2ZaZ3I1QU94TmdqLTNNNVI0eVdRYml0T2wydXJrbGRGWmtFNkFHZkxwdHdhRTdmelVzenJvMHZGem5XZFdObUNPMFR4bGdTNUVZQQ?oc=5",
       "age": "TUORE",
@@ -20,11 +20,11 @@
       "category": "KULTTUURI",
       "type": "RECORD WATCH",
       "score": 77,
-      "title": "'Avengers: Doomsday' Breaks Opening Day Record with $180 Million",
+      "title": "Avengers: Doomsday box office: Russo Brothers film breaks another India record",
       "question": "Miksi tämä ilmiö poikkeaa kulttuurin tavallisesta kierrosta?",
-      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 7 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
-      "source": "Variety",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbnhjQ0c2LVpvMXFHQlJVbDljczRtR1Z3R2s4MmJ1TFJOSm9xZnRFWGhGTGNjT2stT0pDZXJNRDY0ZkhmRXN4b2U3a0VRVTQ3Y2ZhQVNESzVIblNBWjA3WmhxLU81VlhNVG5KRGxLQ0lDNzZFTElCeHZiNVJkdmdNWEhWUkhpMDBuV2R2aVZZQy1CcGM3aThJMEE0MUEyaDFRNDk4d0lhSng0UzQ?oc=5",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 4 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "Cinema Express",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdmhzRllqeTFISzg4NWNtSURMeDFXZ3NMNlYtb0Y1bnFOdDlLenlBam1MTVdUbEgwTTB5b0RyaV9Za0V4cW9WY2wzS0VvUnNnaDNScFFRNmpoYzdjSjFEVzJMUWY1SVNHLUtZSEhwbWhHcEhUWXVyMVo3WndTQnBWblNSeU9qLUdhbFIwYXJua3VKbGZJWTk1N1B5bGJEMUc0elRrQncyQXIxZFdtVFhuZTNJOUswT1VNQjJIXzNuOTJVMjltc2VWSVVkUdIB2AFBVV95cUxPXzF3MnVxc0hod3hLb2dveDZDTHlvbm5zQ3EwMFNldWlHaEZZRXFSNl9EM1hXaHZUSEFmOG5pTV9nMHBadkp6RjBmdThnQkVERE92VGZKblgtWnJ3RDNwaXA1MmN5Yk9iUTU0b0hxS0VzcDRZYXk0UWEyWHNlSVM3UUliSloyMGFSWmR3bVpLelFlaXd6Qm1RUGd1YkY5WXhUcFBtMFdCMlExdndoNW1CTGthSTd0ekhDR3JLQ180UTZrVGV5R05xakFWU2dvckZrRmsxQV96aHU?oc=5",
       "age": "TUORE",
       "id": "02"
     }
