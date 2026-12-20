@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T05:11:53.528177+00:00",
+  "updated": "05:11 UTC",
+  "rejected": 228,
+  "findings": [
+    {
+      "category": "KULTTUURI",
+      "type": "RECORD WATCH",
+      "score": 99,
+      "title": "Avengers: Doomsday Box Office: Record $180M Opening Day as Marvel Heads for an All-Time Opening Weekend",
+      "question": "Miksi tämä ilmiö poikkeaa kulttuurin tavallisesta kierrosta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 6 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "BBN Times",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbFk4YVBNWVJsaU5UeVlqNjIyWlBaYzJ0d1NILW5VNHlUWTRHVWs2QXRiRXljTC12eVVYYzQ2QlliVjg4cGYxNGtSaG9vNDZVb0RWd2hZY0xhSjViRVhxSC0zZXVYa0h2bHVTNGRIQ2h0cDF3aVZzQ2xYQzhqaW9ETkdfT2ZaZ3I1QU94TmdqLTNNNVI0eVdRYml0T2wydXJrbGRGWmtFNkFHZkxwdHdhRTdmelVzenJvMHZGem5XZFdObUNPMFR4bGdTNUVZQQ?oc=5",
+      "age": "TUORE",
+      "id": "01"
+    },
+    {
+      "category": "KULTTUURI",
+      "type": "RECORD WATCH",
+      "score": 77,
+      "title": "'Avengers: Doomsday' Breaks Opening Day Record with $180 Million",
+      "question": "Miksi tämä ilmiö poikkeaa kulttuurin tavallisesta kierrosta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 7 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "Variety",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbnhjQ0c2LVpvMXFHQlJVbDljczRtR1Z3R2s4MmJ1TFJOSm9xZnRFWGhGTGNjT2stT0pDZXJNRDY0ZkhmRXN4b2U3a0VRVTQ3Y2ZhQVNESzVIblNBWjA3WmhxLU81VlhNVG5KRGxLQ0lDNzZFTElCeHZiNVJkdmdNWEhWUkhpMDBuV2R2aVZZQy1CcGM3aThJMEE0MUEyaDFRNDk4d0lhSng0UzQ?oc=5",
+      "age": "TUORE",
+      "id": "02"
+    }
+  ],
+  "errors": [],
+  "providers": {
+    "KULTTUURI": "Google News",
+    "TEKNOLOGIA": "Google News",
+    "TALOUS": "Google News",
+    "URHEILU": "Google News"
+  },
+  "method_version": "v0.3"
+}
