@@ -1,18 +1,18 @@
 {
   "date": "2026-12-20",
-  "generated_at": "2026-12-20T12:28:21.006942+00:00",
-  "updated": "12:28 UTC",
-  "rejected": 233,
+  "generated_at": "2026-12-20T21:42:52.943152+00:00",
+  "updated": "21:42 UTC",
+  "rejected": 199,
   "findings": [
     {
       "category": "KULTTUURI",
       "type": "RECORD WATCH",
-      "score": 99,
-      "title": "Avengers: Doomsday Box Office: Record $180M Opening Day as Marvel Heads for an All-Time Opening Weekend",
+      "score": 90,
+      "title": "'Avengers: Doomsday' Sets All-Time Domestic Opening Record, Second-Biggest Global Debut Ever",
       "question": "Miksi tämä ilmiö poikkeaa kulttuurin tavallisesta kierrosta?",
-      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 7 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
-      "source": "BBN Times",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbFk4YVBNWVJsaU5UeVlqNjIyWlBaYzJ0d1NILW5VNHlUWTRHVWs2QXRiRXljTC12eVVYYzQ2QlliVjg4cGYxNGtSaG9vNDZVb0RWd2hZY0xhSjViRVhxSC0zZXVYa0h2bHVTNGRIQ2h0cDF3aVZzQ2xYQzhqaW9ETkdfT2ZaZ3I1QU94TmdqLTNNNVI0eVdRYml0T2wydXJrbGRGWmtFNkFHZkxwdHdhRTdmelVzenJvMHZGem5XZFdObUNPMFR4bGdTNUVZQQ?oc=5",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 2 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "The Walt Disney Company",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQakY4YVRMOW42eUd1MDhSWjBvc3BwdmFFRmRwanZBNENzOGNNbE90OXdERUMtYlotcnNaT3BVUWVhRlpxNERuNDdTdC1KU3dKLXIwLUdQSG8zWGNVN2VaNTBGeE1wUjNoR1doUVROenlLOTZKd2liaGw0ZUxaYVFFR3V5S2wzNWxWSWc?oc=5",
       "age": "TUORE",
       "id": "01"
     },
@@ -20,11 +20,11 @@
       "category": "KULTTUURI",
       "type": "RECORD WATCH",
       "score": 77,
-      "title": "Avengers: Doomsday box office: Russo Brothers film breaks another India record",
+      "title": "‘Avengers: Doomsday’ and ‘Dune 3’ Obliterate Record for Biggest Weekend in Box Office History With $465 Million",
       "question": "Miksi tämä ilmiö poikkeaa kulttuurin tavallisesta kierrosta?",
       "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 4 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
-      "source": "Cinema Express",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdmhzRllqeTFISzg4NWNtSURMeDFXZ3NMNlYtb0Y1bnFOdDlLenlBam1MTVdUbEgwTTB5b0RyaV9Za0V4cW9WY2wzS0VvUnNnaDNScFFRNmpoYzdjSjFEVzJMUWY1SVNHLUtZSEhwbWhHcEhUWXVyMVo3WndTQnBWblNSeU9qLUdhbFIwYXJua3VKbGZJWTk1N1B5bGJEMUc0elRrQncyQXIxZFdtVFhuZTNJOUswT1VNQjJIXzNuOTJVMjltc2VWSVVkUdIB2AFBVV95cUxPXzF3MnVxc0hod3hLb2dveDZDTHlvbm5zQ3EwMFNldWlHaEZZRXFSNl9EM1hXaHZUSEFmOG5pTV9nMHBadkp6RjBmdThnQkVERE92VGZKblgtWnJ3RDNwaXA1MmN5Yk9iUTU0b0hxS0VzcDRZYXk0UWEyWHNlSVM3UUliSloyMGFSWmR3bVpLelFlaXd6Qm1RUGd1YkY5WXhUcFBtMFdCMlExdndoNW1CTGthSTd0ekhDR3JLQ180UTZrVGV5R05xakFWU2dvckZrRmsxQV96aHU?oc=5",
+      "source": "Variety",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc1lOc01na2ZwMnVvc3BwTGdmZXRpSUhlN1pOWlhyQUFDbnBmek9rVFVjcXU2cHk4UDh5S1J2c001c05hTWktQW5kLTRVdzBtSEhhOGNXbnpuS180R190M1Jtd05wak5Zb0QzbXd1eUJCeXJDWXpMQmlsTkcxLU5LaUNtc3lrbWJoeFdBeG9saUk2Unc1ak9qRF9HRkNTTElRUFhvUlNLMWpOR1VqVEN3Wg?oc=5",
       "age": "TUORE",
       "id": "02"
     }
@@ -33,7 +33,7 @@
   "providers": {
     "KULTTUURI": "Google News",
     "TEKNOLOGIA": "Google News",
-    "TALOUS": "Google News",
+    "TALOUS": "GDELT",
     "URHEILU": "Google News"
   },
   "method_version": "v0.3"
