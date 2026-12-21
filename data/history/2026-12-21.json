@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T05:48:39.848294+00:00",
+  "updated": "05:48 UTC",
+  "rejected": 209,
+  "findings": [
+    {
+      "category": "KULTTUURI",
+      "type": "RECORD WATCH",
+      "score": 95,
+      "title": "'Avengers: Doomsday' Sets All-Time Domestic Opening Record, Second-Biggest Global Debut Ever",
+      "question": "Miksi tämä ilmiö poikkeaa kulttuurin tavallisesta kierrosta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 3 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "The Walt Disney Company",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQakY4YVRMOW42eUd1MDhSWjBvc3BwdmFFRmRwanZBNENzOGNNbE90OXdERUMtYlotcnNaT3BVUWVhRlpxNERuNDdTdC1KU3dKLXIwLUdQSG8zWGNVN2VaNTBGeE1wUjNoR1doUVROenlLOTZKd2liaGw0ZUxaYVFFR3V5S2wzNWxWSWc?oc=5",
+      "age": "TUORE",
+      "id": "01"
+    },
+    {
+      "category": "URHEILU",
+      "type": "RECORD WATCH",
+      "score": 90,
+      "title": "Evangel Christian Academy's Mia Castro breaks Colorado's all-time high school basketball steals record",
+      "question": "Onko kyse aidosta poikkeamasta vai nopeasti korjaantuvasta sattumasta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 2 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "KOAA News 5",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTXcxMG1odXJuZ2o1aFl0aGgxUlZQSXZXaUliNjRXRHZFUk5TYjAtdmJXaDl4Q05Kd2JGa3Z6UTJ6UG1VbnF0b0x1Ymt0eWVqLTFhUEhnbXl1MWt1QU5GbS00WDBWVV9wZV84SmlFVVBoemdiZjM4YmV1Z2dQWmJCUmFnTWtGVlotR2Z3eEMzd0pFRk5hM04tRS1pZGZ6MEpaaW5MN2U5RkprSXh4ZzBHcDlsaXlUU282enF0VWRwdnpwczVMdHR1b0xZS25xWlJCR2JPV3pUQTMyZnY4UzVnMVdn?oc=5",
+      "age": "TUORE",
+      "id": "02"
+    },
+    {
+      "category": "TEKNOLOGIA",
+      "type": "RECORD WATCH",
+      "score": 86,
+      "title": "December 1-20 Exports Hit Record $78.9 Billion on Semiconductor Surge",
+      "question": "Onko tämä yksittäinen havainto vai merkki teknologisen suunnan muutoksesta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 3 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "조선일보",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa3VIWnFnOTNUZkdvODNWbmtoQzV6Sjk3VDM3anJuRUpJYVNSVHFFR2g2QUxKQXpBME1kZ2xUY1dMOFdvLXBRYzRKTTdfbXlIV3BnQlg1SktPeVhLSG1QcHlpVmE3RHhHcXozcUVSU2w2ZmE4VUlOLXJ6SXVCN2k5d3d3TGxsY1pyY01WLUxB?oc=5",
+      "age": "TUORE",
+      "id": "03"
+    },
+    {
+      "category": "KULTTUURI",
+      "type": "RECORD WATCH",
+      "score": 77,
+      "title": "Avengers Doomsday Breaks Opening Weekend Record With $365 Million",
+      "question": "Miksi tämä ilmiö poikkeaa kulttuurin tavallisesta kierrosta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 6 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "Variety",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM3AyUUhHMFRhRVZNdHF5M0VsMzJidDZRQlFrTlNmaFBfYVhtN2NjQzVfVnZpRjZyR1NTRTY5M1hseVhSNEQ3aWN0RWtqdGxYekd2MEs3UlQ4NUZORmpld0QyRkREVG5MMDIwTlNFTUZTM0xYM0kyRHJkT0dESTZkSm90Z0k3a2wwaEpYV0RhTmN3VldLdHh6UVVKTHY1UzFmTDhCMmN3Z3VMM29DM2Nsd01JMFNJbnFf?oc=5",
+      "age": "TUORE",
+      "id": "04"
+    },
+    {
+      "category": "TEKNOLOGIA",
+      "type": "RECORD WATCH",
+      "score": 77,
+      "title": "Exports Hit Record $78.9 Billion in First 20 Days, Up 83.5%; Semiconductor Share 49.8%",
+      "question": "Onko tämä yksittäinen havainto vai merkki teknologisen suunnan muutoksesta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 4 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90VURvdktxa20tQkNnVmJiNUswSlNTMXM1anhMVTMyYW14R0JqYlc4Z3lUWi1IMkhSOTExOGJJdjBLZkpITzVINUFBR1dTMmc0TXJVc05n?oc=5",
+      "age": "TUORE",
+      "id": "05"
+    }
+  ],
+  "errors": [],
+  "providers": {
+    "KULTTUURI": "Google News",
+    "TEKNOLOGIA": "Google News",
+    "TALOUS": "Google News",
+    "URHEILU": "Google News"
+  },
+  "method_version": "v0.3"
+}
