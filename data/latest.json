@@ -1,9 +1,21 @@
 {
   "date": "2026-12-22",
-  "generated_at": "2026-12-22T14:13:05.638101+00:00",
-  "updated": "14:13 UTC",
-  "rejected": 180,
+  "generated_at": "2026-12-22T23:13:33.781414+00:00",
+  "updated": "23:13 UTC",
+  "rejected": 232,
   "findings": [
+    {
+      "category": "TEKNOLOGIA",
+      "type": "SIGNAL",
+      "score": 80,
+      "title": "SpaceX completes historic Starship double-catch in major breakthrough",
+      "question": "Onko tämä yksittäinen havainto vai merkki teknologisen suunnan muutoksesta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 2 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "France 24",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVGZfQnJvY0o1YVFXSFlMQjdaclFBQWhuZWNSRGllNjFpV2NIVTl1RjZfVmNGdUlOUFVHTkFJQldOQjlsN05qWUxHeEtKMnJDd3ZjMWlkVWdMaXlBU1pQM1Y5LTBFRDBaS28tNDBJMWE4TDZySTR2UUhUZG04R3ZJQ0pXZ3h1MkxoVzV3Z3plejR3WUVSbzM5YWNKWQ?oc=5",
+      "age": "TUORE",
+      "id": "01"
+    },
     {
       "category": "KULTTUURI",
       "type": "RECORD WATCH",
@@ -14,28 +26,27 @@
       "source": "Philstar.com",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUkVuNVNlMnFEVDdOMW0zbzJtQWd6UG5ncV90VHlhUHpfckx5RW8tdjR5Y253VEpYVC1KSjJ3SHQ0WWVQSUFMcWtOUUEwTmtSd0lEelF2OF9BVGdoSVBORkM2QnFrU0tGb18wSkVzQlFtNFBxQlU3MU1uX2Nta29BRWJ2RElucXB4RmswWVlCYWVWd1lDS0hwNXFhMUFHaXBMN1ZSTmc1WExyODNnV3V3YUpXc013RW8weU5EU0x30gHEAUFVX3lxTE1mNHozUVA3Vll0YVMtdDAzNG55bXBISlZtd212N3dzUl9wTS1CUGdWTEx1VWZmSUhuS0FNUndLNl9kNXNJY2habHB4SGFUWC1QZ21zTWR1OWhSRWVBbFJhT2VXcW9ZaEdDb1dVM09GQmJRYnlZbDZ2SHZXazNFd1ZfeWNDVnVhZDFYTVZOWFk2ZE1RVEtabjF4dUY1bXNVY1N2cXlFX2lmclotVmhvaFREbzhHdXhZU0tXZEdIXzdCdloyMmo?oc=5",
       "age": "TUORE",
-      "id": "01"
+      "id": "02"
     },
     {
       "category": "KULTTUURI",
-      "type": "RECORD WATCH",
-      "score": 77,
-      "title": "Puregold CinePanalo gets 237 film entries, sets new record",
+      "type": "SIGNAL",
+      "score": 75,
+      "title": "Anthony Ippolito to Get Breakthrough Performance Award at PS Film Awards",
       "question": "Miksi tämä ilmiö poikkeaa kulttuurin tavallisesta kierrosta?",
       "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 4 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
-      "source": "Daily Tribune",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTTJKNHFMQ0FNYWIwX19SQlRDXzA2TlhDUDY5Q1BZWGdzS0NXMFc4ellrSDR3MmNMWVI4ZjVCcEh3WGdsZ2ExNlFtNVNleUxzSW1Qd3pObEt5STFQeHBTV2RGR0F2V3VMcVJILVRTbEhEbTBVZHc1SXY5UlVqc3NIZTlQMlA0NlFaSVZCY1BMUkxqMTZOZXc?oc=5",
+      "source": "MyNewsLA.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYzdwZGtyb3h5MTVXUnZxR05YZFVaZTBPbng5YVN0X2JvdVVWOExqV3E0R3lBZ3JSbjFNZ3N2NndLTnUzRXBCSExVTV9fNkNZSGs3bmgtd0lPM2RtZzR0WURyUjZIQUhNOVBXYVFpd09EeUpqdVZsRDhZUWlyWnQxS1lObmlIXzE3dlBnWDhrOG96Q2hnTGpmdFNpajFuR3gxQnFMTG9PYk9DcXljRGF4eU85OFQ?oc=5",
       "age": "TUORE",
-      "id": "02"
+      "id": "03"
     }
   ],
-  "errors": [
-    "URHEILU: HTTPError: HTTP Error 429: Too Many Requests"
-  ],
+  "errors": [],
   "providers": {
     "KULTTUURI": "Google News",
     "TEKNOLOGIA": "Google News",
-    "TALOUS": "Google News"
+    "TALOUS": "Google News",
+    "URHEILU": "Google News"
   },
   "method_version": "v0.3"
 }
