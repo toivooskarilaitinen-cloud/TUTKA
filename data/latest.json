@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-21",
-  "generated_at": "2026-12-21T15:37:05.487797+00:00",
-  "updated": "15:37 UTC",
-  "rejected": 177,
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T00:43:26.001363+00:00",
+  "updated": "00:43 UTC",
+  "rejected": 224,
   "findings": [
     {
       "category": "TEKNOLOGIA",
@@ -22,30 +22,66 @@
       "score": 90,
       "title": "South Korea's December Exports Hit Record $78.9 Billion on Semiconductor Surge",
       "question": "Onko tämä yksittäinen havainto vai merkki teknologisen suunnan muutoksesta?",
-      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 6 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 5 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
       "source": "조선일보",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa3VIWnFnOTNUZkdvODNWbmtoQzV6Sjk3VDM3anJuRUpJYVNSVHFFR2g2QUxKQXpBME1kZ2xUY1dMOFdvLXBRYzRKTTdfbXlIV3BnQlg1SktPeVhLSG1QcHlpVmE3RHhHcXozcUVSU2w2ZmE4VUlOLXJ6SXVCN2k5d3d3TGxsY1pyY01WLUxB?oc=5",
       "age": "TUORE",
       "id": "02"
     },
     {
-      "category": "URHEILU",
+      "category": "TALOUS",
       "type": "RECORD WATCH",
-      "score": 90,
-      "title": "Evangel Christian Academy's Mia Castro breaks Colorado's all-time high school basketball steals record",
-      "question": "Onko kyse aidosta poikkeamasta vai nopeasti korjaantuvasta sattumasta?",
-      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 2 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
-      "source": "KOAA News 5",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTXcxMG1odXJuZ2o1aFl0aGgxUlZQSXZXaUliNjRXRHZFUk5TYjAtdmJXaDl4Q05Kd2JGa3Z6UTJ6UG1VbnF0b0x1Ymt0eWVqLTFhUEhnbXl1MWt1QU5GbS00WDBWVV9wZV84SmlFVVBoemdiZjM4YmV1Z2dQWmJCUmFnTWtGVlotR2Z3eEMzd0pFRk5hM04tRS1pZGZ6MEpaaW5MN2U5RkprSXh4ZzBHcDlsaXlUU282enF0VWRwdnpwczVMdHR1b0xZS25xWlJCR2JPV3pUQTMyZnY4UzVnMVdn?oc=5",
+      "score": 80,
+      "title": "Another record wave of borrowing could shake global markets in 2027",
+      "question": "Mitä tämä kertoo ennen kuin tavalliset talousmittarit ehtivät reagoida?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 3 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTGZuNURSOF9IbFVuU3Y0bmZEZ3U2eXRrazJsdDBLNWJXRTZRWWFQdHZYVU1UWEVXSHAza08wUEVudTBYMkVTVW5mU2N3MmM0cVBlNFp4Q1ItSnlGNTlwVWxERFJaaURsMDYyTkxieF9HSEpHTFl2UGJWd0xwNHZNWXV5MURZV1hvVnpzOWZLWXBxcmptUHpCZDhYcWxfdHh5Rk01alp2RjFZd3hZTnFSekhYekM?oc=5",
       "age": "TUORE",
       "id": "03"
+    },
+    {
+      "category": "KULTTUURI",
+      "type": "RECORD WATCH",
+      "score": 77,
+      "title": "Avengers: Doomsday box office: Film crosses Rs 427 crore in India in 4 days, sets US opening weekend record",
+      "question": "Miksi tämä ilmiö poikkeaa kulttuurin tavallisesta kierrosta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 4 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "Firstpost",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPblpmMWdLZmdvOTlQSFZubFEwckpFbmlwRGd6R1BLbmZZMXctYk43OTdBVndkWkw1cWx0dWRzRHl4SjcwRGVlTTBZUzVhSkVrSk8yNUN1RnBpdGdzQWoxVHUweWFvWnEzY01HVExXQjlPSjE2YlpGYkdHaXBBeUk0YXY3RkFhZHdmd2xlbkxEelpOaEtEQUxObjNHX0FVQ2N6SVlCYkU5TnZfdERlNE84SWY2N3Z5NnQ1UVJCNkxOaG01M2FCRENKWExiVkxCWUlWRkQ4TDRPZmVfY1k3M0hJTjBTVGVKcVNuWUHSAe8BQVVfeXFMTUV3UEF4SW5JT1VxaTYxampWSXdvVHJvUzQ4TE9qLVAxeFo3eU44cG1fa3NfMndKUllaeUlOQWdUTHNwNFdIaTdFZkY0c01PM1ZiOEZycXprNU9mc1FUX3l5YTFmMGlGTkFVbnJxUFJYZXFqRW05NEFLd0Z4cFlWSTJ5SDJBeU9jdzA1MFl2dk5mU3BsNjRYUDJ4UUk3TDUtUXozRHp5aDVqMEU5dEJEaVB3QnMxN1lVR2g1TXVGWjI0bmtwcXdtSVRGTWdxV0pBWkU3Xy05QkQ2Z0hqa1V0eklpcVJhVWFtTlk2aTZlS1E?oc=5",
+      "age": "TUORE",
+      "id": "04"
+    },
+    {
+      "category": "KULTTUURI",
+      "type": "RECORD WATCH",
+      "score": 77,
+      "title": "Avengers Doomsday Sets Domestic Opening Weekend Record",
+      "question": "Miksi tämä ilmiö poikkeaa kulttuurin tavallisesta kierrosta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 5 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "cwibc.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IdnR5UkhOM1I2Vkh1Q0dTaDljTm1LRGVpcDcyNVEzeFRnNURTYkFzSFh3eTFCNGZLRlFPVm9WSXNUQ1VNc1FXUWZhUXh2QlZIV01uMU9HUVZqNlVZVHQ0dzRiZjhoYlNfOGc?oc=5",
+      "age": "TUORE",
+      "id": "05"
+    },
+    {
+      "category": "TALOUS",
+      "type": "RECORD WATCH",
+      "score": 77,
+      "title": "Factually incorrect: Congress' Anand Sharma slams Piyush Goyal for UPA trade deal record criticism",
+      "question": "Mitä tämä kertoo ennen kuin tavalliset talousmittarit ehtivät reagoida?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 4 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "Deccan Herald",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPczZUT01ER0VVQWw0cWhrX2VrU2RzUkczWlZBMG0yYXVjdUhSMm5GUjByWmNuMFppdFRoWDdKTTdiQzF4bGhoVkM1S0VJVjYwanBydGR5UFNDcWdZWDdCajVRSlM2cnBDelFmTUEzNVFiRk43WVpaQlhWYnlLSXVfdjlCbzFvNFItTURNVXFlWXdVWS16Q1JQajFERmxIS0NLWjhKMm0tdFcxNnhPWHI4MW9TN1Q0bm9YSmdWdHFzNGl0WW1NNGRuR0FKeHA4T1Rrem1OV2hn?oc=5",
+      "age": "TUORE",
+      "id": "06"
     }
   ],
   "errors": [],
   "providers": {
-    "KULTTUURI": "GDELT",
+    "KULTTUURI": "Google News",
     "TEKNOLOGIA": "Google News",
-    "TALOUS": "GDELT",
+    "TALOUS": "Google News",
     "URHEILU": "Google News"
   },
   "method_version": "v0.3"
