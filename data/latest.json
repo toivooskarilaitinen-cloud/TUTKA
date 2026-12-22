@@ -1,88 +1,41 @@
 {
   "date": "2026-12-22",
-  "generated_at": "2026-12-22T00:43:26.001363+00:00",
-  "updated": "00:43 UTC",
-  "rejected": 224,
+  "generated_at": "2026-12-22T14:13:05.638101+00:00",
+  "updated": "14:13 UTC",
+  "rejected": 180,
   "findings": [
     {
-      "category": "TEKNOLOGIA",
+      "category": "KULTTUURI",
       "type": "RECORD WATCH",
-      "score": 95,
-      "title": "South Korea Sets Historic Export Record in Early December Driven by Semiconductor Surge",
-      "question": "Onko tämä yksittäinen havainto vai merkki teknologisen suunnan muutoksesta?",
-      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 2 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
-      "source": "Ratopati",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQnNqRGtZcW9FSFdUaDZHWGlXUHh6Z3k0NGtEbEtDRklGX2pyZEtEaU8yWENEY0lIN0tIYmRKQy1UR3RXWWhJSDIxVU9yQUZTQVdlaVh2aDg1My1GMndhRXhZNEpPTmFhZ0Q1U0E3eGF5NEpWN1A1NWh6YTJLNldjc2lyNGhnUjg4c01wWGU3QUxPSFZWN0NKcmJXTWREQTlwZnZRRTR3SU5UOUNkWG1SLUpkQzBWQmhCcVByWHJ3?oc=5",
+      "score": 77,
+      "title": "CinePanalo 2027 sets record with 237 full-length film entries",
+      "question": "Miksi tämä ilmiö poikkeaa kulttuurin tavallisesta kierrosta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 4 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "Philstar.com",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUkVuNVNlMnFEVDdOMW0zbzJtQWd6UG5ncV90VHlhUHpfckx5RW8tdjR5Y253VEpYVC1KSjJ3SHQ0WWVQSUFMcWtOUUEwTmtSd0lEelF2OF9BVGdoSVBORkM2QnFrU0tGb18wSkVzQlFtNFBxQlU3MU1uX2Nta29BRWJ2RElucXB4RmswWVlCYWVWd1lDS0hwNXFhMUFHaXBMN1ZSTmc1WExyODNnV3V3YUpXc013RW8weU5EU0x30gHEAUFVX3lxTE1mNHozUVA3Vll0YVMtdDAzNG55bXBISlZtd212N3dzUl9wTS1CUGdWTEx1VWZmSUhuS0FNUndLNl9kNXNJY2habHB4SGFUWC1QZ21zTWR1OWhSRWVBbFJhT2VXcW9ZaEdDb1dVM09GQmJRYnlZbDZ2SHZXazNFd1ZfeWNDVnVhZDFYTVZOWFk2ZE1RVEtabjF4dUY1bXNVY1N2cXlFX2lmclotVmhvaFREbzhHdXhZU0tXZEdIXzdCdloyMmo?oc=5",
       "age": "TUORE",
       "id": "01"
     },
     {
-      "category": "TEKNOLOGIA",
+      "category": "KULTTUURI",
       "type": "RECORD WATCH",
-      "score": 90,
-      "title": "South Korea's December Exports Hit Record $78.9 Billion on Semiconductor Surge",
-      "question": "Onko tämä yksittäinen havainto vai merkki teknologisen suunnan muutoksesta?",
-      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 5 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
-      "source": "조선일보",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa3VIWnFnOTNUZkdvODNWbmtoQzV6Sjk3VDM3anJuRUpJYVNSVHFFR2g2QUxKQXpBME1kZ2xUY1dMOFdvLXBRYzRKTTdfbXlIV3BnQlg1SktPeVhLSG1QcHlpVmE3RHhHcXozcUVSU2w2ZmE4VUlOLXJ6SXVCN2k5d3d3TGxsY1pyY01WLUxB?oc=5",
+      "score": 77,
+      "title": "Puregold CinePanalo gets 237 film entries, sets new record",
+      "question": "Miksi tämä ilmiö poikkeaa kulttuurin tavallisesta kierrosta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 4 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "Daily Tribune",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTTJKNHFMQ0FNYWIwX19SQlRDXzA2TlhDUDY5Q1BZWGdzS0NXMFc4ellrSDR3MmNMWVI4ZjVCcEh3WGdsZ2ExNlFtNVNleUxzSW1Qd3pObEt5STFQeHBTV2RGR0F2V3VMcVJILVRTbEhEbTBVZHc1SXY5UlVqc3NIZTlQMlA0NlFaSVZCY1BMUkxqMTZOZXc?oc=5",
       "age": "TUORE",
       "id": "02"
-    },
-    {
-      "category": "TALOUS",
-      "type": "RECORD WATCH",
-      "score": 80,
-      "title": "Another record wave of borrowing could shake global markets in 2027",
-      "question": "Mitä tämä kertoo ennen kuin tavalliset talousmittarit ehtivät reagoida?",
-      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 3 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTGZuNURSOF9IbFVuU3Y0bmZEZ3U2eXRrazJsdDBLNWJXRTZRWWFQdHZYVU1UWEVXSHAza08wUEVudTBYMkVTVW5mU2N3MmM0cVBlNFp4Q1ItSnlGNTlwVWxERFJaaURsMDYyTkxieF9HSEpHTFl2UGJWd0xwNHZNWXV5MURZV1hvVnpzOWZLWXBxcmptUHpCZDhYcWxfdHh5Rk01alp2RjFZd3hZTnFSekhYekM?oc=5",
-      "age": "TUORE",
-      "id": "03"
-    },
-    {
-      "category": "KULTTUURI",
-      "type": "RECORD WATCH",
-      "score": 77,
-      "title": "Avengers: Doomsday box office: Film crosses Rs 427 crore in India in 4 days, sets US opening weekend record",
-      "question": "Miksi tämä ilmiö poikkeaa kulttuurin tavallisesta kierrosta?",
-      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 4 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
-      "source": "Firstpost",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPblpmMWdLZmdvOTlQSFZubFEwckpFbmlwRGd6R1BLbmZZMXctYk43OTdBVndkWkw1cWx0dWRzRHl4SjcwRGVlTTBZUzVhSkVrSk8yNUN1RnBpdGdzQWoxVHUweWFvWnEzY01HVExXQjlPSjE2YlpGYkdHaXBBeUk0YXY3RkFhZHdmd2xlbkxEelpOaEtEQUxObjNHX0FVQ2N6SVlCYkU5TnZfdERlNE84SWY2N3Z5NnQ1UVJCNkxOaG01M2FCRENKWExiVkxCWUlWRkQ4TDRPZmVfY1k3M0hJTjBTVGVKcVNuWUHSAe8BQVVfeXFMTUV3UEF4SW5JT1VxaTYxampWSXdvVHJvUzQ4TE9qLVAxeFo3eU44cG1fa3NfMndKUllaeUlOQWdUTHNwNFdIaTdFZkY0c01PM1ZiOEZycXprNU9mc1FUX3l5YTFmMGlGTkFVbnJxUFJYZXFqRW05NEFLd0Z4cFlWSTJ5SDJBeU9jdzA1MFl2dk5mU3BsNjRYUDJ4UUk3TDUtUXozRHp5aDVqMEU5dEJEaVB3QnMxN1lVR2g1TXVGWjI0bmtwcXdtSVRGTWdxV0pBWkU3Xy05QkQ2Z0hqa1V0eklpcVJhVWFtTlk2aTZlS1E?oc=5",
-      "age": "TUORE",
-      "id": "04"
-    },
-    {
-      "category": "KULTTUURI",
-      "type": "RECORD WATCH",
-      "score": 77,
-      "title": "Avengers Doomsday Sets Domestic Opening Weekend Record",
-      "question": "Miksi tämä ilmiö poikkeaa kulttuurin tavallisesta kierrosta?",
-      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 5 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
-      "source": "cwibc.co.id",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IdnR5UkhOM1I2Vkh1Q0dTaDljTm1LRGVpcDcyNVEzeFRnNURTYkFzSFh3eTFCNGZLRlFPVm9WSXNUQ1VNc1FXUWZhUXh2QlZIV01uMU9HUVZqNlVZVHQ0dzRiZjhoYlNfOGc?oc=5",
-      "age": "TUORE",
-      "id": "05"
-    },
-    {
-      "category": "TALOUS",
-      "type": "RECORD WATCH",
-      "score": 77,
-      "title": "Factually incorrect: Congress' Anand Sharma slams Piyush Goyal for UPA trade deal record criticism",
-      "question": "Mitä tämä kertoo ennen kuin tavalliset talousmittarit ehtivät reagoida?",
-      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 4 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
-      "source": "Deccan Herald",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPczZUT01ER0VVQWw0cWhrX2VrU2RzUkczWlZBMG0yYXVjdUhSMm5GUjByWmNuMFppdFRoWDdKTTdiQzF4bGhoVkM1S0VJVjYwanBydGR5UFNDcWdZWDdCajVRSlM2cnBDelFmTUEzNVFiRk43WVpaQlhWYnlLSXVfdjlCbzFvNFItTURNVXFlWXdVWS16Q1JQajFERmxIS0NLWjhKMm0tdFcxNnhPWHI4MW9TN1Q0bm9YSmdWdHFzNGl0WW1NNGRuR0FKeHA4T1Rrem1OV2hn?oc=5",
-      "age": "TUORE",
-      "id": "06"
     }
   ],
-  "errors": [],
+  "errors": [
+    "URHEILU: HTTPError: HTTP Error 429: Too Many Requests"
+  ],
   "providers": {
     "KULTTUURI": "Google News",
     "TEKNOLOGIA": "Google News",
-    "TALOUS": "Google News",
-    "URHEILU": "Google News"
+    "TALOUS": "Google News"
   },
   "method_version": "v0.3"
 }
