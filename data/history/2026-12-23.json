@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T06:08:57.712402+00:00",
+  "updated": "06:08 UTC",
+  "rejected": 228,
+  "findings": [
+    {
+      "category": "TEKNOLOGIA",
+      "type": "SIGNAL",
+      "score": 80,
+      "title": "SpaceX completes historic Starship double-catch in major breakthrough",
+      "question": "Onko tämä yksittäinen havainto vai merkki teknologisen suunnan muutoksesta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 2 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "France 24",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVGZfQnJvY0o1YVFXSFlMQjdaclFBQWhuZWNSRGllNjFpV2NIVTl1RjZfVmNGdUlOUFVHTkFJQldOQjlsN05qWUxHeEtKMnJDd3ZjMWlkVWdMaXlBU1pQM1Y5LTBFRDBaS28tNDBJMWE4TDZySTR2UUhUZG04R3ZJQ0pXZ3h1MkxoVzV3Z3plejR3WUVSbzM5YWNKWQ?oc=5",
+      "age": "TUORE",
+      "id": "01"
+    },
+    {
+      "category": "KULTTUURI",
+      "type": "SIGNAL",
+      "score": 75,
+      "title": "Anthony Ippolito to Receive Breakthrough Performance Award at Palm Springs International Film Awards for ‘I Play Rocky’",
+      "question": "Miksi tämä ilmiö poikkeaa kulttuurin tavallisesta kierrosta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 4 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "Awards Watch",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQ3NIcE41S0Q0Qk42alNiVjAtUGo0eVJJbHRiamhOM05Oazk5aFVLOWlhZnZhVXVTX2tnUFNPVzVIZmtTLXVXanp2MFJDekJudGtSQlZYV01qbjBHeWdfMlE4YnNiZUNuZzZVNGt6b1JTWF9OUFNaZWpUSk9GeGRnOUlONURkSnVvQTl2Z296aUNtNEhLcjA3X2J1WjM1MWl5R2tSUnA1QmNsWXBUc3JlanRFOTk4M3dXWHVHYnYzejF5Ni1BclFoWXcyMnM3SVNKaDlzNFFvOVBxZw?oc=5",
+      "age": "TUORE",
+      "id": "02"
+    }
+  ],
+  "errors": [],
+  "providers": {
+    "KULTTUURI": "Google News",
+    "TEKNOLOGIA": "Google News",
+    "TALOUS": "Google News",
+    "URHEILU": "Google News"
+  },
+  "method_version": "v0.3"
+}

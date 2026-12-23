@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-22",
-  "generated_at": "2026-12-22T23:13:33.781414+00:00",
-  "updated": "23:13 UTC",
-  "rejected": 232,
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T06:08:57.712402+00:00",
+  "updated": "06:08 UTC",
+  "rejected": 228,
   "findings": [
     {
       "category": "TEKNOLOGIA",
@@ -18,27 +18,15 @@
     },
     {
       "category": "KULTTUURI",
-      "type": "RECORD WATCH",
-      "score": 77,
-      "title": "CinePanalo 2027 sets record with 237 full-length film entries",
-      "question": "Miksi tämä ilmiö poikkeaa kulttuurin tavallisesta kierrosta?",
-      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 4 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
-      "source": "Philstar.com",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUkVuNVNlMnFEVDdOMW0zbzJtQWd6UG5ncV90VHlhUHpfckx5RW8tdjR5Y253VEpYVC1KSjJ3SHQ0WWVQSUFMcWtOUUEwTmtSd0lEelF2OF9BVGdoSVBORkM2QnFrU0tGb18wSkVzQlFtNFBxQlU3MU1uX2Nta29BRWJ2RElucXB4RmswWVlCYWVWd1lDS0hwNXFhMUFHaXBMN1ZSTmc1WExyODNnV3V3YUpXc013RW8weU5EU0x30gHEAUFVX3lxTE1mNHozUVA3Vll0YVMtdDAzNG55bXBISlZtd212N3dzUl9wTS1CUGdWTEx1VWZmSUhuS0FNUndLNl9kNXNJY2habHB4SGFUWC1QZ21zTWR1OWhSRWVBbFJhT2VXcW9ZaEdDb1dVM09GQmJRYnlZbDZ2SHZXazNFd1ZfeWNDVnVhZDFYTVZOWFk2ZE1RVEtabjF4dUY1bXNVY1N2cXlFX2lmclotVmhvaFREbzhHdXhZU0tXZEdIXzdCdloyMmo?oc=5",
-      "age": "TUORE",
-      "id": "02"
-    },
-    {
-      "category": "KULTTUURI",
       "type": "SIGNAL",
       "score": 75,
-      "title": "Anthony Ippolito to Get Breakthrough Performance Award at PS Film Awards",
+      "title": "Anthony Ippolito to Receive Breakthrough Performance Award at Palm Springs International Film Awards for ‘I Play Rocky’",
       "question": "Miksi tämä ilmiö poikkeaa kulttuurin tavallisesta kierrosta?",
       "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 4 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
-      "source": "MyNewsLA.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYzdwZGtyb3h5MTVXUnZxR05YZFVaZTBPbng5YVN0X2JvdVVWOExqV3E0R3lBZ3JSbjFNZ3N2NndLTnUzRXBCSExVTV9fNkNZSGs3bmgtd0lPM2RtZzR0WURyUjZIQUhNOVBXYVFpd09EeUpqdVZsRDhZUWlyWnQxS1lObmlIXzE3dlBnWDhrOG96Q2hnTGpmdFNpajFuR3gxQnFMTG9PYk9DcXljRGF4eU85OFQ?oc=5",
+      "source": "Awards Watch",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQ3NIcE41S0Q0Qk42alNiVjAtUGo0eVJJbHRiamhOM05Oazk5aFVLOWlhZnZhVXVTX2tnUFNPVzVIZmtTLXVXanp2MFJDekJudGtSQlZYV01qbjBHeWdfMlE4YnNiZUNuZzZVNGt6b1JTWF9OUFNaZWpUSk9GeGRnOUlONURkSnVvQTl2Z296aUNtNEhLcjA3X2J1WjM1MWl5R2tSUnA1QmNsWXBUc3JlanRFOTk4M3dXWHVHYnYzejF5Ni1BclFoWXcyMnM3SVNKaDlzNFFvOVBxZw?oc=5",
       "age": "TUORE",
-      "id": "03"
+      "id": "02"
     }
   ],
   "errors": [],
