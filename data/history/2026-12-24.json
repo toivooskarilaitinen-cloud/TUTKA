@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T06:15:43.510237+00:00",
+  "updated": "06:15 UTC",
+  "rejected": 217,
+  "findings": [
+    {
+      "category": "TEKNOLOGIA",
+      "type": "ODDITY",
+      "score": 86,
+      "title": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+      "question": "Onko tämä yksittäinen havainto vai merkki teknologisen suunnan muutoksesta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 6 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc?oc=5",
+      "age": "TUORE",
+      "id": "01"
+    },
+    {
+      "category": "TEKNOLOGIA",
+      "type": "ODDITY",
+      "score": 79,
+      "title": "China Weighs Rare Earth Export Restrictions in Response to US Semiconductor Legislation",
+      "question": "Onko tämä yksittäinen havainto vai merkki teknologisen suunnan muutoksesta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 4 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "Modern Diplomacy",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWWctZ2FsY2ptdndwNV9BX1pycWJHR0lmWXF3ZkdsSkYzQTA0SUM4bTlkZGVwVGdwYnhHbVhkT0piaS1aM0dmSm9IVlRCYnFmY0xkSC1fSHpMdFJ5YTBnV1dWZGliY0U4OHB1cFhZNjg4Yk5xRExmLVdhRm5uX19sQU55R2J4V1JxWUozcWViOEx0ZXNkUUdwXzg5QzhkeGIzSUpiaXNlWklmNTlRVkkxYXJaQmtWUEtTcU9xQzRsbC1zOENv?oc=5",
+      "age": "TUORE",
+      "id": "02"
+    }
+  ],
+  "errors": [],
+  "providers": {
+    "KULTTUURI": "Google News",
+    "TEKNOLOGIA": "Google News",
+    "TALOUS": "Google News",
+    "URHEILU": "Google News"
+  },
+  "method_version": "v0.3"
+}

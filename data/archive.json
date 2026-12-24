@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-24",
+    "count": 2,
+    "file": "history/2026-12-24.json"
+  },
+  {
     "date": "2026-12-23",
     "count": 2,
     "file": "history/2026-12-23.json"
