@@ -1,8 +1,8 @@
 {
   "date": "2026-12-24",
-  "generated_at": "2026-12-24T06:15:43.510237+00:00",
-  "updated": "06:15 UTC",
-  "rejected": 217,
+  "generated_at": "2026-12-24T14:05:06.103776+00:00",
+  "updated": "14:05 UTC",
+  "rejected": 229,
   "findings": [
     {
       "category": "TEKNOLOGIA",
@@ -10,7 +10,7 @@
       "score": 86,
       "title": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
       "question": "Onko tämä yksittäinen havainto vai merkki teknologisen suunnan muutoksesta?",
-      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 6 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 11 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc?oc=5",
       "age": "TUORE",
@@ -20,13 +20,37 @@
       "category": "TEKNOLOGIA",
       "type": "ODDITY",
       "score": 79,
-      "title": "China Weighs Rare Earth Export Restrictions in Response to US Semiconductor Legislation",
+      "title": "China Weighs Rare Earth Export Ban in Response to U.S. AI Chip Restrictions",
       "question": "Onko tämä yksittäinen havainto vai merkki teknologisen suunnan muutoksesta?",
-      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 4 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
-      "source": "Modern Diplomacy",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWWctZ2FsY2ptdndwNV9BX1pycWJHR0lmWXF3ZkdsSkYzQTA0SUM4bTlkZGVwVGdwYnhHbVhkT0piaS1aM0dmSm9IVlRCYnFmY0xkSC1fSHpMdFJ5YTBnV1dWZGliY0U4OHB1cFhZNjg4Yk5xRExmLVdhRm5uX19sQU55R2J4V1JxWUozcWViOEx0ZXNkUUdwXzg5QzhkeGIzSUpiaXNlWklmNTlRVkkxYXJaQmtWUEtTcU9xQzRsbC1zOENv?oc=5",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 15 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "International Business Times",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB6T3d0cHBwOHVoeFZjNjBJcjVzS0dVZV9PUS1kY0tjMlRFa09wVkN4ZWRuNTVSZjBLY2RHT1Q4OFJEekR4aF92MV9uYkZ2SWhGcW12T2xjNGplSzFBOWM3RG1YcENkZw?oc=5",
       "age": "TUORE",
       "id": "02"
+    },
+    {
+      "category": "TALOUS",
+      "type": "ODDITY",
+      "score": 79,
+      "title": "Rare earth stocks sink as US-China trade truce extension eases worries of global supply",
+      "question": "Mitä tämä kertoo ennen kuin tavalliset talousmittarit ehtivät reagoida?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 4 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNazN3RHowSUtGbWExUGRiX3ZBMTFQNFFraU8yUmNOd3ZEQUpfdXE1Y3Q1UFk3UVZuVVBDSmdYRi03TVA1N2ktXzZMSkNXZ0ZWQS04aFBBTXluclFYUlpUaldFdGJvZUx2bW93NHozUUcyQ1lBYUdRRndYbmxWaHVFTXF3U0pBSFdJODFRQUVweEpsY05iMjBnZkV1WjRZZlJuczZJR1pMdUdGNnRBdGxjZGNzRXNIMU1NREtINA?oc=5",
+      "age": "TUORE",
+      "id": "03"
+    },
+    {
+      "category": "TALOUS",
+      "type": "ODDITY",
+      "score": 79,
+      "title": "Premarket movers: Rare earth stocks fall on U.S.-China trade truce",
+      "question": "Mitä tämä kertoo ennen kuin tavalliset talousmittarit ehtivät reagoida?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 4 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOVFWUFgtOEk1TEZvMXAwSVhkcVF6VE90RlJWVXBxMDBtR3duVExjM2p5RldyVWpNR1h6OGs4Yl95aXZwNzdVN3BNVExackxCM2RxbHpXMEVobERBS0RJOHlGVktmd2dKb1UtOEFiaXJDUmVYaC1oWXlhVG9DaEkwVGVySFZpdXdHY3BLcC1WcG9VRXp5MUFNT2JEUnQ2VHI4bU1nOUloYXBNVUF5TE1XR0tIUGhFcU1YOWZn?oc=5",
+      "age": "TUORE",
+      "id": "04"
     }
   ],
   "errors": [],
