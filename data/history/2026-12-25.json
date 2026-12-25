@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T06:14:42.896162+00:00",
+  "updated": "06:14 UTC",
+  "rejected": 211,
+  "findings": [
+    {
+      "category": "TEKNOLOGIA",
+      "type": "ODDITY",
+      "score": 79,
+      "title": "China Weighs Rare Earth Export Ban in Response to U.S. AI Chip Restrictions",
+      "question": "Onko tämä yksittäinen havainto vai merkki teknologisen suunnan muutoksesta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 4 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "International Business Times",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB6T3d0cHBwOHVoeFZjNjBJcjVzS0dVZV9PUS1kY0tjMlRFa09wVkN4ZWRuNTVSZjBLY2RHT1Q4OFJEekR4aF92MV9uYkZ2SWhGcW12T2xjNGplSzFBOWM3RG1YcENkZw?oc=5",
+      "age": "TUORE",
+      "id": "01"
+    },
+    {
+      "category": "TEKNOLOGIA",
+      "type": "ODDITY",
+      "score": 79,
+      "title": "China weighs broader rare earth export curbs in showdown over U.S. chip bill, sources say",
+      "question": "Onko tämä yksittäinen havainto vai merkki teknologisen suunnan muutoksesta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 4 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lWmEwc1NFVmpUUVJ5YmRnQlJ2cnA4NG0tRW4wTkcxNmNGcTB6RnpDNkwtTHVuZWQzUUNDOVhuZmc1bG9MZkhGajlvZW5tVTdOUkF5Q1VGam9ZZzB0eEE?oc=5",
+      "age": "TUORE",
+      "id": "02"
+    },
+    {
+      "category": "TALOUS",
+      "type": "ODDITY",
+      "score": 79,
+      "title": "Rare earth stocks sink as US-China trade truce extension eases worries of global supply",
+      "question": "Mitä tämä kertoo ennen kuin tavalliset talousmittarit ehtivät reagoida?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 4 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNazN3RHowSUtGbWExUGRiX3ZBMTFQNFFraU8yUmNOd3ZEQUpfdXE1Y3Q1UFk3UVZuVVBDSmdYRi03TVA1N2ktXzZMSkNXZ0ZWQS04aFBBTXluclFYUlpUaldFdGJvZUx2bW93NHozUUcyQ1lBYUdRRndYbmxWaHVFTXF3U0pBSFdJODFRQUVweEpsY05iMjBnZkV1WjRZZlJuczZJR1pMdUdGNnRBdGxjZGNzRXNIMU1NREtINA?oc=5",
+      "age": "TUORE",
+      "id": "03"
+    },
+    {
+      "category": "TALOUS",
+      "type": "ODDITY",
+      "score": 79,
+      "title": "USA Rare Earth Stock Volatile After US, China Extend Trade Truce",
+      "question": "Mitä tämä kertoo ennen kuin tavalliset talousmittarit ehtivät reagoida?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 5 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWm9vUU9keE5Kd0gxX25kMHdBQlgzYlBMZHVoazBEcVhLbDdJN3RBMERJMUtXcU1lZWN3VXkxVnNXVzlDZV8xel9HV093MTJRbFRfdnRNc05HMHlIX0hiNGJZOHhMX2h0R3dsY2dXeUhHVURXdkxucHB6N1BUQlB5MUNBaFNOdktzanc2LWh4cG9GLTZOb3VXalpId2htaF9hQ1RZNnpJd3Q3amlBRDlCLTRHV0RNR2ptN2VaNHIwSUs4QQ?oc=5",
+      "age": "TUORE",
+      "id": "04"
+    }
+  ],
+  "errors": [],
+  "providers": {
+    "KULTTUURI": "Google News",
+    "TEKNOLOGIA": "Google News",
+    "TALOUS": "Google News",
+    "URHEILU": "Google News"
+  },
+  "method_version": "v0.3"
+}
