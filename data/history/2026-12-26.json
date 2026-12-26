@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T06:02:41.529471+00:00",
+  "updated": "06:02 UTC",
+  "rejected": 191,
+  "findings": [
+    {
+      "category": "URHEILU",
+      "type": "RECORD WATCH",
+      "score": 84,
+      "title": "Clarence Munyai, South Africa’s 200m record holder, dies aged 28",
+      "question": "Onko kyse aidosta poikkeamasta vai nopeasti korjaantuvasta sattumasta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 7 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQY0J2eEhlTEt2QWNsYkxjVUM0a2JacUp1bnFHVmtEdnpGbjlzcVR6OU1DSk54Sk1KVTNzVlU2ZFdhaG9fam5HUC1yQThrd0xUNDBkdjhVQ2Rmc2xGTE01N0E5S0piUFVSLTRhMWFsVTZmWGxjbkFjbFBYd3JQMDdKRjAyNXFGOTQ1cWd0M2N4cGVHVU94RGtSb3lmaHdHcm0tZGtaMC0wRldwdw?oc=5",
+      "age": "TUORE",
+      "id": "01"
+    },
+    {
+      "category": "TEKNOLOGIA",
+      "type": "RECORD WATCH",
+      "score": 77,
+      "title": "Japan Approves Record $82.7 Billion Defense Budget for Fiscal 2027",
+      "question": "Onko tämä yksittäinen havainto vai merkki teknologisen suunnan muutoksesta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 5 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "The Defense Post",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQTl3cGZHUnFNZHJHWTdyNmw0cGpnWlJxOEMybjh4N1hqbUJ0Nm5wcGN3cXVSQ1BnSjZYTXZhOHhpOEFvQ29nbzY2Ymh4dXN0NEJyQVBRR3lXaEhXc2hyRjdiQlZvdUZOQ2tHTHM0NEZTWFdLblNrYXFMeXBURG5ubDU2TEFWZGEwTEdTWFVtb21ubnVPQ1lscFMyTWQ4WXhLRUhqaE9LOA?oc=5",
+      "age": "TUORE",
+      "id": "02"
+    },
+    {
+      "category": "URHEILU",
+      "type": "RECORD WATCH",
+      "score": 77,
+      "title": "Boxing Day 1963: Inside English Football's Record Day of Goals",
+      "question": "Onko kyse aidosta poikkeamasta vai nopeasti korjaantuvasta sattumasta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 4 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "Around Prague",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPek5UdnZ6U00za0lzcEpRcGhkb2JaSmh2ZGNJeHJWTlRhZXJuQlZCczNqNHlSQ1F3UDRzY20xQnZUaVJuMzBOOW5aZnNVOXdrRTJGVlp3eUpIaHZhOTV4OUlPR2lwc0ExYW5qcXBqaGZxSFVVWGNnbUE1UXBXOWFvek8yQzE5cUEyMHdlbU1ORE1sOUptS3B0eExUT1FLUFNHMXNZ?oc=5",
+      "age": "TUORE",
+      "id": "03"
+    }
+  ],
+  "errors": [],
+  "providers": {
+    "KULTTUURI": "Google News",
+    "TEKNOLOGIA": "Google News",
+    "TALOUS": "Google News",
+    "URHEILU": "Google News"
+  },
+  "method_version": "v0.3"
+}
