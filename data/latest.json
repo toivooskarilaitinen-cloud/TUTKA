@@ -1,8 +1,8 @@
 {
   "date": "2026-12-26",
-  "generated_at": "2026-12-26T06:02:41.529471+00:00",
-  "updated": "06:02 UTC",
-  "rejected": 191,
+  "generated_at": "2026-12-26T13:16:53.001951+00:00",
+  "updated": "13:16 UTC",
+  "rejected": 154,
   "findings": [
     {
       "category": "URHEILU",
@@ -10,21 +10,21 @@
       "score": 84,
       "title": "Clarence Munyai, South Africa’s 200m record holder, dies aged 28",
       "question": "Onko kyse aidosta poikkeamasta vai nopeasti korjaantuvasta sattumasta?",
-      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 7 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 4 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
       "source": "The Guardian",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQY0J2eEhlTEt2QWNsYkxjVUM0a2JacUp1bnFHVmtEdnpGbjlzcVR6OU1DSk54Sk1KVTNzVlU2ZFdhaG9fam5HUC1yQThrd0xUNDBkdjhVQ2Rmc2xGTE01N0E5S0piUFVSLTRhMWFsVTZmWGxjbkFjbFBYd3JQMDdKRjAyNXFGOTQ1cWd0M2N4cGVHVU94RGtSb3lmaHdHcm0tZGtaMC0wRldwdw?oc=5",
       "age": "TUORE",
       "id": "01"
     },
     {
-      "category": "TEKNOLOGIA",
+      "category": "KULTTUURI",
       "type": "RECORD WATCH",
       "score": 77,
-      "title": "Japan Approves Record $82.7 Billion Defense Budget for Fiscal 2027",
-      "question": "Onko tämä yksittäinen havainto vai merkki teknologisen suunnan muutoksesta?",
-      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 5 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
-      "source": "The Defense Post",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQTl3cGZHUnFNZHJHWTdyNmw0cGpnWlJxOEMybjh4N1hqbUJ0Nm5wcGN3cXVSQ1BnSjZYTXZhOHhpOEFvQ29nbzY2Ymh4dXN0NEJyQVBRR3lXaEhXc2hyRjdiQlZvdUZOQ2tHTHM0NEZTWFdLblNrYXFMeXBURG5ubDU2TEFWZGEwTEdTWFVtb21ubnVPQ1lscFMyTWQ4WXhLRUhqaE9LOA?oc=5",
+      "title": "Odisha Sand Artist Sudarsan Pattnaik Creates 130-Foot Santa Claus Sand Art In Puri, Earns 25th World Record",
+      "question": "Miksi tämä ilmiö poikkeaa kulttuurin tavallisesta kierrosta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 4 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "News18",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQYnhqZU50bE5tZFl3S3pfb2pJSW13b1RLNjRtRnRCYXpKVXJzaEREanZNT1paRHpJdVdGYUkyZTNjSTZ3UkRGU1RoZ1B2OWFNbHZiMXJNWllGbHBIUV9OQkFWMGN3aUtHNkNBXzZvVHZabHVBZVlteE9DTVVDX3Qwd29YYXkteXI2a1E5NTREdnMxNThhWTZUSlB1cTh6YU93a19DQkdIMW1kZFBJREp4bVZsMXBDOVV2NkFiTlFyOGhKdHhrWktoQ25JMy03QnlBVkZrN3JsM0xCWlBEVlNTbkxwc0hSWkJqUzI40gHwAUFVX3lxTFBuazNxNmVDV2J3eXBnSTJOaXl2VGlDRmJZdk1hUFk3TG5jdmo1TGUtNG10cnRsRTM4WjBGQUNYOWowNGROS2tsWVppMlZWcF94RzBIM2RRTWFMRnhnQm9rWU1QMVJEcHF5cllMa1dJUmFjQ2Rya1V3QjMxOGFaV2tLUXNGWGRzcEZseDg5QUsycXQweVROdU1GS0VtX1B1OVlUMVVRWFVCeUt6ZUtCS0I5ZkFuaDVnN29JX3RhV2dnZGlFUjVzUXZBT1BLazVvbmNwcXlXOGZIcTIza1o5MHozQ0M3dm9pSWJzaDV1a1RpVg?oc=5",
       "age": "TUORE",
       "id": "02"
     },
@@ -45,7 +45,7 @@
   "providers": {
     "KULTTUURI": "Google News",
     "TEKNOLOGIA": "Google News",
-    "TALOUS": "Google News",
+    "TALOUS": "GDELT",
     "URHEILU": "Google News"
   },
   "method_version": "v0.3"
