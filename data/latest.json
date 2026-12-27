@@ -1,18 +1,18 @@
 {
   "date": "2026-12-27",
-  "generated_at": "2026-12-27T13:28:30.287191+00:00",
-  "updated": "13:28 UTC",
-  "rejected": 208,
+  "generated_at": "2026-12-27T22:22:59.246159+00:00",
+  "updated": "22:22 UTC",
+  "rejected": 194,
   "findings": [
     {
-      "category": "TALOUS",
+      "category": "KULTTUURI",
       "type": "RECORD WATCH",
-      "score": 82,
-      "title": "Karachi Port Sets Record With Largest Draft Vessel Berthing",
-      "question": "Mitä tämä kertoo ennen kuin tavalliset talousmittarit ehtivät reagoida?",
-      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 2 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
-      "source": "Times of Islamabad",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdFBzbUVPSHEwMTVLcUxMaUpWd3lMNWt0dGo2djU0QUpkZXlOSGJTeEFXQTAtTEltcEJsN2UyMFN0NS1mb0NPcmlfelA1YnkteUJvQWgwRXJDbGtYcDRvUzdUNTQzVEV1bU5RRzg3VlRobmF5VnhDTDlyWnlST2VkWThxMUpHTTBueVRmbHNuWms5eVI1bU1lLV90Q0Qydm5JTUE?oc=5",
+      "score": 77,
+      "title": "‘Jumanji: Open World’ breaks Christmas Day opening record as ‘Avengers: Doomsday’ stays on top",
+      "question": "Miksi tämä ilmiö poikkeaa kulttuurin tavallisesta kierrosta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 5 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "Popped News",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNS1NWeWF6M3IwV3dybXhCazc5eW0tT3ZtQzBpeFFYTGdvaXZTMGJ6amlMNV9scEFrNVpIXzRKX0x0YUtoa1QtOVJYMElOZVZISEFqNjh5U0ljVXh5R29qMnVhQ3l2dTZoc3hUMjJFU1k1YWVNM2Z1SGVsVnNudVAxclJrYXE3YmMxZkJBaDBB?oc=5",
       "age": "TUORE",
       "id": "01"
     },
@@ -20,11 +20,11 @@
       "category": "KULTTUURI",
       "type": "RECORD WATCH",
       "score": 77,
-      "title": "Jumanji: Open World Sets a Christmas Day Opening Record",
+      "title": "Dwayne Johnson Celebrates Jumanji Open World Record Christmas Opening",
       "question": "Miksi tämä ilmiö poikkeaa kulttuurin tavallisesta kierrosta?",
       "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 5 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
-      "source": "Tbreak UAE",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE85N1BKU01jb2xhZU15UWQ3aU1CS3FnLVlvOEROeTJuaV8zV0JweUFxVHhnMC1VSE1xWGpaalJJWXVlWVl5TExiQkNsSk9FeF9JeDZtanBWMFgzbW5xRmN0VW4zeW9zQUoxMTBfTXplclU5X3RZemc?oc=5",
+      "source": "Asianet Newsable",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYU5fWEtGeVJ3WjNCRG9rZ0hIODYxYVVrS0JyNDc4Z0dHN0N5VUpySXF2NUdmaWJGRTdCQkpKZjBkd25PYmg3OXpNY1VQR2V2ZUJEZTNkNVJuSERhenB0akl4ZTFVSXpiMm1KT0FQRldDTldGZEVHLVpLdzBGS3dmdDcybmo0dXJGT3B2V0NjdVZocnNzdzQxTWtrM21NaVJOSzMyeThQQVRqQnRfWV93c2dEakk1RjlhY3JjanlWWnlOZXlmWElfZFpyWEtCRVFwYVHSAdcBQVVfeXFMTjAwa1djcjhnUERKNGplVzhsanV3T0tXaXRWRVJxZVhTZkx5b29MUVVBeENCTHBtRHFScTJObzhocjVrNGV6bmpUd3NKYUFuUWVRcmRYbWsyRERtMnp6RU41ZG1WaGFYeVNseHZzYUJicWpVOENUODkxQ1puOHZGZHVwenJCV0pkTTZqX3RGWU1pNllmQ3R4d3F0UmtIaHd6Q0l6MUJhVWdoRVFwV2toUGVmelIxTk1tX09SV0JQV2lWODJjSElCS2IzaDlqdmhDQzMxb09raHc?oc=5",
       "age": "TUORE",
       "id": "02"
     }
