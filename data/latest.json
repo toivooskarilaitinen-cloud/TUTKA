@@ -1,21 +1,9 @@
 {
-  "date": "2026-12-26",
-  "generated_at": "2026-12-26T21:57:31.658299+00:00",
-  "updated": "21:57 UTC",
-  "rejected": 190,
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T05:53:56.896300+00:00",
+  "updated": "05:53 UTC",
+  "rejected": 193,
   "findings": [
-    {
-      "category": "TALOUS",
-      "type": "RECORD WATCH",
-      "score": 87,
-      "title": "Karachi Port Sets New Maritime Record By Accommodating World's Largest-Draft Container Ship",
-      "question": "Mitä tämä kertoo ennen kuin tavalliset talousmittarit ehtivät reagoida?",
-      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 3 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
-      "source": "WE News English",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOS1NKMUtPSnMzRk5MTFUxZ3o5bGZ3SWtfcTVpX0tSbXJDa0k4SVRFZm1BcUIwdU5JaHNZWlNMZjVVd3l4N05BVHE2TlZ5TkJhRV9iY3UzLWNHeFFlMFpJSS1kaTlSajRGVGdsVWp0UGx0Q2JzTzZxcVkxMzY0ZVJPckNTVkgzNUVYbU9KcFE5SFBZTG5tdkFhVWdyMkowTnA3YUJGMktBQ19HVk83ZEpvTnhDYnJ1LW9U?oc=5",
-      "age": "TUORE",
-      "id": "01"
-    },
     {
       "category": "TALOUS",
       "type": "RECORD WATCH",
@@ -26,19 +14,19 @@
       "source": "Times of Islamabad",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdFBzbUVPSHEwMTVLcUxMaUpWd3lMNWt0dGo2djU0QUpkZXlOSGJTeEFXQTAtTEltcEJsN2UyMFN0NS1mb0NPcmlfelA1YnkteUJvQWgwRXJDbGtYcDRvUzdUNTQzVEV1bU5RRzg3VlRobmF5VnhDTDlyWnlST2VkWThxMUpHTTBueVRmbHNuWms5eVI1bU1lLV90Q0Qydm5JTUE?oc=5",
       "age": "TUORE",
-      "id": "02"
+      "id": "01"
     },
     {
-      "category": "KULTTUURI",
+      "category": "TALOUS",
       "type": "RECORD WATCH",
-      "score": 77,
-      "title": "Odisha Sand Artist Sudarsan Pattnaik Creates 130-Foot Santa Claus Sand Art In Puri, Earns 25th World Record",
-      "question": "Miksi tämä ilmiö poikkeaa kulttuurin tavallisesta kierrosta?",
-      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 4 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
-      "source": "News18",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQYnhqZU50bE5tZFl3S3pfb2pJSW13b1RLNjRtRnRCYXpKVXJzaEREanZNT1paRHpJdVdGYUkyZTNjSTZ3UkRGU1RoZ1B2OWFNbHZiMXJNWllGbHBIUV9OQkFWMGN3aUtHNkNBXzZvVHZabHVBZVlteE9DTVVDX3Qwd29YYXkteXI2a1E5NTREdnMxNThhWTZUSlB1cTh6YU93a19DQkdIMW1kZFBJREp4bVZsMXBDOVV2NkFiTlFyOGhKdHhrWktoQ25JMy03QnlBVkZrN3JsM0xCWlBEVlNTbkxwc0hSWkJqUzI40gHwAUFVX3lxTFBuazNxNmVDV2J3eXBnSTJOaXl2VGlDRmJZdk1hUFk3TG5jdmo1TGUtNG10cnRsRTM4WjBGQUNYOWowNGROS2tsWVppMlZWcF94RzBIM2RRTWFMRnhnQm9rWU1QMVJEcHF5cllMa1dJUmFjQ2Rya1V3QjMxOGFaV2tLUXNGWGRzcEZseDg5QUsycXQweVROdU1GS0VtX1B1OVlUMVVRWFVCeUt6ZUtCS0I5ZkFuaDVnN29JX3RhV2dnZGlFUjVzUXZBT1BLazVvbmNwcXlXOGZIcTIza1o5MHozQ0M3dm9pSWJzaDV1a1RpVg?oc=5",
+      "score": 82,
+      "title": "Karachi Port Sets New Maritime Record By Accommodating World's Largest-Draft Container Ship",
+      "question": "Mitä tämä kertoo ennen kuin tavalliset talousmittarit ehtivät reagoida?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 2 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "WE News English",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOS1NKMUtPSnMzRk5MTFUxZ3o5bGZ3SWtfcTVpX0tSbXJDa0k4SVRFZm1BcUIwdU5JaHNZWlNMZjVVd3l4N05BVHE2TlZ5TkJhRV9iY3UzLWNHeFFlMFpJSS1kaTlSajRGVGdsVWp0UGx0Q2JzTzZxcVkxMzY0ZVJPckNTVkgzNUVYbU9KcFE5SFBZTG5tdkFhVWdyMkowTnA3YUJGMktBQ19HVk83ZEpvTnhDYnJ1LW9U?oc=5",
       "age": "TUORE",
-      "id": "03"
+      "id": "02"
     },
     {
       "category": "TEKNOLOGIA",
@@ -50,7 +38,7 @@
       "source": "BW Businessworld",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYUFPOUI4S3JDRkhSY2k2d1dZY3RiZUY1WmQ0d1RzOWEydTY3SFduTWF0aFZna2trTDNseUY3d1JVaEtDSXJSZWs2SUxadmtKXzQ0NGJLNUtNNEkxTlNiNV9XYlByY1ZpdmtkMWR1UllQbTl2Ym9mQ3ctMjJ3LV9saFlxbXlMcjNHSU9lREpLRzU0U0FraW1RRDBYQTQwUVpFT0hMQ0ZhWHlFdWNtRlQ0ejVsam5CWDQ?oc=5",
       "age": "TUORE",
-      "id": "04"
+      "id": "03"
     },
     {
       "category": "URHEILU",
@@ -58,35 +46,11 @@
       "score": 77,
       "title": "South African record-holder Munyai dies",
       "question": "Onko kyse aidosta poikkeamasta vai nopeasti korjaantuvasta sattumasta?",
-      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 6 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 5 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
       "source": "World Athletics",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNa05TamZGenhNU1E3WVYwWG9FdDN4YWk5LVNFWHR6d1RzTkZ0MzlHTDNRMzNPb0pTMHlzS0todnl5em4zS1phQmdaLU9tVi1qQmtwRnZ0emJMRmEtSGVvdDh1RjdSMDJBcnRRY0pHX19RdGNiTFlvSXZWb1E1NF9sbEJUSnhwT25NZXB4b25xVlpvd3d4VHc?oc=5",
       "age": "TUORE",
-      "id": "05"
-    },
-    {
-      "category": "URHEILU",
-      "type": "RECORD WATCH",
-      "score": 77,
-      "title": "Who was Clarence Munyai? South African Olympic sprinter and 200m record holder dies at 28 as athletes share emotional tributes worldwide",
-      "question": "Onko kyse aidosta poikkeamasta vai nopeasti korjaantuvasta sattumasta?",
-      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 5 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
-      "source": "Indiatimes",
-      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQZEZRanhzOV92U19pOV81SnRvY1FGcDhieGNreEhJckJmWWN5ZVdiOWsybk90ZHY1Und5TWpHaGY5WXB2M2FTcmltejNHS29NdTRoSGJjYWtPR0I5ckZjRE13SEktSWItRF9YbVVlS2xTSEdUa2pjT2VCNGVHU05QZ2NLUVIybWQwaExjM0hFNmFDUjZtd2E3TkRsOXdoSzBhOWZpNEo4dmt4SzBmZEJhcWpSWTFGR3l4N3FuN193Z05LT0JmWVc5QmFaZUp3RE1kWHN4UFdWU25oYlE2Q1AzMWE3MmV2azJfVkVCMlIxTThoekZZN3dzalhoekNOYmdVdmdOSDBteTRfTGxhTTBWdmh3dXBnN01BZDJIamlQaDdLTXdM0gGqAkFVX3lxTE9SMHJSb2twYWZuWjNCYW5DTWpzNTlSQ0tBUlNfeDdtOGRBTmQ5Tk1aVmNEeDdLTHU0blgtdjAtemE0bTdpOElVemRtVmRQRFBNWmxkLS05eWFWTlNLYmRUc2g1VWFoZjJhN25FXzlNY0ZsRjhVbzM1dEtrWU11ZzFmWER6SFlZYUtfSk5wRXpSaXJYU20zVXdjNzA2bXVyT3AtOEk4QmFoa2l6NnBoWEdjUlFsUXpRMGoxdkhVN3oxRENOdmt1cUcwVUtyTk9FaFgyWFBFUERwcWhGQ1JzczBnWlJfbEQ3dWEzU0hUbnVabFVXTXRLNjdqTUZUc3dsSUZ1RUlGWGlFckNWeHBzbDlhSVk0NFczLV9nME8tNEQwZXR5Mmw5MF9pUHc?oc=5",
-      "age": "TUORE",
-      "id": "06"
-    },
-    {
-      "category": "TEKNOLOGIA",
-      "type": "ODDITY",
-      "score": 75,
-      "title": "Micron Technology (MU) Commits $3 Billion To Secure Rare Earth Supplies",
-      "question": "Onko tämä yksittäinen havainto vai merkki teknologisen suunnan muutoksesta?",
-      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 3 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
-      "source": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNU1MRFFNNDJLY0ZLcXhVdGNJdE05bldJRFo3cWNpUjdNQWc3UGR1ZXl4ejRFV2hFSTBUcEJUV0IwbGtfMEhDWkRYaDlfM0Viay1sa3JQTEJleUVCWW1fb00zQ0NpN0t5LTZPUTNyNUwzLXozQmJOR3E2TVJNYzVhaUZLZzNlNmZjZEk3UG9CdjdHRlh5T2c?oc=5",
-      "age": "TUORE",
-      "id": "07"
+      "id": "04"
     }
   ],
   "errors": [],

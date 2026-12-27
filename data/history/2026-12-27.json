@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T05:53:56.896300+00:00",
+  "updated": "05:53 UTC",
+  "rejected": 193,
+  "findings": [
+    {
+      "category": "TALOUS",
+      "type": "RECORD WATCH",
+      "score": 87,
+      "title": "Karachi Port Sets Record With Largest Draft Vessel Berthing",
+      "question": "Mitä tämä kertoo ennen kuin tavalliset talousmittarit ehtivät reagoida?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 3 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "Times of Islamabad",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdFBzbUVPSHEwMTVLcUxMaUpWd3lMNWt0dGo2djU0QUpkZXlOSGJTeEFXQTAtTEltcEJsN2UyMFN0NS1mb0NPcmlfelA1YnkteUJvQWgwRXJDbGtYcDRvUzdUNTQzVEV1bU5RRzg3VlRobmF5VnhDTDlyWnlST2VkWThxMUpHTTBueVRmbHNuWms5eVI1bU1lLV90Q0Qydm5JTUE?oc=5",
+      "age": "TUORE",
+      "id": "01"
+    },
+    {
+      "category": "TALOUS",
+      "type": "RECORD WATCH",
+      "score": 82,
+      "title": "Karachi Port Sets New Maritime Record By Accommodating World's Largest-Draft Container Ship",
+      "question": "Mitä tämä kertoo ennen kuin tavalliset talousmittarit ehtivät reagoida?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 2 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "WE News English",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOS1NKMUtPSnMzRk5MTFUxZ3o5bGZ3SWtfcTVpX0tSbXJDa0k4SVRFZm1BcUIwdU5JaHNZWlNMZjVVd3l4N05BVHE2TlZ5TkJhRV9iY3UzLWNHeFFlMFpJSS1kaTlSajRGVGdsVWp0UGx0Q2JzTzZxcVkxMzY0ZVJPckNTVkgzNUVYbU9KcFE5SFBZTG5tdkFhVWdyMkowTnA3YUJGMktBQ19HVk83ZEpvTnhDYnJ1LW9U?oc=5",
+      "age": "TUORE",
+      "id": "02"
+    },
+    {
+      "category": "TEKNOLOGIA",
+      "type": "RECORD WATCH",
+      "score": 77,
+      "title": "AI Drives Global Mega Funding Rounds To Record $410 Bn In 2026: S&P Global",
+      "question": "Onko tämä yksittäinen havainto vai merkki teknologisen suunnan muutoksesta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 4 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "BW Businessworld",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYUFPOUI4S3JDRkhSY2k2d1dZY3RiZUY1WmQ0d1RzOWEydTY3SFduTWF0aFZna2trTDNseUY3d1JVaEtDSXJSZWs2SUxadmtKXzQ0NGJLNUtNNEkxTlNiNV9XYlByY1ZpdmtkMWR1UllQbTl2Ym9mQ3ctMjJ3LV9saFlxbXlMcjNHSU9lREpLRzU0U0FraW1RRDBYQTQwUVpFT0hMQ0ZhWHlFdWNtRlQ0ejVsam5CWDQ?oc=5",
+      "age": "TUORE",
+      "id": "03"
+    },
+    {
+      "category": "URHEILU",
+      "type": "RECORD WATCH",
+      "score": 77,
+      "title": "South African record-holder Munyai dies",
+      "question": "Onko kyse aidosta poikkeamasta vai nopeasti korjaantuvasta sattumasta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 5 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "World Athletics",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNa05TamZGenhNU1E3WVYwWG9FdDN4YWk5LVNFWHR6d1RzTkZ0MzlHTDNRMzNPb0pTMHlzS0todnl5em4zS1phQmdaLU9tVi1qQmtwRnZ0emJMRmEtSGVvdDh1RjdSMDJBcnRRY0pHX19RdGNiTFlvSXZWb1E1NF9sbEJUSnhwT25NZXB4b25xVlpvd3d4VHc?oc=5",
+      "age": "TUORE",
+      "id": "04"
+    }
+  ],
+  "errors": [],
+  "providers": {
+    "KULTTUURI": "Google News",
+    "TEKNOLOGIA": "Google News",
+    "TALOUS": "Google News",
+    "URHEILU": "Google News"
+  },
+  "method_version": "v0.3"
+}
