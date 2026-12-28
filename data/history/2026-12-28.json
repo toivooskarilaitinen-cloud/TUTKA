@@ -1,12 +1,73 @@
 {
   "date": "2026-12-28",
-  "generated_at": "2026-12-28T06:48:13.852129+00:00",
-  "updated": "06:48 UTC",
-  "rejected": 235,
-  "findings": [],
+  "generated_at": "2026-12-28T22:35:20.928697+00:00",
+  "updated": "22:35 UTC",
+  "rejected": 194,
+  "findings": [
+    {
+      "category": "URHEILU",
+      "type": "RECORD WATCH",
+      "score": 90,
+      "title": "Jamie Martin breaks Maggie Walker girls basketball all-time scoring record",
+      "question": "Onko kyse aidosta poikkeamasta vai nopeasti korjaantuvasta sattumasta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 2 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "WRIC ABC 8News",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORWxSVDFIb29ua0duR0tVdFE4a3psVkJ4OHVjdnBLaEFCZHJwSmtxNEx4YUNaZlNVSG44MDlIRFdUVEUxZldnN2lwdGJnMXppT1ZJaFctUjVGV1VUTjBzUU1CRmJtSVhCZDhSOUJkMnVjaF96VDBZOUxLYUlvZjJITjFNX2Rtc1hMWWlkQlNiVzctQWpXUkRjaDNsdFR0UkZHNWIyNlBEbkwwMHBUNzNIMQ?oc=5",
+      "age": "TUORE",
+      "id": "01"
+    },
+    {
+      "category": "TALOUS",
+      "type": "RECORD WATCH",
+      "score": 86,
+      "title": "Record trade deficit, import surge in Thailand",
+      "question": "Mitä tämä kertoo ennen kuin tavalliset talousmittarit ehtivät reagoida?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 3 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "The Star",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWWRzZU52OEVZcGkzRlZxejk4SGRKWVptWkRPQUtLVmxSMkZRVFh1TGdXZnJSV3ZwMmRFVGg2NHQtV0wxN2hLTEppUGtNNkh0d0VDUGhETnBRMEFqOXEzTHJIZTZzSzZDMTgyblJRZVl2UmIzWUt6S0RCdy1MXzdyQ05GVGVkcVBSVzkyeEdCbzRrWG1kNmJyN2NTejBZR3ZmZ2JsZmNZZm9vQQ?oc=5",
+      "age": "TUORE",
+      "id": "02"
+    },
+    {
+      "category": "TALOUS",
+      "type": "RECORD WATCH",
+      "score": 86,
+      "title": "US Goods Trade Deficit Hits Record $162.7 Billion As AI Imports Surge",
+      "question": "Mitä tämä kertoo ennen kuin tavalliset talousmittarit ehtivät reagoida?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 3 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "tippinsights",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPM1RWenljcjFBeEVaWEtkc2FibzExSHE4dE9Cc20zOFN6QVZpTnd5UDZId2lia2lITC1jNE5KaDZSUDVXc3JkM0szS0FtRnBBT1dGWXg3T3ZVU2dTQkhpUldoWUFFZGN5UXZLQlZ3aDJrNXg2SEpUVXFhMExKUXdzOWcyazlqa0pkN2x2SU02SEdPaTh4bFkxWjZR?oc=5",
+      "age": "TUORE",
+      "id": "03"
+    },
+    {
+      "category": "KULTTUURI",
+      "type": "RECORD WATCH",
+      "score": 77,
+      "title": "Bimbo Ademoye Sets Record As New Film Crosses 25 Million YouTube Views In 48 Hours",
+      "question": "Miksi tämä ilmiö poikkeaa kulttuurin tavallisesta kierrosta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 4 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "Independent Newspaper Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQY2cyR3M2bjY5WnJwQUp6Tlo5dUdfeVpsZGsyckIwUFBPQ2Q0TGJMTW9tZzdOcEhvWGhrV3dCNTEzUkVKaUl0Z1gtVEpxaUcwaFY1eXBRcVFfdGtKVXg5UENXM0hpY09TOEFqbjVnRm1SSUZaUm1ua2xpLUJEVjVYdzBBaFVxVUMzN1ZsRk9OWmx0ZURrc1VvS1VQYkg2eW9EaTNZcjE4UzBGdw?oc=5",
+      "age": "TUORE",
+      "id": "04"
+    },
+    {
+      "category": "KULTTUURI",
+      "type": "RECORD WATCH",
+      "score": 77,
+      "title": "Funke Akindele’s ‘The Four’ grosses N1.226bn, sets new Nollywood record",
+      "question": "Miksi tämä ilmiö poikkeaa kulttuurin tavallisesta kierrosta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 4 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "The Nation Newspaper",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWUtnclFSZ3Rzak1ZX1E3T3doaDdSOG5EWDdZN2s3cW9rdHZLR3ZiUWJxVnJHT0gtZmpVM29Cb2llSDZCMklhYlFGeUl0eG5lRUIwaHdJcXpKeUN2ekgtZksta3pOMnlYdzhkeVphOEROVVV6WVdRR0hZcnUzaHd1dGZmNE1jZUFKcl95SnMxZURUeTg2LWpzZDN0enJqcjDSAaQBQVVfeXFMTjFFSUZEazl4Rm12bG4yNm9JaEcxay1JUUpnM3FZazNZWmdhdHMtMWk2S2d1Zi1YclVOZ2RfX3V1U3FjLXVkdmw2Z1NGV2E4ODJhR0RVVlc3SF9OTDRRNUYwczlDY0VkZVFrVi1yXzV0b2JlQzczN09UbktrMVM3UWdxZVdHTklGdGl6VU5tWEpITXk2RFZWdUUtRE5DVW1sNjVfQ3g?oc=5",
+      "age": "TUORE",
+      "id": "05"
+    }
+  ],
   "errors": [],
   "providers": {
-    "KULTTUURI": "GDELT",
+    "KULTTUURI": "Google News",
     "TEKNOLOGIA": "Google News",
     "TALOUS": "Google News",
     "URHEILU": "Google News"
