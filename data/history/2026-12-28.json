@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T06:48:13.852129+00:00",
+  "updated": "06:48 UTC",
+  "rejected": 235,
+  "findings": [],
+  "errors": [],
+  "providers": {
+    "KULTTUURI": "GDELT",
+    "TEKNOLOGIA": "Google News",
+    "TALOUS": "Google News",
+    "URHEILU": "Google News"
+  },
+  "method_version": "v0.3"
+}
