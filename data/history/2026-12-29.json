@@ -1,20 +1,32 @@
 {
   "date": "2026-12-29",
-  "generated_at": "2026-12-29T07:16:50.363247+00:00",
-  "updated": "07:16 UTC",
-  "rejected": 199,
+  "generated_at": "2026-12-29T20:03:47.031118+00:00",
+  "updated": "20:03 UTC",
+  "rejected": 234,
   "findings": [
+    {
+      "category": "URHEILU",
+      "type": "RECORD WATCH",
+      "score": 95,
+      "title": "Macklin Celebrini Breaks Sharks Record for Longest Point Streak",
+      "question": "Onko kyse aidosta poikkeamasta vai nopeasti korjaantuvasta sattumasta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 2 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "The Hockey Writers",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbnl0emd2d01lTmhaRGlBYXRVYjBMUXp3VkVBTk5TMFExZnlqU2J1OVE0N1J1cW9kZ3JqRV9vV2VNMUxZR3VPbkF3MjI2WFQxM0ZzWDRNLW5QX0NtbS1kODZCSEtKYzhaeEdsWTMtOXlfd3VBdmZfWmlIUXFRZHFqamwzS25QOGMxYXg5X1NPX3Z2akJUX0FCag?oc=5",
+      "age": "TUORE",
+      "id": "01"
+    },
     {
       "category": "TALOUS",
       "type": "RECORD WATCH",
-      "score": 97,
+      "score": 90,
       "title": "US goods trade deficit hits a record on AI-led imports surge",
       "question": "Mitä tämä kertoo ennen kuin tavalliset talousmittarit ehtivät reagoida?",
-      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 7 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSFBCc1J1bS11Y0dWbUNYVmJlYWxaMU1WQkF3WDRxM2RuRG82Ni1qLXM1QUNfb3pVckFXRjROQk8xUkdUNFk4WGNnUjBKVVNBWThxQ3pYc2YyZEJBQWI0N1FVSWttM3EtYjdfd2JBMmNoel9kU3RhOF9ZQ2dCSlB1T0d3SDNFSF9MMG10RjdwWEFzQjJxai0ycUFmRm9raU5TTkE?oc=5",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 8 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "The Jakarta Post",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPcktWZGQyRXE4SDZkckZldFR6WHQtY0lHSmN3NlZfS1U2RE1CUnNObTdwa1lsbHJORjRJdXJPaGQ5WVdXdmFPNkpUVk1wVDRvLThidXBPYXhxTFdfXzhoYlBoLV9reVg5Z3VtX0x3N29pNU5hR3U4THdJcU9lZnB3UVA3LTd3bVJjczNxdHVRd0FRSTVvWkN6a2lvbTBwb2ZBVzFMWHpVT2E3d2FPcWhzeXNWdFQ0M0lWZlAyWjBqckhnZzRhZWRmWlhoMEVHckZncHEwMGFLNVhoU0hWTWVuZEwyTUNYWExRTVFZeQ?oc=5",
       "age": "TUORE",
-      "id": "01"
+      "id": "02"
     },
     {
       "category": "URHEILU",
@@ -26,48 +38,24 @@
       "source": "San Jose Hockey Now",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPb3JtajNsbXVRYTBIZkN3bzIzSWJ1ZzNSME1pYi14cXpPbXlKMlFFX3VSdlFGWm1xcEYxRk13ZXU0NGZXYmI5bEZ4dHNDUHhRN0ZrV3R6RlBiZW00dng3NVhHbjhFUHB3bnBOSFFkT1ZyejlkQnFRRFUzdkhITzJrYQ?oc=5",
       "age": "TUORE",
-      "id": "02"
-    },
-    {
-      "category": "KULTTUURI",
-      "type": "ODDITY",
-      "score": 77,
-      "title": "Baawri Trailer Unveiled: Taapsee Pannu, Sakshi Tanwar Join Forces To Solve Murder Mystery",
-      "question": "Miksi tämä ilmiö poikkeaa kulttuurin tavallisesta kierrosta?",
-      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 4 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
-      "source": "Mashable India",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMzUtbk9JV28wUWFVU2V0U0ZrYnVkZmI2MHg4RmkybEJ1TERtM292VWwwbjFuVXJLcFZkZVRRcWJmbFNNQk1kSXdBSmc5c3QtSzQxUUdHUHpTbVQ1SE5yZWpOQ2paUHNNOE1WY0RfV3FtTXF5c3BCZVUxb01zeGNBMVIyb29MUUhneVRoMl92cnJhN3ZPWm03VGdYMzRLUGpjQ1RUeFNJQ1lQM1I5M3U0dm9xNzZzeFBHSnFyRDBlMEM5NGZNbFBGZXlvbDM?oc=5",
-      "age": "TUORE",
       "id": "03"
     },
     {
-      "category": "KULTTUURI",
+      "category": "TEKNOLOGIA",
       "type": "RECORD WATCH",
-      "score": 77,
-      "title": "Funke Akindele’s ‘The Four’ Crosses ₦1.2bn, Sets New Nollywood Box Office Record",
-      "question": "Miksi tämä ilmiö poikkeaa kulttuurin tavallisesta kierrosta?",
-      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 6 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
-      "source": "Arise News",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ0wySFpqZ251TU5KcWVLODB2RzJSLWYxOTRBTlNlSXk0WTNwYU5lbUx3cVdZSlVGRU8wVTExMUNXbExrNzM5c285cU5MRGtfVEJZRUtBcnRrWlRwNC1YQWt3b3BpdTBVS2hjTWRKRTg3d0pLRW94cFlLdDJ2Z1BNTG1oUnZjWGMxQVh5RGM0R0p2amQ4OGFsdnd2cHc0WkNHWmNXRFZ1enJIQQ?oc=5",
+      "score": 75,
+      "title": "European Stocks Close in on Record High as AI Sentiment Improves",
+      "question": "Onko tämä yksittäinen havainto vai merkki teknologisen suunnan muutoksesta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 2 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZTRkaVZ6R1RYU2tQc0EwOEVkT2l0elE1dFpMU2lBUzF5WG9ySEtSRlNULUJPRk51bmtqTTF6dTNLRWl1UUVNTGxrSFhaQjc4cWgyWjV4U2ZHdUl4WEczUWlLUVRxQ1poa1VjRXMzNmdZSzZ2Y0hhbl9vcG9DYU9BY096Y1R3bVB5QnpaaWJtOFZiZzZDbzRKbm40c2dKV3J2UmxrM0pmWEtRTlNOWTNWbjFOalEzUQ?oc=5",
       "age": "TUORE",
       "id": "04"
-    },
-    {
-      "category": "TALOUS",
-      "type": "RECORD WATCH",
-      "score": 77,
-      "title": "U.S. Goods Trade Deficit Balloons to Record High in November",
-      "question": "Mitä tämä kertoo ennen kuin tavalliset talousmittarit ehtivät reagoida?",
-      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 5 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
-      "source": "Haver Analytics",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOFFnRW9RaWw4YTFjb3dnc1g4QkVKYWFPenRLXzJSVkNMdlk3NU1NZjNLSkg1MlFxV1p5c1J2MWMwZTRJVDFqSXUxbHhBWDRnNWRqSFEzeTFBNnhSd045SGNHVm5HWnNINzZnVlhyZDE5VDRjZHpJRXJ3MTBoa2ZUVGxSeTlVNUR0Z1lfSGNqb2hkWlVL?oc=5",
-      "age": "TUORE",
-      "id": "05"
     }
   ],
   "errors": [],
   "providers": {
-    "KULTTUURI": "Google News",
+    "KULTTUURI": "GDELT",
     "TEKNOLOGIA": "Google News",
     "TALOUS": "Google News",
     "URHEILU": "Google News"
