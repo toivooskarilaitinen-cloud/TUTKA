@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T07:16:50.363247+00:00",
+  "updated": "07:16 UTC",
+  "rejected": 199,
+  "findings": [
+    {
+      "category": "TALOUS",
+      "type": "RECORD WATCH",
+      "score": 97,
+      "title": "US goods trade deficit hits a record on AI-led imports surge",
+      "question": "Mitä tämä kertoo ennen kuin tavalliset talousmittarit ehtivät reagoida?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 7 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSFBCc1J1bS11Y0dWbUNYVmJlYWxaMU1WQkF3WDRxM2RuRG82Ni1qLXM1QUNfb3pVckFXRjROQk8xUkdUNFk4WGNnUjBKVVNBWThxQ3pYc2YyZEJBQWI0N1FVSWttM3EtYjdfd2JBMmNoel9kU3RhOF9ZQ2dCSlB1T0d3SDNFSF9MMG10RjdwWEFzQjJxai0ycUFmRm9raU5TTkE?oc=5",
+      "age": "TUORE",
+      "id": "01"
+    },
+    {
+      "category": "URHEILU",
+      "type": "RECORD WATCH",
+      "score": 80,
+      "title": "Celebrini Sets Sharks’ Franchise Record With 15-Game Point Streak",
+      "question": "Onko kyse aidosta poikkeamasta vai nopeasti korjaantuvasta sattumasta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 2 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "San Jose Hockey Now",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPb3JtajNsbXVRYTBIZkN3bzIzSWJ1ZzNSME1pYi14cXpPbXlKMlFFX3VSdlFGWm1xcEYxRk13ZXU0NGZXYmI5bEZ4dHNDUHhRN0ZrV3R6RlBiZW00dng3NVhHbjhFUHB3bnBOSFFkT1ZyejlkQnFRRFUzdkhITzJrYQ?oc=5",
+      "age": "TUORE",
+      "id": "02"
+    },
+    {
+      "category": "KULTTUURI",
+      "type": "ODDITY",
+      "score": 77,
+      "title": "Baawri Trailer Unveiled: Taapsee Pannu, Sakshi Tanwar Join Forces To Solve Murder Mystery",
+      "question": "Miksi tämä ilmiö poikkeaa kulttuurin tavallisesta kierrosta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 4 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "Mashable India",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMzUtbk9JV28wUWFVU2V0U0ZrYnVkZmI2MHg4RmkybEJ1TERtM292VWwwbjFuVXJLcFZkZVRRcWJmbFNNQk1kSXdBSmc5c3QtSzQxUUdHUHpTbVQ1SE5yZWpOQ2paUHNNOE1WY0RfV3FtTXF5c3BCZVUxb01zeGNBMVIyb29MUUhneVRoMl92cnJhN3ZPWm03VGdYMzRLUGpjQ1RUeFNJQ1lQM1I5M3U0dm9xNzZzeFBHSnFyRDBlMEM5NGZNbFBGZXlvbDM?oc=5",
+      "age": "TUORE",
+      "id": "03"
+    },
+    {
+      "category": "KULTTUURI",
+      "type": "RECORD WATCH",
+      "score": 77,
+      "title": "Funke Akindele’s ‘The Four’ Crosses ₦1.2bn, Sets New Nollywood Box Office Record",
+      "question": "Miksi tämä ilmiö poikkeaa kulttuurin tavallisesta kierrosta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 6 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "Arise News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ0wySFpqZ251TU5KcWVLODB2RzJSLWYxOTRBTlNlSXk0WTNwYU5lbUx3cVdZSlVGRU8wVTExMUNXbExrNzM5c285cU5MRGtfVEJZRUtBcnRrWlRwNC1YQWt3b3BpdTBVS2hjTWRKRTg3d0pLRW94cFlLdDJ2Z1BNTG1oUnZjWGMxQVh5RGM0R0p2amQ4OGFsdnd2cHc0WkNHWmNXRFZ1enJIQQ?oc=5",
+      "age": "TUORE",
+      "id": "04"
+    },
+    {
+      "category": "TALOUS",
+      "type": "RECORD WATCH",
+      "score": 77,
+      "title": "U.S. Goods Trade Deficit Balloons to Record High in November",
+      "question": "Mitä tämä kertoo ennen kuin tavalliset talousmittarit ehtivät reagoida?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 5 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "Haver Analytics",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOFFnRW9RaWw4YTFjb3dnc1g4QkVKYWFPenRLXzJSVkNMdlk3NU1NZjNLSkg1MlFxV1p5c1J2MWMwZTRJVDFqSXUxbHhBWDRnNWRqSFEzeTFBNnhSd045SGNHVm5HWnNINzZnVlhyZDE5VDRjZHpJRXJ3MTBoa2ZUVGxSeTlVNUR0Z1lfSGNqb2hkWlVL?oc=5",
+      "age": "TUORE",
+      "id": "05"
+    }
+  ],
+  "errors": [],
+  "providers": {
+    "KULTTUURI": "Google News",
+    "TEKNOLOGIA": "Google News",
+    "TALOUS": "Google News",
+    "URHEILU": "Google News"
+  },
+  "method_version": "v0.3"
+}
