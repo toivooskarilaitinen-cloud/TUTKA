@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T06:40:05.474151+00:00",
+  "updated": "06:40 UTC",
+  "rejected": 246,
+  "findings": [
+    {
+      "category": "URHEILU",
+      "type": "RECORD WATCH",
+      "score": 95,
+      "title": "Matayo Uiagalelei breaks Oregon's all-time sack record",
+      "question": "Onko kyse aidosta poikkeamasta vai nopeasti korjaantuvasta sattumasta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 3 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "Ducks Wire",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdXdtT1BQRDdhOEowQ1VxaElXQ1VNNm1tZXh3VUVRMEVkMjFPdlVtMDhCRmZtQ3BYdHQ2bld5V1N1M1pPR0tJNjZRR1RCdFJIcXhrUjhKWFdQZHhpbWM0S0pveG9PcXU5TElqYnNpWDBzN251ajJjTUdqc2xsMU91WDFOMjhNRTc4NGc5Wm50cUYyTG84OElFY1NEaXRNSXlCT21fcUFacHc3ZklkMEgzU1M3QjRwUGdMQlpMblE5d1BsZG1XY2JBVDAtc3J0ZzJ1TTIyNjlTUVRRNl9qOXk3TGc5Z1JybjZtcGhwUzdqaw?oc=5",
+      "age": "TUORE",
+      "id": "01"
+    },
+    {
+      "category": "TALOUS",
+      "type": "RECORD WATCH",
+      "score": 77,
+      "title": "US Goods Trade Deficit Hits Record $162.7 Billion in November 2026",
+      "question": "Mitä tämä kertoo ennen kuin tavalliset talousmittarit ehtivät reagoida?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 4 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "Global Trade Magazine",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYmtHZHhLWk9pWGRKOWJCc1FiT1BpSkFILUFCYUhfN3ZiMlhRb3I5dkFreXd4UWpEUlBySGZjOUtQWVZGcEdyNG1zQVBUVGpwbThORjZCVFAwM28wbXczMHJ6SkpHZ0o2d1BYd0xBYlV0MWNuYlRTbVdRaHhVY2p6N3ZJS1lzQjJrZUs3Zm84SlEzTmNkMFpWZnFNa1RvQQ?oc=5",
+      "age": "TUORE",
+      "id": "02"
+    },
+    {
+      "category": "TEKNOLOGIA",
+      "type": "RECORD WATCH",
+      "score": 75,
+      "title": "Huawei Touts Sales Record and Massive AI Chip Demand",
+      "question": "Onko tämä yksittäinen havainto vai merkki teknologisen suunnan muutoksesta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 2 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUWlBV25wNE1YelVxb2VTcXVYQUFZYmlhZ1hTSVZIckxKVlU1MG9QZ1ZBYV9MOXlfQWVsaWc0M3p2cEpIcTJlRkswVlhzZG8xb0tBS2dkaDREdEpES0xSbXRmSy1TVldHUGpqalhjNHFMQS15dVFLR0RuRGhaOUU3eFNjS1pCdUxjNHRTUmpGX3hVeDVtb1lxVDB6dHlYZ0JwcF9sMlVB?oc=5",
+      "age": "TUORE",
+      "id": "03"
+    },
+    {
+      "category": "TEKNOLOGIA",
+      "type": "RECORD WATCH",
+      "score": 75,
+      "title": "Shopify Rebounds to Fresh Record High on AI Shopping Optimism",
+      "question": "Onko tämä yksittäinen havainto vai merkki teknologisen suunnan muutoksesta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 2 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa09OYUUzM09OZkRZX3k4bnB2N2J4UElEa21raVBnVTQzWVE4V0xHMVlQNS1kLUs5Q2R4N04wUF9SOVpyOGlzZk1QQXYzLWstS0FJcXRnaEk4SHVyNTBKT0hTQTRGdXBxUmFMR3ZuVDhWYXJSUW16N2RMc0MwSjVkTnJLYXlMSXhIOU1JckdISGt0cG9UdFVsT2k1VmlPRzljRHNkbzV2cDlvckI3dEZQSVJR?oc=5",
+      "age": "TUORE",
+      "id": "04"
+    }
+  ],
+  "errors": [],
+  "providers": {
+    "KULTTUURI": "GDELT",
+    "TEKNOLOGIA": "Google News",
+    "TALOUS": "Google News",
+    "URHEILU": "Google News"
+  },
+  "method_version": "v0.3"
+}
