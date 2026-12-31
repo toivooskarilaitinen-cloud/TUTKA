@@ -1,32 +1,20 @@
 {
-  "date": "2026-12-30",
-  "generated_at": "2026-12-30T20:51:25.809465+00:00",
-  "updated": "20:51 UTC",
-  "rejected": 240,
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T06:35:58.371614+00:00",
+  "updated": "06:35 UTC",
+  "rejected": 248,
   "findings": [
-    {
-      "category": "URHEILU",
-      "type": "RECORD WATCH",
-      "score": 95,
-      "title": "Matayo Uiagalelei breaks Oregon's all-time sack record",
-      "question": "Onko kyse aidosta poikkeamasta vai nopeasti korjaantuvasta sattumasta?",
-      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 3 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
-      "source": "Ducks Wire",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdXdtT1BQRDdhOEowQ1VxaElXQ1VNNm1tZXh3VUVRMEVkMjFPdlVtMDhCRmZtQ3BYdHQ2bld5V1N1M1pPR0tJNjZRR1RCdFJIcXhrUjhKWFdQZHhpbWM0S0pveG9PcXU5TElqYnNpWDBzN251ajJjTUdqc2xsMU91WDFOMjhNRTc4NGc5Wm50cUYyTG84OElFY1NEaXRNSXlCT21fcUFacHc3ZklkMEgzU1M3QjRwUGdMQlpMblE5d1BsZG1XY2JBVDAtc3J0ZzJ1TTIyNjlTUVRRNl9qOXk3TGc5Z1JybjZtcGhwUzdqaw?oc=5",
-      "age": "TUORE",
-      "id": "01"
-    },
     {
       "category": "TEKNOLOGIA",
       "type": "ANOMALY",
       "score": 90,
       "title": "France facing wave of cyberattacks of \"unprecedented\" intensity, PM Lecornu says",
       "question": "Onko tämä yksittäinen havainto vai merkki teknologisen suunnan muutoksesta?",
-      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 4 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 6 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQb0h6WnBGN21VcUttZGc3QzdWSUVnSlZZR3VaTThBUEt5Y284U2hidzNoblh2cGE1YzdXY09JaHljOGxGLTc5U0tmX3VFUG5FUVJZUG00aVd5dkFRZ2NYR0JfN3BNOUd3VUJENGhEeWpuWnIzcHBHWFpDSHFWTHVidXM4MlhXYVF1X3ZpVVp5cDlscTA3WHVYc09rWlA4STVXNnJaVEx2bzdmRHNTQ3VsZ2hhMGNZd2dXdU5Id2xXRU1vZw?oc=5",
       "age": "TUORE",
-      "id": "02"
+      "id": "01"
     },
     {
       "category": "TEKNOLOGIA",
@@ -35,15 +23,39 @@
       "title": "French Premier Says Unprecedented Cyberattack Surge Hits Country",
       "question": "Onko tämä yksittäinen havainto vai merkki teknologisen suunnan muutoksesta?",
       "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 1 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaGd1NWNMS2x6VTlEemcxODU1NHJpX3FfakdHRkxROS1tR1VuT1FxUEtCc2RsYlU0c3FqYm9wRTdpdmx1UGtkV3J2UHVLaDVvc0cyeTV0TnVFeVdGenEtb2NEQnlfQVZiUlVYMXlnQWJldXRxWmdoQzZBNG15ZTBwNl9vREpzaVN3QXdFd19vT3pNbVRoTVZMR2FMUmlua0VxWTI1QlNDUVF3Tjc1Rm94LVFpQ2hLdw?oc=5",
       "age": "TUORE",
+      "id": "02"
+    },
+    {
+      "category": "TALOUS",
+      "type": "RECORD WATCH",
+      "score": 77,
+      "title": "Korea’s technology trade hits record $43.6bn in 2025",
+      "question": "Mitä tämä kertoo ennen kuin tavalliset talousmittarit ehtivät reagoida?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 4 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBFWHpoNnctaTZoV2pyTmZCR3k2dGstVUt4eVVJX3M3Ym9rZmVyRkt1eDZPTnJzMzR2M2VZMF9yWkRLb2lTY0NNdFRqSGVKOWM3LWdMOHMxVQ?oc=5",
+      "age": "TUORE",
       "id": "03"
+    },
+    {
+      "category": "TALOUS",
+      "type": "RECORD WATCH",
+      "score": 77,
+      "title": "South Korea's Technology Trade Hits Record High, Rising for 5th Straight Year",
+      "question": "Mitä tämä kertoo ennen kuin tavalliset talousmittarit ehtivät reagoida?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 5 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "news.sbs.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE05VmVSSGJFM3hEem45RDdqLWxkbGpUSE5iQ042S2hmYnVvRG84RVItOEZBM25MbnF1SUQ1M0VjMloxeUJYLS1zZnF2SjZQbW56YS1kM3NzRXowS29tM2hzeVZoZ1dfWU5ZQ3ZVakdn?oc=5",
+      "age": "TUORE",
+      "id": "04"
     }
   ],
   "errors": [],
   "providers": {
-    "KULTTUURI": "Google News",
+    "KULTTUURI": "GDELT",
     "TEKNOLOGIA": "Google News",
     "TALOUS": "Google News",
     "URHEILU": "Google News"
