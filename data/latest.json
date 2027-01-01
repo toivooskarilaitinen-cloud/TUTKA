@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-31",
-  "generated_at": "2026-12-31T19:56:14.644140+00:00",
-  "updated": "19:56 UTC",
-  "rejected": 236,
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T07:04:04.926694+00:00",
+  "updated": "07:04 UTC",
+  "rejected": 239,
   "findings": [
     {
       "category": "KULTTUURI",
@@ -32,23 +32,23 @@
       "category": "TEKNOLOGIA",
       "type": "RECORD WATCH",
       "score": 77,
-      "title": "South Korea's Technology Trade Hits Record High, Rising for 5th Straight Year",
+      "title": "South Korea's Exports Hit Record 1.19 Trillion Dollars",
       "question": "Onko tämä yksittäinen havainto vai merkki teknologisen suunnan muutoksesta?",
       "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 4 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
-      "source": "news.sbs.co.kr",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE05VmVSSGJFM3hEem45RDdqLWxkbGpUSE5iQ042S2hmYnVvRG84RVItOEZBM25MbnF1SUQ1M0VjMloxeUJYLS1zZnF2SjZQbW56YS1kM3NzRXowS29tM2hzeVZoZ1dfWU5ZQ3ZVakdn?oc=5",
+      "source": "조선일보",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOFI1ZjVTUFE3RlViWWtZSXc5YnYwbG9jV3JZN1NvTlZYeEc2Nk1ic0tRYzNJSHkwc3dBdUg2a1U0dEZuNTR6VU5EUXlnTVBTU3duTHdzaU11ODJMdV9YSURnbUZNdVhZWU9kY2JtdUlydTI0Wmk1UG9TdklJZDRHSkxINC1yTE92YnhBcVZ3?oc=5",
       "age": "TUORE",
       "id": "03"
     },
     {
-      "category": "TALOUS",
+      "category": "TEKNOLOGIA",
       "type": "RECORD WATCH",
       "score": 77,
-      "title": "Korea’s technology trade hits record $43.6bn in 2025",
-      "question": "Mitä tämä kertoo ennen kuin tavalliset talousmittarit ehtivät reagoida?",
-      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 4 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
-      "source": "매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBFWHpoNnctaTZoV2pyTmZCR3k2dGstVUt4eVVJX3M3Ym9rZmVyRkt1eDZPTnJzMzR2M2VZMF9yWkRLb2lTY0NNdFRqSGVKOWM3LWdMOHMxVQ?oc=5",
+      "title": "Chip boom drives Korea's exports to record $1.19 trillion",
+      "question": "Onko tämä yksittäinen havainto vai merkki teknologisen suunnan muutoksesta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 5 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "Aju Press",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHamRhZ2FEYWs3Q0JCZ3BPZEZkQmYxMDN2d1FIa1lDYlYxNk9IbGhsUHhJck5rQ29yeXdRRm00VHpXS2RWSjJ5NlRBWC1CRFN5RnpucUN4Q1hlOHc?oc=5",
       "age": "TUORE",
       "id": "04"
     }

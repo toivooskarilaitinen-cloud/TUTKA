@@ -1,0 +1,64 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T07:04:04.926694+00:00",
+  "updated": "07:04 UTC",
+  "rejected": 239,
+  "findings": [
+    {
+      "category": "KULTTUURI",
+      "type": "RECORD WATCH",
+      "score": 77,
+      "title": "Bimbo Ademoye’s Film Breaks YouTube Record With 46 Million Views",
+      "question": "Miksi tämä ilmiö poikkeaa kulttuurin tavallisesta kierrosta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 4 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "TVC News",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORzcxV3NqVDdhWGk1QVRXeE9ueUxVSHktdFlMN0R3U2haLWtVUW9Wb2tyOFFfLVg5REZSdm1lS1FDWVhtNzc5N1g0NlBkTkVGNWJhNU1HZnVfUUVJM2RVTUF4TXhTSFBIX3NZT3hjMjJmMGN2VzRXZG5xSjJoNElBUm9GcEpzSTNIa1NiVVl3SUc?oc=5",
+      "age": "TUORE",
+      "id": "01"
+    },
+    {
+      "category": "KULTTUURI",
+      "type": "RECORD WATCH",
+      "score": 77,
+      "title": "Bimbo Ademoye's A Child Called Stay Breaks Nollywood YouTube Record",
+      "question": "Miksi tämä ilmiö poikkeaa kulttuurin tavallisesta kierrosta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 4 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "Legit.ng",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTm1oVEJabllVYktpZlRaNVk1UU9CYlYxc2ZtWXlmYVhBS3REVXNNV0tSZ2hiYzhaTUtuSW1GTWpkYllRVzczbVl1eWZTR0Eta2VkU2x2eGRORkRFZDZjRTB5bW5rdVlIT2dSYlp2dkJzY2QzUGFPVERrdWZkSmVDNElKRnhzbWV6Z2RFQWxOYUNOSkJjOVNCeWJiOTgzWjBFTVU1QUx6N1Y5d0pkNFBrUnVWQzJwOUNv?oc=5",
+      "age": "TUORE",
+      "id": "02"
+    },
+    {
+      "category": "TEKNOLOGIA",
+      "type": "RECORD WATCH",
+      "score": 77,
+      "title": "South Korea's Exports Hit Record 1.19 Trillion Dollars",
+      "question": "Onko tämä yksittäinen havainto vai merkki teknologisen suunnan muutoksesta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 4 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "조선일보",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOFI1ZjVTUFE3RlViWWtZSXc5YnYwbG9jV3JZN1NvTlZYeEc2Nk1ic0tRYzNJSHkwc3dBdUg2a1U0dEZuNTR6VU5EUXlnTVBTU3duTHdzaU11ODJMdV9YSURnbUZNdVhZWU9kY2JtdUlydTI0Wmk1UG9TdklJZDRHSkxINC1yTE92YnhBcVZ3?oc=5",
+      "age": "TUORE",
+      "id": "03"
+    },
+    {
+      "category": "TEKNOLOGIA",
+      "type": "RECORD WATCH",
+      "score": 77,
+      "title": "Chip boom drives Korea's exports to record $1.19 trillion",
+      "question": "Onko tämä yksittäinen havainto vai merkki teknologisen suunnan muutoksesta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 5 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "Aju Press",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHamRhZ2FEYWs3Q0JCZ3BPZEZkQmYxMDN2d1FIa1lDYlYxNk9IbGhsUHhJck5rQ29yeXdRRm00VHpXS2RWSjJ5NlRBWC1CRFN5RnpucUN4Q1hlOHc?oc=5",
+      "age": "TUORE",
+      "id": "04"
+    }
+  ],
+  "errors": [],
+  "providers": {
+    "KULTTUURI": "Google News",
+    "TEKNOLOGIA": "Google News",
+    "TALOUS": "Google News",
+    "URHEILU": "Google News"
+  },
+  "method_version": "v0.3"
+}
