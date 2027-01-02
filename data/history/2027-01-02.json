@@ -1,0 +1,40 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T06:35:01.586807+00:00",
+  "updated": "06:35 UTC",
+  "rejected": 216,
+  "findings": [
+    {
+      "category": "TEKNOLOGIA",
+      "type": "RECORD WATCH",
+      "score": 95,
+      "title": "Record chip shipments drive South Korea’s exports to all-time high",
+      "question": "Onko tämä yksittäinen havainto vai merkki teknologisen suunnan muutoksesta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 3 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "Qazinform",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObnNmLWNhV0VXdXM0bVcydWxGTU5WX1RtcWFpMEFxbXBBTnJzbkg2NURTTGxkQ1A4c2pabENHNTZfcXpET2l2T1ZIWDVPS3hZT3B2QnpIUkE5ZGdINHlocG5ad1JFNURrVkZUai1xOF9mMTV3a21FTFg0Wkt3bXVMVU1GNGVTbkFHbmZFZlN6Y0t0akdiY2h3TmdCekF4V2FK0gGgAUFVX3lxTE9rV0prVHB4V1hlNDljdmJ3YUZKYnp5VG9nY2NuMUljR0xZM1YzY2xlekZneWhrYkFMUllHbVFxdDRrRGw0ejZMN3RaN1lxbmVsNFNXeVktQkQzWUNUWm1NeHl4VTU1NmwxX2NBa2dNN1J5b1hlalJ5NXA0M21qX1c5cjVEVzl2LXFpczhjakxPTFVjZ0sta2RnNXlqOWV3aWQ?oc=5",
+      "age": "TUORE",
+      "id": "01"
+    },
+    {
+      "category": "TEKNOLOGIA",
+      "type": "RECORD WATCH",
+      "score": 90,
+      "title": "South Korea’s exports hit record $1.19 trillion as chip sales surge",
+      "question": "Onko tämä yksittäinen havainto vai merkki teknologisen suunnan muutoksesta?",
+      "why": "Otsikossa on poikkeavuussignaali ja havaintoa tukee 4 toisistaan riippumatonta uutislähdettä tai historiallista avainsanaa.",
+      "source": "سانا",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE96c2VxeXRDWlpCaGE1YnpLSEtVZHdKLWlGWlRkalN0V0wzMENCREZWRnNWX3JuQUJKM0FrSVcwb2hza2NGVndVWFpOVzM?oc=5",
+      "age": "TUORE",
+      "id": "02"
+    }
+  ],
+  "errors": [],
+  "providers": {
+    "KULTTUURI": "Google News",
+    "TEKNOLOGIA": "Google News",
+    "TALOUS": "Google News",
+    "URHEILU": "Google News"
+  },
+  "method_version": "v0.3"
+}
